@@ -1,0 +1,474 @@
+1:"$Sreact.fragment"
+2:I[1459,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","177","static/chunks/app/layout-caf240b8ca398b90.js"],"default"]
+3:I[7555,[],""]
+4:I[1295,[],""]
+5:I[6874,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","63","static/chunks/63-a6d614c217d96198.js","419","static/chunks/app/projects/%5Bslug%5D/page-aee31b189e51a1e7.js"],""]
+8:I[9665,[],"MetadataBoundary"]
+a:I[9665,[],"OutletBoundary"]
+d:I[4911,[],"AsyncMetadataOutlet"]
+f:I[9665,[],"ViewportBoundary"]
+11:I[6614,[],""]
+:HL["/_next/static/css/6f50bd80ea458666.css","style"]
+6:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z0:{"P":null,"b":"daJY3uapYkE6qpZ9N175U","p":"","c":["","projects","loki",""],"i":false,"f":[[["",{"children":["projects",{"children":[["slug","loki","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6f50bd80ea458666.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"min-h-screen","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement,m=matchMedia(\"(prefers-color-scheme: dark)\");function f(){var t=null;try{t=localStorage.getItem(\"retrocore.theme\")}catch(e){}if(t?t===\"dark\":m.matches)d.dataset.theme=\"dark\";else delete d.dataset.theme}f();m.addEventListener(\"change\",f)})()"}}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"logo\":\"https://retrocorelabs.github.io/images/og-image.png\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations. Open-source emulators, FPGA implementations, and hardware projects.\",\"sameAs\":[\"https://github.com/RetroCoreLabs\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"Customer Support\",\"url\":\"https://retrocorelabs.github.io/contact/\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"RetroCore Labs\"}}"}}],["$","$L2",null,{}],["$","main",null,{"className":"min-h-[calc(100vh-5rem)]","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-wrap py-24 flex flex-col items-start gap-5","children":[["$","p",null,{"className":"text-lg font-semibold","children":"404"}],["$","h1",null,{"className":"site-title","children":"This page is not here"}],["$","p",null,{"className":"text-xl text-soft max-w-2xl","children":"The address may be old, or the page may have moved. Every project is listed on the projects page."}],["$","$L5",null,{"href":"/projects","className":"site-button mt-2","children":"← All projects"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"border-t border-ink bg-ground","children":["$","div",null,{"className":"site-wrap py-10 flex flex-col sm:flex-row items-center justify-between gap-6","children":[["$","div",null,{"className":"flex flex-col items-center sm:items-start gap-1","children":[["$","span",null,{"className":"text-lg font-bold","children":"RetroCore Labs"}],["$","span",null,{"className":"text-sm text-muted","children":["© ",2027," RetroCore Labs. All rights reserved."]}]]}],["$","div",null,{"className":"flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-ink","children":[["$","$L5",null,{"href":"/","className":"hover:underline underline-offset-4","children":"Home"}],["$","$L5",null,{"href":"/norsk-data","className":"hover:underline underline-offset-4","children":"Norsk Data"}],["$","$L5",null,{"href":"/projects","className":"hover:underline underline-offset-4","children":"Projects"}],false,["$","$L5",null,{"href":"/about","className":"hover:underline underline-offset-4","children":"About"}],["$","$L5",null,{"href":"/contact","className":"hover:underline underline-offset-4","children":"Contact"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"GitHub","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"$6","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}],["$","a",null,{"href":"https://www.youtube.com/@InvalidNopCode","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"YouTube channel InvalidNopCode","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 576 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}]]}]]}]}]]}]]}]]}],{"children":["projects",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","loki","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L7",["$","$L8",null,{"children":"$L9"}],null,["$","$La",null,{"children":["$Lb","$Lc",["$","$Ld",null,{"promise":"$@e"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","RopU3mTuE9dDQs2jx237g",{"children":[["$","$Lf",null,{"children":"$L10"}],null]}],null]}],false]],"m":"$undefined","G":["$11","$undefined"],"s":false,"S":true}
+12:"$Sreact.suspense"
+13:I[4911,[],"AsyncMetadata"]
+9:["$","$12",null,{"fallback":null,"children":["$","$L13",null,{"promise":"$@14"}]}]
+c:null
+17:I[3063,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","63","static/chunks/63-a6d614c217d96198.js","419","static/chunks/app/projects/%5Bslug%5D/page-aee31b189e51a1e7.js"],"Image"]
+15:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z16:T63a6,<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/LOKI-logo.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/LOKI-logo-dark.png">
+    <img alt="LOKI — ND-100 Controller Emulator" src="https://raw.githubusercontent.com/RetroCoreLabs/LOKI/main/assets/LOKI-logo-dark.png" width="640">
+  </picture>
+</p>
+
+<p><strong>LOKI is a plug-in controller card that emulates Norsk Data peripherals (tape, floppy, SMD, Winchester and SCSI disks)
+for a real ND-100 / ND-110 / ND-120 computer, using an RP2350 microcontroller.</strong></p>
+<p><em>(Formerly NDModulE — the old name is still in code identifiers such as <code>ndmodule</code> and <code>NDM_*</code>.)</em></p>
+<p>
+
+
+</p>
+<p><a href="#readme-status">Status</a> · <a href="#readme-quick-start">Quick start</a> · <a href="#readme-building-from-source">Building from source</a> ·
+<a href="#readme-repository-layout">Repository layout</a> · <a href="#readme-documentation">Documentation</a></p>
+<p>This repository holds the card's <strong>firmware</strong> (C, FreeRTOS, pico-sdk), its <strong>KiCad hardware</strong>, and
+its design documents.</p>
+<p>Documentation site, with search and every document in a menu: <a href="https://retrocorelabs.github.io/LOKI/" target="_blank" rel="noopener noreferrer">https://retrocorelabs.github.io/LOKI/</a>.
+Source and issues: <a href="https://github.com/RetroCoreLabs/LOKI" target="_blank" rel="noopener noreferrer">https://github.com/RetroCoreLabs/LOKI</a>. Ready-made firmware:
+<a href="https://github.com/RetroCoreLabs/LOKI/releases/latest" target="_blank" rel="noopener noreferrer">the newest release</a>, and how to <a href="#readme-quick-start">load it</a>.</p>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/LOKI/main/docs/hardware/loki-rev1-3d.png" alt="LOKI rev1: the card in 3D, with the DIN 41612 backplane connector, the bus latches and the sockets for the two modules"></p>
+<p><strong><a href="https://retrocorelabs.github.io/LOKI/docs/hardware/loki-rev1-ibom.html" target="_blank" rel="noopener noreferrer">Open the interactive BOM</a></strong> — board
+front and back with every part, track and net. Files to order the board and what it is estimated to
+cost are under <a href="#readme-the-board-rev1">The board (rev1)</a>.</p>
+<h2 id="readme-why-it-exists">Why it exists</h2>
+<p>The ND-100 family is a Norwegian 16-bit minicomputer range from the 1970s and 1980s. The machines
+that survive need disc, floppy and tape controllers that are hard to find and harder to keep
+running. LOKI replaces them with one modern card: it sits on the ND bus like a real controller and
+keeps the media as image files on a microSD card.</p>
+<p>The device logic is written <strong>once</strong>, in portable C, and proven against the real ND-120 CPU (in
+Verilog, in simulation) <em>before</em> it touches hardware:</p>
+<p align="center">
+  <img alt="NDDeviceCore: one portable C core above the bus HAL seam, running in the nd-120 simulation, on the Tang rig and on this card" src="https://raw.githubusercontent.com/RetroCoreLabs/LOKI/main/assets/nddevicecore-layers.png" width="820">
+</p>
+<p>The C core sits <strong>above</strong> the bus plumbing, where a real ND card's logic sits above its bus driver
+chips and handshake PAL — a Z80 on a real 3106 doesn't wiggle BAPR either. That is what lets the
+same <code>.c</code> run in Verilator and on the card.</p>
+<h2 id="readme-what-you-can-use-it-for">What you can use it for</h2>
+<ul>
+<li>Emulating a TAPE-400 papertape reader, a floppy controller with DMA, an SMD and a Winchester
+disc controller, and a SCSI controller with discs and a tape drive on an ND-100 bus (device cores in <code>lib/NDDeviceCore</code>).</li>
+<li>Keeping disc and floppy images as files on a microSD card, mounting them from a USB console
+(<code>floppy</code>, <code>dos</code>, <code>ndfs</code> commands — see <a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/CONSOLE-REFERENCE.md" target="_blank" rel="noopener noreferrer">the console reference</a>).</li>
+<li>Looking inside ND filesystem images on the card (embedded <code>norskdata-ndfs</code>).</li>
+<li>Watching bus traffic: a debug event stream, a dashboard and a log file on the SD card.</li>
+</ul>
+<h2 id="readme-status">Status</h2>
+<p>Only what has been checked:</p>
+<ul>
+<li><strong>Firmware runs on the rev1 board</strong> (Olimex RP2350-PICO2-BB48R module and ESP32-S3) on the bench, with no
+bus attached: USB console, SD card, Wi-Fi, updates from GitHub, media manager, NDFS, and the virtual bus
+harness (devices driven from the console, no pins). See <a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/TESTING.md" target="_blank" rel="noopener noreferrer">Testing</a> for what was proven where.</li>
+<li><strong>Real bus pins: not run on hardware.</strong> Two pin back ends exist, both off by default and marked
+unvalidated in <code>CMakeLists.txt</code>: <code>NDM_ENABLE_BUSGPIO</code> (polled gpio, for the slow Tang rig) and
+<code>NDM_BUS_PIO</code> (the PIO bus engine, for a real ND-100; simulated on the host only).</li>
+<li><strong>Tang Nano 20K rig:</strong> 33 wires between the Olimex module and an ND-120 in a Tang Nano 20K
+(<a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/TANG-RIG.md" target="_blank" rel="noopener noreferrer">Tang rig</a>). Nothing is wired yet.</li>
+<li><strong>Board rev1:</strong> made, with both modules running in it. It has not been in a backplane yet. See
+<a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/HARDWARE.md" target="_blank" rel="noopener noreferrer">Hardware</a>.</li>
+</ul>
+<h2 id="readme-prerequisites">Prerequisites</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>#</th><th>Requirement</th><th>Needed for</th><th>How to check</th></tr></thead><tbody><tr><td>1</td><td>pico-sdk <strong>2.3.0</strong> (needs <code>hardware_psram</code>; do not downgrade)</td><td>firmware</td><td>the Raspberry Pi Pico VS Code extension installs it under <code>~/.pico-sdk/</code></td></tr><tr><td>2</td><td>Arm GCC toolchain, CMake ≥ 3.13, Ninja</td><td>firmware</td><td><code>cmake --version</code>, <code>ninja --version</code></td></tr><tr><td>3</td><td>picotool</td><td>flashing</td><td><code>picotool version</code></td></tr><tr><td>4</td><td>Submodules</td><td>everything</td><td><code>git submodule status</code></td></tr><tr><td>5</td><td>Host gcc + CMake</td><td>host tests</td><td><code>gcc --version</code></td></tr><tr><td>6</td><td>KiCad 9</td><td>hardware</td><td>opens <code>hardware/kicad/rev1/LOKI.kicad_pro</code></td></tr></tbody></table>
+<h2 id="readme-quick-start">Quick start</h2>
+<p>Load the <a href="https://github.com/RetroCoreLabs/LOKI/releases/latest" target="_blank" rel="noopener noreferrer">newest release</a>: <code>loki-slots.uf2</code> and <code>loki.uf2</code>.
+You need <a href="https://github.com/raspberrypi/picotool" target="_blank" rel="noopener noreferrer">picotool</a>. Hold the module's BOOT button while you plug in its USB
+cable, then:</p>
+<pre><code class="hljs language-sh">picotool load -f loki-slots.uf2    <span class="hljs-comment"># once: divides the flash in two places for a program</span>
+picotool reboot -f -u
+picotool load -f -x loki.uf2
+</code></pre>
+<p>Open the board's USB serial port in a terminal and type <code>help</code>. Later versions need no cable: with an SD card in and
+<a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/COMPANION-LINK.md" target="_blank" rel="noopener noreferrer">Wi-Fi set up</a>, type <code>update install</code>. This release is for the bench: it does not
+drive the ND-100 bus.</p>
+<p>To build it yourself:</p>
+<pre><code class="hljs language-sh">git <span class="hljs-built_in">clone</span> --recursive https://github.com/RetroCoreLabs/LOKI.git
+<span class="hljs-built_in">cd</span> LOKI
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug
+ninja -C build                     <span class="hljs-comment"># makes build/ndmodule.uf2</span>
+picotool load -fx build/ndmodule.uf2   <span class="hljs-comment"># board in BOOTSEL mode</span>
+</code></pre>
+<h2 id="readme-building-from-source">Building from source</h2>
+<ul>
+<li>
+<p><strong>Firmware.</strong> One firmware, <code>ndmodule</code> (<code>build/ndmodule.uf2</code>), from one base (<code>src/main.c</code>).
+CMake options pick features and whole source sets; <code>#ifdef</code> is for small tweaks only. The bus
+HAL is chosen with <code>-DNDM_HAL=card</code> (default, the PCB) or <code>-DNDM_HAL=rig</code> (the Tang rig). The
+board is <code>olimex_rp2350_pico2_bb48r</code> (local header in <code>boards/</code>), platform <code>rp2350-arm-s</code>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Option</th><th>Default</th><th>Effect</th></tr></thead><tbody><tr><td><code>NDM_ENABLE_FAT</code></td><td>ON</td><td>FatFs on the microSD</td></tr><tr><td><code>NDM_ENABLE_DOS</code></td><td>ON</td><td><code>dos</code> console mode</td></tr><tr><td><code>NDM_ENABLE_DEBUG</code></td><td>ON</td><td>bus debug logger</td></tr><tr><td><code>NDM_ENABLE_BUSSIM</code></td><td>ON</td><td>virtual bus harness: devices driven from the console, no pins</td></tr><tr><td><code>NDM_ENABLE_NDFS</code></td><td>ON</td><td><code>ndfs</code> command (embedded <code>norskdata-ndfs</code>)</td></tr><tr><td><code>NDM_ENABLE_BUSGPIO</code></td><td>OFF</td><td>real pins, polled gpio back end — unvalidated</td></tr><tr><td><code>NDM_BUS_PIO</code></td><td>OFF</td><td>real pins through the PIO bus engine — simulated only</td></tr><tr><td><code>NDM_DMA_VIA_MASTER</code></td><td>OFF</td><td>device DMA through the bus master against a virtual bus controller</td></tr><tr><td><code>NDM_DMA_VIA_PINS</code></td><td>OFF</td><td>device DMA over the real pins — unvalidated</td></tr></tbody></table>
+<p>A default build drives <strong>no bus pin</strong>: bus contention is rated critical, so the real-pin stages
+are opt-in.</p>
+</li>
+<li>
+<p><strong>Host tests, firmware layer</strong> (<code>test/host/</code>, host gcc):</p>
+<pre><code class="hljs language-sh">cmake -S <span class="hljs-built_in">test</span>/host -B build-host &#x26;&#x26; cmake --build build-host
+ctest --test-dir build-host --output-on-failure
+</code></pre>
+</li>
+<li>
+<p><strong>Host tests, device cores</strong> (in NDDeviceCore):</p>
+<pre><code class="hljs language-sh">cmake -S lib/NDDeviceCore -B lib/NDDeviceCore/build -DNDDEVICECORE_BUILD_TESTS=ON
+cmake --build lib/NDDeviceCore/build
+ctest --test-dir lib/NDDeviceCore/build --output-on-failure
+</code></pre>
+<p>A test passes only if it prints <code>TB_RESULT: PASS</code>.</p>
+</li>
+<li>
+<p><strong>FreeRTOS: use the Raspberry Pi fork — it is not a preference.</strong> Upstream
+<code>FreeRTOS/FreeRTOS-Kernel</code> (V11.3.0) has <strong>no RP2350 port</strong>; the fork's
+<code>portable/ThirdParty/GCC/RP2350_ARM_NTZ</code> is it. The fork has <strong>no tags</strong> and has not been pushed
+since 2024-11-13 — it is <strong>pinned by commit SHA</strong> (<code>external/FreeRTOS-Kernel</code>), never by branch.</p>
+</li>
+</ul>
+<h2 id="readme-repository-layout">Repository layout</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Path</th><th>What is there</th></tr></thead><tbody><tr><td><code>src/main.c</code></td><td>the one firmware entry point</td></tr><tr><td><code>src/bus/</code></td><td>the core-1 bus-loop task, virtual / gpio / PIO transports, device registry, SPSC ring</td></tr><tr><td><code>src/app/</code></td><td>core-0 tasks: console, commands, <code>dos</code> shell, settings, timekeeping, chip info</td></tr><tr><td><code>src/fs/</code>, <code>src/ndfs/</code>, <code>src/dbg/</code></td><td>SD card and media, embedded NDFS, bus debug logger</td></tr><tr><td><code>src/hal/rp2350-card/</code>, <code>src/hal/rig-tang/</code></td><td>the two bus HALs; <code>nd_bus_pins.h</code> is the pin map</td></tr><tr><td><code>boards/</code>, <code>include/</code></td><td>board header, FreeRTOS config</td></tr><tr><td><code>lib/NDDeviceCore</code>, <code>lib/norskdata-ndfs</code></td><td>submodules: device cores, ND filesystem library</td></tr><tr><td><code>lib/libxmsg</code>, <code>lib/LibSSH-ESP32</code></td><td>submodules for the network side: HDLC framing, users and login; SSH for the ESP32-S3</td></tr><tr><td><code>src/link/</code>, <code>src/net/</code>, <code>esp32/loki-esp/</code></td><td>the link to the ESP32-S3, the network protocols (tested on the PC), the ESP32-S3's program</td></tr><tr><td><code>external/</code></td><td>FreeRTOS kernel (submodule), FatFs (vendored)</td></tr><tr><td><code>test/host/</code></td><td>host tests for the firmware layer</td></tr><tr><td><code>hardware/kicad/</code></td><td>KiCad projects, one folder per board revision (<code>rev1/</code> is current)</td></tr><tr><td><code>docs/</code></td><td>the documents below; <code>docs/design/</code> keeps the Tang rig <code>.cst</code>/<code>.v</code>; <code>docs/hardware/</code> is the published board site; <code>docs/olimex/</code> the module's datasheets</td></tr></tbody></table>
+<h2 id="readme-the-module--olimex-rp2350-pico2-bb48r">The module — Olimex RP2350-PICO2-BB48R</h2>
+<p>RP2350B (Cortex-M33), all 48 GPIO exposed, 16 MB flash, 8 MB PSRAM, on-board microSD, USB-C,
+BOOT/RESET buttons, 3.3 V @ 2 A DCDC, 69 × 18 mm, 0.6" row spacing. Product page:
+<a href="https://www.olimex.com/Products/RaspberryPi/PICO/RP2350-PICO2-BB48/open-source-hardware" target="_blank" rel="noopener noreferrer">https://www.olimex.com/Products/RaspberryPi/PICO/RP2350-PICO2-BB48/open-source-hardware</a>,
+open-source hardware: <a href="https://github.com/OLIMEX/RP2350-PICO2-BB48" target="_blank" rel="noopener noreferrer">https://github.com/OLIMEX/RP2350-PICO2-BB48</a>. Datasheets and the module's
+schematic and BOM are in <a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/olimex/" target="_blank" rel="noopener noreferrer"><code>docs/olimex/</code></a>. The bench board is <strong>A2 silicon</strong>, so
+erratum RP2350-E9 applies — see <a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/BUS-INTERFACE-HW.md" target="_blank" rel="noopener noreferrer">Bus interface hardware</a>. The BB48R's
+own BOM is not published (the Olimex BOM is the base BB48) — see <a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/HARDWARE.md" target="_blank" rel="noopener noreferrer">Hardware</a>.</p>
+<p>Raspberry Pi SDK and tools used:</p>
+<ul>
+<li>C SDK documentation: <a href="https://www.raspberrypi.com/documentation/microcontrollers/c_sdk.html" target="_blank" rel="noopener noreferrer">https://www.raspberrypi.com/documentation/microcontrollers/c_sdk.html</a></li>
+<li>pico-sdk: <a href="https://github.com/raspberrypi/pico-sdk" target="_blank" rel="noopener noreferrer">https://github.com/raspberrypi/pico-sdk</a> — <strong>2.3.0</strong> (2026-07-03)</li>
+<li>picotool: <a href="https://github.com/raspberrypi/picotool" target="_blank" rel="noopener noreferrer">https://github.com/raspberrypi/picotool</a> — 2.3.0</li>
+<li>FreeRTOS-Kernel (Raspberry Pi fork): <a href="https://github.com/raspberrypi/FreeRTOS-Kernel" target="_blank" rel="noopener noreferrer">https://github.com/raspberrypi/FreeRTOS-Kernel</a></li>
+</ul>
+<h2 id="readme-the-board-rev1">The board (rev1)</h2>
+<p><strong><a href="https://retrocorelabs.github.io/LOKI/docs/hardware/loki-rev1-ibom.html" target="_blank" rel="noopener noreferrer">Open the interactive BOM</a></strong> — board
+front and back with every part, track and net. <strong><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/FILES.md" target="_blank" rel="noopener noreferrer">Board files</a></strong> — everything to
+download in one place.</p>
+<p><a href="https://retrocorelabs.github.io/LOKI/docs/hardware/loki-rev1-ibom.html" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/RetroCoreLabs/LOKI/main/docs/hardware/loki-rev1-ibom.png" alt="Interactive BOM of LOKI rev1"></a></p>
+<p>Gerbers, placement file and BOM for JLCPCB:
+<a href="https://github.com/RetroCoreLabs/LOKI/blob/main/hardware/kicad/rev1/vector-rev1/LOKI-manufacturing/" target="_blank" rel="noopener noreferrer"><code>hardware/kicad/rev1/vector-rev1/LOKI-manufacturing/</code></a>.</p>
+<p>JLCPCB's quote for five boards (green, Economic PCBA, 2026-12-26): PCB 8.00 + PCBA 128.19 =
+<strong>136.19 USD, 27.24 USD a board</strong> assembled; roughly 50 USD for a finished card with its two modules,
+before shipping and tax. Every fee and every part: <a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/COST.md" target="_blank" rel="noopener noreferrer">docs/COST.md</a>.</p>
+<h3 id="readme-testing-a-new-board-hwtest">Testing a new board (<code>hwtest</code>)</h3>
+<p>Power a new board up step by step with the <a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/BRINGUP-REV1.md" target="_blank" rel="noopener noreferrer">power-up checklist</a> first. Then,
+<strong>on the bench only</strong> (never in a running ND), test the logic from the USB console with the default
+firmware:</p>
+<pre><code>advanced on        hwtest is an advanced command
+hwtest bench       allow the tests that drive the board (once per boot)
+hwtest all         BD loopback (all 24 bits, latches and drivers) + control lines: PASS/FAIL
+hwtest help        the single tests: pins, watch, loop, ctl, bd, assert, int, daisy, esp
+</code></pre>
+<p>Put 1 kΩ to 5 V on J1 A20 (BAPR) for <code>hwtest loop</code>, and on A18, A19, A20 and C18 for <code>hwtest ctl</code>.
+Failures are reported per bit or line with the J1 pin to look at.</p>
+<h2 id="readme-about-the-nd-100-bus">About the ND-100 bus</h2>
+<p>The ND-100 bus is asynchronous: a cycle must finish within <strong>8 µs</strong> (the bus controller's
+timeout). The card's firmware runs FreeRTOS on both RP2350 cores; the bus loop is a task pinned to
+core 1 at top priority, and PIO handles the short windows. Disc and terminal work is done on core 0,
+so the bus never waits for it. Interrupts are answered with IDENT cycles
+through a daisy chain; LOKI uses one PIO state machine and a mask of pending levels, with no CPLD.
+Details: <a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/BUS-PROTOCOL.md" target="_blank" rel="noopener noreferrer">Bus protocol</a> and <a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">Firmware architecture</a>.</p>
+<h2 id="readme-documentation">Documentation</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Document</th><th>What it covers</th></tr></thead><tbody><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">Firmware architecture</a></td><td>design idea, cores and tasks, CMake source sets, crash reports</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/BUS-PROTOCOL.md" target="_blank" rel="noopener noreferrer">Bus protocol</a></td><td>ND-100 bus phases, IOX, IDENT, DMA; links to the C-connector signal reference in NDInsight</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/BUS-SCENARIOS.md" target="_blank" rel="noopener noreferrer">Bus scenarios</a></td><td>what the card does in every kind of bus cycle</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/BUS-INTERFACE-HW.md" target="_blank" rel="noopener noreferrer">Bus interface hardware</a></td><td>glue logic, latches, drive review, DBUS bit order, IDENT and E9 decisions</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/PIO-BUS-ENGINE.md" target="_blank" rel="noopener noreferrer">PIO bus engine</a></td><td>the PIO engine, the ownership arbiter, the gpio back end</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/HARDWARE.md" target="_blank" rel="noopener noreferrer">Hardware</a></td><td>board rev1: files to order, chips and why, pin list, connectors, mechanics, BOM</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/COST.md" target="_blank" rel="noopener noreferrer">Cost</a></td><td>what a batch of five rev1 boards costs at JLCPCB: the quote, every fee and every part</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/STORAGE-AND-MEDIA.md" target="_blank" rel="noopener noreferrer">Storage and media</a></td><td>SD card, DMA and cache, media manager, NDFS, what ND's disc test asks of the SMD controller</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/CONFIGURATION.md" target="_blank" rel="noopener noreferrer">Configuration</a></td><td>devices, thumbwheels, memory card, disc images; kept in flash and on the SD card</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/OBSERVABILITY.md" target="_blank" rel="noopener noreferrer">Observability</a></td><td>debug stream, dashboard, log file, timekeeping, LEDs</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/CONSOLE-REFERENCE.md" target="_blank" rel="noopener noreferrer">Console reference</a></td><td>every console command</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/TESTING.md" target="_blank" rel="noopener noreferrer">Testing</a></td><td>host tests, bus harness, hardware tests, driving the board</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/BRINGUP-REV1.md" target="_blank" rel="noopener noreferrer">First-board bring-up</a></td><td>power-up checklist for a new board and the <code>hwtest</code> bench tests</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/TANG-RIG.md" target="_blank" rel="noopener noreferrer">Tang rig</a></td><td>the Tang Nano 20K bring-up rig</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/FACTS-AND-SOURCES.md" target="_blank" rel="noopener noreferrer">Facts and sources</a></td><td>checked facts with their proof, where outside sources live</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/LOKI/blob/main/hardware/kicad/README.md" target="_blank" rel="noopener noreferrer">KiCad projects</a></td><td>how the KiCad folders are laid out</td></tr></tbody></table>
+<p>Reference material (ND manuals, backplane photos, datasheets) lives in the NDInsight repository —
+see <a href="https://github.com/RetroCoreLabs/LOKI/blob/main/docs/FACTS-AND-SOURCES.md" target="_blank" rel="noopener noreferrer">Facts and sources</a>.</p>
+<h3 id="readme-related-repositories">Related repositories</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Repo</th><th>Role</th></tr></thead><tbody><tr><td><a href="https://github.com/RetroCoreLabs/NDDeviceCore" target="_blank" rel="noopener noreferrer">NDDeviceCore</a></td><td>portable device cores (submodule at <code>lib/NDDeviceCore</code>)</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/norskdata-ndfs" target="_blank" rel="noopener noreferrer">norskdata-ndfs</a></td><td>ND filesystem library (submodule at <code>lib/norskdata-ndfs</code>)</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/nd-120" target="_blank" rel="noopener noreferrer">nd-120</a></td><td>ND-120 CPU in Verilog, the Verilator gates that prove the cores, and the Tang rig gateware</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/ODIN" target="_blank" rel="noopener noreferrer">ODIN</a></td><td>the CPU card: the ND-120 in an FPGA, for slot 1</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/Bifrost" target="_blank" rel="noopener noreferrer">Bifrost</a></td><td>a four-slot ND-100 backplane</td></tr><tr><td>RetroWire</td><td>the wiring helper for the Tang rig's 33 wires</td></tr></tbody></table>
+<h2 id="readme-documentation-site">Documentation site</h2>
+<p><a href="https://retrocorelabs.github.io/LOKI/" target="_blank" rel="noopener noreferrer">https://retrocorelabs.github.io/LOKI/</a> is built from the Markdown files of this repository by
+MkDocs with the Material theme, on every push to <code>main</code> (<code>.github/workflows/docs.yml</code>). The page
+tree on the left is made from the folders: a new <code>.md</code> file under <code>docs/</code> is on the site without
+further work. What is on the site and what is left out, and the addresses of the earlier site that
+are forwarded, are in <code>docs-site/mkdocs.yml</code>.</p>
+<p>Build it before pushing a change to a document, from the repository root, into a folder outside the
+checkout. It must end without a warning:</p>
+<pre><code>python -m venv ../loki-site-venv
+../loki-site-venv/bin/pip install -r docs-site/requirements.txt
+../loki-site-venv/bin/mkdocs build --strict -f docs-site/mkdocs.yml -d ../loki-site-out
+</code></pre>
+<p>On Windows the two programs are in <code>..\loki-site-venv\Scripts\</code>.</p>
+<h2 id="readme-contributing">Contributing</h2>
+<p>Issues and pull requests are welcome. The device cores in <code>lib/NDDeviceCore</code> stay free of
+pico-sdk, FreeRTOS and stdio, and a change to a bus pin, a polarity or a default is named in the pull request.</p>
+<h2 id="readme-licence">Licence</h2>
+<p>MIT — see <a href="https://github.com/RetroCoreLabs/LOKI/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>. Olimex hardware files under <code>docs/olimex/</code> are Olimex's,
+redistributed under their own licence from the OSHW repo linked above.</p>7:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"LOKI\",\"description\":\"A controller card for the Norsk Data ND-100, ND-110 and ND-120 that emulates paper tape, floppy, SMD, Winchester and SCSI disks with an RP2350 microcontroller, and keeps the disks as image files on a microSD card. The first boards are made and the firmware runs on them on the bench. The card has not been in an ND-100 backplane yet.\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"Cross-platform\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"},\"author\":{\"@type\":\"Organization\",\"name\":\"RetroCore Labs\"},\"image\":\"https://retrocorelabs.github.io/images/projects/loki.png\",\"url\":\"https://retrocorelabs.github.io/projects/loki/\",\"downloadUrl\":\"https://github.com/RetroCoreLabs/LOKI\",\"codeRepository\":\"https://github.com/RetroCoreLabs/LOKI\",\"programmingLanguage\":[\"RP2350\",\"ESP32-S3\",\"C\",\"FreeRTOS\",\"KiCad\"],\"keywords\":\"norsk-data, nd-100, disk-controller, scsi, floppy, hardware\"}"}}],["$","div",null,{"className":"site-wrap pt-10 pb-20","children":[["$","$L5",null,{"href":"/projects","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"← All projects"}],["$","header",null,{"className":"mt-5 mb-8 flex flex-col gap-3","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-3","children":[["$","h1",null,{"className":"site-title","children":["LOKI",false]}],["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2.5 py-0.5 text-xs bg-[#fbe6bd] text-[#573700]","children":"In progress"}]]}],["$","p",null,{"className":"text-xl leading-normal text-soft max-w-3xl","children":"A plug-in card that replaces the disk, floppy and tape controllers of a real ND-100"}],["$","div",null,{"className":"flex flex-wrap gap-3 mt-1","children":["$undefined",["$","a",null,{"href":"https://github.com/RetroCoreLabs/LOKI","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"$15","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Source on GitHub"]}],["$","a",null,{"href":"https://retrocorelabs.github.io/LOKI/","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 448 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M448 360V24c0-13.3-10.7-24-24-24H96C43 0 0 43 0 96v320c0 53 43 96 96 96h328c13.3 0 24-10.7 24-24v-16c0-7.5-3.5-14.3-8.9-18.7-4.2-15.4-4.2-59.3 0-74.7 5.4-4.3 8.9-11.1 8.9-18.6zM128 134c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm0 64c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm253.4 250H96c-17.7 0-32-14.3-32-32 0-17.6 14.4-32 32-32h285.4c-1.9 17.1-1.9 46.9 0 64z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Documentation"]}]]}]]}],"$undefined",["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_280px] gap-10 lg:gap-14","children":[["$","article",null,{"className":"min-w-0 max-w-[72ch]","children":[false,[["$","div",null,{"className":"flex items-center justify-between gap-4 pb-2 mb-6 border-b border-line text-xs text-muted","children":[["$","span",null,{"children":"From the repository README"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs/LOKI/blob/main/README.md","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1.5 hover:text-ink hover:underline underline-offset-4","children":["View on GitHub ",["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 512 512","className":"w-2.5 h-2.5","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M432,320H400a16,16,0,0,0-16,16V448H64V128H208a16,16,0,0,0,16-16V80a16,16,0,0,0-16-16H48A48,48,0,0,0,0,112V464a48,48,0,0,0,48,48H400a48,48,0,0,0,48-48V336A16,16,0,0,0,432,320ZM488,0h-128c-21.37,0-32.05,25.91-17,41l35.73,35.73L135,320.37a24,24,0,0,0,0,34L157.67,377a24,24,0,0,0,34,0L435.28,133.32,471,169c15,15,41,4.5,41-17V24A24,24,0,0,0,488,0Z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]]}]]}],["$","div",null,{"className":"post-body readme","dangerouslySetInnerHTML":{"__html":"$16"}}]]]}],["$","aside",null,{"className":"lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto self-start flex flex-col gap-7 text-sm pr-1","children":[["$","span",null,{"className":"relative block overflow-hidden rounded-md bg-panel w-full aspect-video shrink-0","children":["$","$L17",null,{"src":"/images/projects/loki.png","alt":"","fill":true,"sizes":"280px","className":"object-cover object-top"}]}],["$","nav",null,{"aria-label":"Jump to","children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Jump to"}],["$","ol",null,{"className":"flex flex-col gap-1","children":[["$","li","readme-why-it-exists",{"className":"","children":["$","a",null,{"href":"#readme-why-it-exists","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Why it exists"}]}],["$","li","readme-what-you-can-use-it-for",{"className":"","children":["$","a",null,{"href":"#readme-what-you-can-use-it-for","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"What you can use it for"}]}],["$","li","readme-status",{"className":"","children":["$","a",null,{"href":"#readme-status","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Status"}]}],["$","li","readme-prerequisites",{"className":"","children":["$","a",null,{"href":"#readme-prerequisites","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Prerequisites"}]}],["$","li","readme-quick-start",{"className":"","children":["$","a",null,{"href":"#readme-quick-start","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Quick start"}]}],["$","li","readme-building-from-source",{"className":"","children":["$","a",null,{"href":"#readme-building-from-source","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Building from source"}]}],["$","li","readme-repository-layout",{"className":"","children":["$","a",null,{"href":"#readme-repository-layout","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Repository layout"}]}],["$","li","readme-the-module--olimex-rp2350-pico2-bb48r",{"className":"","children":["$","a",null,{"href":"#readme-the-module--olimex-rp2350-pico2-bb48r","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"The module — Olimex RP2350-PICO2-BB48R"}]}],["$","li","readme-the-board-rev1",{"className":"","children":["$","a",null,{"href":"#readme-the-board-rev1","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"The board (rev1)"}]}],["$","li","readme-testing-a-new-board-hwtest",{"className":"pl-3","children":["$","a",null,{"href":"#readme-testing-a-new-board-hwtest","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Testing a new board (hwtest)"}]}],["$","li","readme-about-the-nd-100-bus",{"className":"","children":["$","a",null,{"href":"#readme-about-the-nd-100-bus","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"About the ND-100 bus"}]}],["$","li","readme-documentation",{"className":"","children":["$","a",null,{"href":"#readme-documentation","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Documentation"}]}],["$","li","readme-related-repositories",{"className":"pl-3","children":["$","a",null,{"href":"#readme-related-repositories","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Related repositories"}]}],["$","li","readme-documentation-site",{"className":"","children":["$","a",null,{"href":"#readme-documentation-site","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Documentation site"}]}],["$","li","readme-contributing",{"className":"","children":["$","a",null,{"href":"#readme-contributing","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Contributing"}]}],["$","li","readme-licence",{"className":"","children":["$","a",null,{"href":"#readme-licence","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Licence"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Facts"}],["$","dl",null,{"children":[["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Status"}],["$","dd",null,{"className":"text-ink text-right","children":["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2 py-0.5 text-[11px] bg-[#fbe6bd] text-[#573700]","children":"In progress"}]}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Kind"}],["$","dd",null,{"className":"text-ink text-right","children":"Hardware"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Language"}],["$","dd",null,{"className":"text-ink text-right","children":"C"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Built with"}],["$","dd",null,{"className":"text-ink text-right","children":"RP2350, ESP32-S3, FreeRTOS, KiCad"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Stars"}],["$","dd",null,{"className":"text-ink text-right","children":0}]]}],false]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Links"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/LOKI","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Source on GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/LOKI/releases","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Releases"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://retrocorelabs.github.io/LOKI/","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Documentation"}]}],"$undefined"]}]]}],"$undefined",["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Related projects"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li","bifrost",{"children":["$","$L5",null,{"href":"/projects/bifrost/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"Bifrost"}]}],["$","li","nd-120-in-fpga",{"children":["$","$L5",null,{"href":"/projects/nd-120-in-fpga/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"ND-120 in FPGA"}]}],["$","li","hdlcgw",{"children":["$","$L5",null,{"href":"/projects/hdlcgw/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"HDLCGW"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Tags"}],["$","ul",null,{"className":"flex flex-wrap gap-1.5","children":[["$","li","norsk-data",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"norsk-data"}],["$","li","nd-100",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"nd-100"}],["$","li","disk-controller",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"disk-controller"}],["$","li","scsi",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"scsi"}],["$","li","floppy",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"floppy"}],["$","li","hardware",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"hardware"}]]}]]}]]}]]}]]}]]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+b:null
+14:{"metadata":[["$","title","0",{"children":"LOKI | RetroCore Labs"}],["$","meta","1",{"name":"description","content":"A plug-in card that replaces the disk, floppy and tape controllers of a real ND-100"}],["$","meta","2",{"name":"author","content":"RetroCore Labs"}],["$","meta","3",{"name":"keywords","content":"norsk-data,nd-100,disk-controller,scsi,floppy,hardware,RP2350,ESP32-S3,C,FreeRTOS,KiCad,hardware"}],["$","meta","4",{"name":"creator","content":"RetroCore Labs"}],["$","meta","5",{"name":"publisher","content":"RetroCore Labs"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","meta","7",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://retrocorelabs.github.io/projects/loki/"}],["$","meta","9",{"property":"og:title","content":"LOKI"}],["$","meta","10",{"property":"og:description","content":"A controller card for the Norsk Data ND-100, ND-110 and ND-120 that emulates paper tape, floppy, SMD, Winchester and SCSI disks with an RP2350 microcontroller, and keeps the disks as image files on a microSD card. The first boards are made and the firmware runs on them on the bench. The card has not been in an ND-100 backplane yet."}],["$","meta","11",{"property":"og:url","content":"https://retrocorelabs.github.io/projects/loki/"}],["$","meta","12",{"property":"og:image","content":"https://retrocorelabs.github.io/images/projects/loki.png"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:image:alt","content":"LOKI"}],["$","meta","16",{"property":"og:type","content":"article"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"LOKI"}],["$","meta","19",{"name":"twitter:description","content":"A plug-in card that replaces the disk, floppy and tape controllers of a real ND-100"}],["$","meta","20",{"name":"twitter:image","content":"https://retrocorelabs.github.io/images/projects/loki.png"}],["$","link","21",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16"}]],"error":null,"digest":"$undefined"}
+e:{"metadata":"$14:metadata","error":null,"digest":"$undefined"}

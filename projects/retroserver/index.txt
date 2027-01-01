@@ -1,0 +1,418 @@
+1:"$Sreact.fragment"
+2:I[1459,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","177","static/chunks/app/layout-caf240b8ca398b90.js"],"default"]
+3:I[7555,[],""]
+4:I[1295,[],""]
+5:I[6874,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","63","static/chunks/63-a6d614c217d96198.js","419","static/chunks/app/projects/%5Bslug%5D/page-aee31b189e51a1e7.js"],""]
+8:I[9665,[],"MetadataBoundary"]
+a:I[9665,[],"OutletBoundary"]
+d:I[4911,[],"AsyncMetadataOutlet"]
+f:I[9665,[],"ViewportBoundary"]
+11:I[6614,[],""]
+:HL["/_next/static/css/6f50bd80ea458666.css","style"]
+6:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z0:{"P":null,"b":"daJY3uapYkE6qpZ9N175U","p":"","c":["","projects","retroserver",""],"i":false,"f":[[["",{"children":["projects",{"children":[["slug","retroserver","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6f50bd80ea458666.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"min-h-screen","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement,m=matchMedia(\"(prefers-color-scheme: dark)\");function f(){var t=null;try{t=localStorage.getItem(\"retrocore.theme\")}catch(e){}if(t?t===\"dark\":m.matches)d.dataset.theme=\"dark\";else delete d.dataset.theme}f();m.addEventListener(\"change\",f)})()"}}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"logo\":\"https://retrocorelabs.github.io/images/og-image.png\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations. Open-source emulators, FPGA implementations, and hardware projects.\",\"sameAs\":[\"https://github.com/RetroCoreLabs\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"Customer Support\",\"url\":\"https://retrocorelabs.github.io/contact/\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"RetroCore Labs\"}}"}}],["$","$L2",null,{}],["$","main",null,{"className":"min-h-[calc(100vh-5rem)]","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-wrap py-24 flex flex-col items-start gap-5","children":[["$","p",null,{"className":"text-lg font-semibold","children":"404"}],["$","h1",null,{"className":"site-title","children":"This page is not here"}],["$","p",null,{"className":"text-xl text-soft max-w-2xl","children":"The address may be old, or the page may have moved. Every project is listed on the projects page."}],["$","$L5",null,{"href":"/projects","className":"site-button mt-2","children":"← All projects"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"border-t border-ink bg-ground","children":["$","div",null,{"className":"site-wrap py-10 flex flex-col sm:flex-row items-center justify-between gap-6","children":[["$","div",null,{"className":"flex flex-col items-center sm:items-start gap-1","children":[["$","span",null,{"className":"text-lg font-bold","children":"RetroCore Labs"}],["$","span",null,{"className":"text-sm text-muted","children":["© ",2027," RetroCore Labs. All rights reserved."]}]]}],["$","div",null,{"className":"flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-ink","children":[["$","$L5",null,{"href":"/","className":"hover:underline underline-offset-4","children":"Home"}],["$","$L5",null,{"href":"/norsk-data","className":"hover:underline underline-offset-4","children":"Norsk Data"}],["$","$L5",null,{"href":"/projects","className":"hover:underline underline-offset-4","children":"Projects"}],false,["$","$L5",null,{"href":"/about","className":"hover:underline underline-offset-4","children":"About"}],["$","$L5",null,{"href":"/contact","className":"hover:underline underline-offset-4","children":"Contact"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"GitHub","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"$6","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}],["$","a",null,{"href":"https://www.youtube.com/@InvalidNopCode","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"YouTube channel InvalidNopCode","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 576 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}]]}]]}]}]]}]]}]]}],{"children":["projects",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","retroserver","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L7",["$","$L8",null,{"children":"$L9"}],null,["$","$La",null,{"children":["$Lb","$Lc",["$","$Ld",null,{"promise":"$@e"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","Po5QDfpG8V1ZG6vPDnceN",{"children":[["$","$Lf",null,{"children":"$L10"}],null]}],null]}],false]],"m":"$undefined","G":["$11","$undefined"],"s":false,"S":true}
+12:"$Sreact.suspense"
+13:I[4911,[],"AsyncMetadata"]
+9:["$","$12",null,{"fallback":null,"children":["$","$L13",null,{"promise":"$@14"}]}]
+c:null
+18:I[3063,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","63","static/chunks/63-a6d614c217d96198.js","419","static/chunks/app/projects/%5Bslug%5D/page-aee31b189e51a1e7.js"],"Image"]
+15:T447,{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RetroServer","description":"A server that speaks the protocols of old machines: TNFS for an Atari, Commodore 64 or Spectrum with a FujiNet, Econet for the BBC Micro, DriveWire for the Color Computer and Dragon, XMSG for Norsk Data machines, and dial-up internet over a modem. All of them share the same storage, users and rights: a folder, a disk image or a remote share. RetroAdmin, a desktop program, watches and controls the server.","applicationCategory":"DeveloperApplication","operatingSystem":"Cross-platform","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"RetroCore Labs"},"image":"https://retrocorelabs.github.io/images/projects/retroserver.png","url":"https://retrocorelabs.github.io/projects/retroserver/","downloadUrl":"https://github.com/RetroCoreLabs/RetroServer","codeRepository":"https://github.com/RetroCoreLabs/RetroServer","programmingLanguage":["C#",".NET","Avalonia"],"keywords":"file-server, tnfs, econet, drivewire, xmsg, norsk-data, networking"}16:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z17:T523c,
+<p><strong>A server for retro machines.</strong> Two applications: a service that serves <strong>TNFS</strong>, <strong>Econet/AUN</strong> and <strong>DriveWire</strong>
+from any storage RetroIO can mount, runs an <strong>XMSG Ethernet hub</strong> and is an <strong>XMSG node</strong> on a Norsk Data network,
+and offers <strong>dial-up</strong> internet to machines that call in with a modem; and a desktop app to administer it.</p>
+<p>
+
+
+
+<a href="#readme-the-two-applications">Applications</a> · <a href="#readme-what-it-does">What it does</a> · <a href="#readme-prerequisites">Prerequisites</a> · <a href="#readme-how-it-fits-together">How it fits together</a> · <a href="#readme-about-tnfs-and-econet">About TNFS and Econet</a></p>
+<!-- A 5-15 second recording: RetroServer starting, a real machine mounting a share, and
+     RetroAdmin showing the session. Under 10 MB. Uncomment when the capture exists.
+![RetroServer starting, a retro machine mounting a share over TNFS, and RetroAdmin showing the live session.](docs/images/readme/demo.gif)
+-->
+<h2 id="readme-how-this-code-was-written">How this code was written</h2>
+<p>Some of the code in this repository was written with the help of AI, mostly Claude (Anthropic).
+Ronny Hansen directs the work, tests it against real hardware and emulators, and is responsible for
+what is in the repository. We say so plainly so you know what you are using.</p>
+<h2 id="readme-why-this-repo-exists">Why this repo exists</h2>
+<p>An 8-bit machine with a network adapter - a FujiNet on an Atari, a Pi-based bridge on a BBC Micro - can reach files
+over the network, but only in its own protocol. TNFS and Econet are what those machines speak.</p>
+<p>RetroServer serves both from the same storage: a plain directory, a disk image, a remote share, or a mix of them at
+once. The machine sees a filesystem and knows nothing about what is behind it.</p>
+<p>The protocol and storage work lives in <a href="https://github.com/RetroCoreLabs/RetroIO" target="_blank" rel="noopener noreferrer">RetroIO</a> and is consumed here as
+NuGet packages. This repository is the <strong>hosting</strong> and the <strong>administration</strong>.</p>
+<h2 id="readme-the-two-applications">The two applications</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Application</th><th>What it is</th><th>README</th></tr></thead><tbody><tr><td><code>RetroServer</code></td><td>The server: TNFS, Econet, DriveWire, the XMSG hub and node, dial-up; a REST and SignalR management API</td><td><a href="https://github.com/RetroCoreLabs/RetroServer/blob/main/src/RetroServer.Service/README.md" target="_blank" rel="noopener noreferrer">README</a></td></tr><tr><td><code>RetroAdmin</code></td><td>Avalonia desktop app to watch and administer a running server</td><td><a href="https://github.com/RetroCoreLabs/RetroServer/blob/main/src/RetroAdmin.Desktop/README.md" target="_blank" rel="noopener noreferrer">README</a></td></tr></tbody></table>
+<hr>
+<h2 id="readme-what-it-does">What it does</h2>
+<h3 id="readme-the-server">The server</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Part</th><th>What it gives a retro machine</th><th>Default port</th><th>Settings file</th><th>Off by default</th></tr></thead><tbody><tr><td><strong>TNFS</strong></td><td>Files over the Trivial Network File System (Atari, C64, Spectrum with a FujiNet or similar)</td><td>UDP and TCP 16384</td><td><code>tnfs-config.json</code></td><td>yes</td></tr><tr><td><strong>Econet / AUN</strong></td><td>A Level-3 Econet file server for BBC Micro, Master or BeebEm (<code>*I AM</code>, <code>*CAT</code>, <code>*LOAD</code>)</td><td>UDP 32768</td><td><code>econet-config.json</code></td><td>yes</td></tr><tr><td><strong>DriveWire</strong></td><td>CoCo and Dragon disk images over TCP, as an emulator's Becker port connects</td><td>TCP 65504</td><td><code>drivewire-config.json</code></td><td>yes</td></tr><tr><td><strong>XMSG hub</strong></td><td>A virtual Ethernet segment that Norsk Data machines join over TCP (in RetroCore: <code>device add ETH 0 --net=tcp:HOST:PORT</code>), with an optional uplink to another hub, a TLS port with a login (off by default, TCP 5012; the uplink can use TLS too) and a pcap capture of every frame. It is the same hub as the stand-alone <code>xmsghub</code> program (RetroIO's <code>RetroIO.Protocols.Xmsg.Hub</code> package), so <code>xmsghub</code> is only needed on a computer without RetroServer. The hub runs inside the RetroServer process, so a restart of RetroServer drops every machine joined to it; run <code>xmsghub</code> for a hub that stays up while RetroServer restarts</td><td>TCP 5010 (TLS 5012)</td><td><code>xmsghub-config.json</code></td><td>yes</td></tr><tr><td><strong>XMSG node</strong></td><td>RetroServer as one XMSG machine with its own system number: it joins the hub, takes HDLC lines over TCP from machines that dial in and dials out to others, any number at once, and passes datagrams on between them (see <code>src/docs/XMSG-NODE-LINKS.md</code>), runs the TAD terminal server, and opens a port that client and server programs connect to with a shared token, over TCP with gRPC and protobuf, from any language; HDLC lines and the program port can run inside TLS, with a login for other computers (for example <code>xmsg-echo</code> in RetroIO; see <code>src/docs/XMSG-PLUGIN-SERVERS.md</code>)</td><td>TCP 5011 for programs</td><td><code>xmsgnode-config.json</code></td><td>yes</td></tr><tr><td><strong>Dial-up ISP</strong></td><td>A machine dials in with its modem (<code>ATDT host:port</code>), logs in with a RetroServer user that has the dial-up right, and gets SLIP onto one subnet with NAT to the internet; <code>.2</code> on the subnet reaches this computer</td><td>TCP 6400</td><td><code>dialup-config.json</code></td><td>yes</td></tr><tr><td><strong>Management API</strong></td><td>REST and SignalR for RetroAdmin and anything else that speaks HTTP; Swagger page at <code>/swagger</code></td><td>HTTP 5000, HTTPS 5001</td><td><code>appsettings.json</code></td><td>no</td></tr></tbody></table>
+<ul>
+<li><strong>One storage, every protocol.</strong> A plain directory, a disk image, a remote share or Azure Blob Storage, or a mix
+of them, mounted as volumes (Econet discs are listed in <code>econet-config.json</code> <code>Discs[]</code>).</li>
+<li><strong>One identity.</strong> Every protocol and the management API log in against RetroIDP users and groups.</li>
+<li><strong>Firewall and limits.</strong> A firewall with allow and block lists and network (CIDR) rules runs before
+authentication, so a refused host never presents credentials. Limits cap TCP connections, sessions in total,
+sessions per address and idle time; an audit log records security events.</li>
+<li><strong>Three ways to run it:</strong> a console app, a <strong>Windows service</strong> (<code>RetroServer --install</code> and <code>--uninstall</code>,
+from an elevated prompt; the same exe, no banners as a service), or a <strong>Linux Docker container</strong>
+(<a href="https://github.com/RetroCoreLabs/RetroServer/blob/main/src/docs/DOCKER.md" target="_blank" rel="noopener noreferrer">docs/DOCKER.md</a>).</li>
+<li><strong>Statistics and logs</strong> look the same for every part (named, labelled metrics with the log beside them) and can
+be sent to an OpenTelemetry collector (<a href="https://github.com/RetroCoreLabs/RetroServer/blob/main/src/docs/TELEMETRY.md" target="_blank" rel="noopener noreferrer">docs/TELEMETRY.md</a>).</li>
+<li><strong>Build identity.</strong> <code>--version</code>, <code>--help</code>, the start-up log and the banner show the version, git commit, branch,
+uncommitted changes and build date. <code>GET /version</code> and <code>GET /health</code> answer without a login.</li>
+</ul>
+<h3 id="readme-retroadmin">RetroAdmin</h3>
+<p>A desktop window that signs in to a server (local or on another machine) over HTTP and SignalR, shows live data as
+it happens, and edits the settings. Pages:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Group</th><th>Pages</th></tr></thead><tbody><tr><td>Watch</td><td>Dashboard, TNFS Monitor (graphs over 12 hours, a week, a month), Econet Monitor, XMSG Hub (frames), Telemetry, Logs (live, filtered)</td></tr><tr><td>Serve</td><td>Volumes, Who Sees What (home, public and other folders per storage), Files and Rights (owner, friends and everybody else, R W A C D and the lock, on any file or folder), Norsk Data Disk Packs (folders, disk images and floppies from the Norsk Data archive), Mounted Volumes, Users &#x26; Groups. See <a href="https://github.com/RetroCoreLabs/RetroServer/blob/main/src/docs/STORAGE.md" target="_blank" rel="noopener noreferrer">docs/STORAGE.md</a></td></tr><tr><td>Settings</td><td>Settings (TNFS and Econet), DriveWire, XMSG Node (including where disk images are unpacked), Limits and Audit, Firewall, Start-up File (log levels, file storage)</td></tr><tr><td>Control</td><td>Start and stop the server from the window</td></tr></tbody></table>
+<h3 id="readme-command-line">Command line</h3>
+<p><code>RetroServer --help</code> lists every setting the server reads. Any <code>Protocol:Key</code> can be given for one run, for
+example <code>--Tnfs:Enabled=true --Tnfs:RootDirectory=D:\disks</code>, or as an environment variable
+(<code>Telemetry__OtlpEndpoint=...</code>). <code>RETROFS_DATA_PATH</code> moves the data folder that holds the settings files, the
+identity store and the logs.</p>
+<p>TNFS runs over UDP and TCP, each switched on its own and each listening on the addresses given
+(<code>tnfs-config.json</code>: <code>EnableUdp</code>, <code>EnableTcp</code>, <code>UdpBindAddresses</code>, <code>TcpBindAddresses</code>; default both on, on
+<code>0.0.0.0</code>). For one run: <code>--Tnfs:EnableTcp=false</code>, or <code>--Tnfs:UdpBindAddresses=127.0.0.1</code> to keep it to this
+machine; several addresses are comma separated, and an address that cannot be read stops the start. Over TCP
+each message goes as its bare bytes, with no length in front, the same as tnfsd and FujiNet.</p>
+<h3 id="readme-planned">Planned</h3>
+<p>Not built or not proven yet, so not claimed as working:</p>
+<ul>
+<li>PPP for dial-up, traffic out to the internet through the dial-up NAT (not tested), and a bridge from dial-up
+to the real LAN.</li>
+</ul>
+<hr>
+<h2 id="readme-status">Status</h2>
+<p>No tagged release yet, so the release and download badges above are empty until the first
+<code>v*</code> tag is pushed. Both applications build and run.</p>
+<ul>
+<li><strong>The solution builds in Release with no errors</strong> (warnings count as errors).</li>
+<li><strong>The protocols are tested in RetroIO, not here.</strong> This repository hosts and administers;
+one test project covers the admin app. See <a href="#readme-tests">Tests</a> for the last count.</li>
+<li><strong>Every protocol starts off.</strong> Each one is switched on in its settings file or for one run with
+<code>--&#x3C;Protocol>:Enabled=true</code>. <code>RetroServer --help</code> lists
+every setting.</li>
+<li><strong>CI:</strong> the build workflow runs <code>python src/eng/check-docs.py</code>, packs RetroIO and RetroFrame from their own
+public repositories into a local package folder, and then runs <code>./build.ps1</code>, the same script a developer and
+the release job run.</li>
+<li><strong>Docker:</strong> a Linux image, built and started by the CI build: <a href="https://github.com/RetroCoreLabs/RetroServer/blob/main/src/docs/DOCKER.md" target="_blank" rel="noopener noreferrer">docs/DOCKER.md</a>.</li>
+<li><strong>XMSG programs:</strong> <a href="https://github.com/RetroCoreLabs/RetroServer/blob/main/src/docs/XMSG-PLUGIN-SERVERS.md" target="_blank" rel="noopener noreferrer">how a program of your own joins the node</a>.</li>
+</ul>
+<hr>
+<h2 id="readme-prerequisites">Prerequisites</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>#</th><th>Requirement</th><th>Needed for</th><th>How to check</th></tr></thead><tbody><tr><td>P1</td><td>.NET SDK as pinned in <code>src/global.json</code></td><td>Everything</td><td><code>dotnet --info</code></td></tr><tr><td>P2</td><td>PowerShell 7+</td><td><code>build.ps1</code></td><td><code>$PSVersionTable.PSVersion</code></td></tr><tr><td>P3</td><td><strong>RetroIO and RetroFrame packed to the local feed</strong> (<code>localfeed</code>, the folder beside the repositories; <code>src/nuget.config</code> names it). Each has <code>src/eng/publish-local.ps1 -Feed &#x3C;folder></code></td><td>Restore</td><td><code>dir ..\localfeed</code></td></tr><tr><td>P4</td><td><code>.\src\build.ps1</code> run</td><td>Testing the published exes</td><td><code>dir src\publish\win-x64\*.exe</code></td></tr><tr><td>P5</td><td>Free ports for each protocol you switch on: TNFS 16384, Econet UDP 32768, DriveWire TCP 65504, XMSG hub TCP 5010 (TLS 5012), XMSG node TCP 5011, dial-up TCP 6400</td><td>Serving</td><td><code>netstat -ano | findstr 16384</code></td></tr><tr><td>P6</td><td>A free HTTP port for the management API</td><td><code>RetroAdmin</code>, Swagger</td><td>Default URLs are printed at start-up</td></tr><tr><td>P7</td><td>Something to serve</td><td>Anything useful</td><td>A directory, or a disk image</td></tr><tr><td>P8</td><td>A Windows desktop session</td><td><code>RetroAdmin</code> only</td><td>It is an Avalonia app</td></tr><tr><td>P9</td><td><strong>A real 8-bit machine or an emulator</strong></td><td>An end-to-end test</td><td>FujiNet, a BBC Micro, or BeebEm</td></tr></tbody></table>
+<pre><code class="hljs language-powershell"># from the repository root
+.\src\build.ps1                          # build, test, publish both apps
+src\publish\win-x64\RetroServer.exe      # run the server
+</code></pre>
+<p>Until the RetroIO and RetroFrame packages are on nuget.org they come from the local feed. CI builds that feed
+itself from the two public repositories (see Status).</p>
+<hr>
+<h2 id="readme-how-it-fits-together">How it fits together</h2>
+<pre><code class="hljs language-mermaid">flowchart LR
+    subgraph CLIENTS["Retro machines"]
+        ATARI["An Atari / C64 / Spectrum&#x3C;br/>with a network adapter"]
+        BBC["A BBC Micro or Master,&#x3C;br/>or BeebEm"]
+        COCO["A CoCo or Dragon,&#x3C;br/>or an emulator"]
+        ND["Norsk Data machines&#x3C;br/>and emulators"]
+        MODEM["A machine with&#x3C;br/>a modem"]
+    end
+
+    subgraph SERVER["RetroServer"]
+        TNFS["TNFS server&#x3C;br/>UDP 16384"]
+        ECO["Econet file server&#x3C;br/>AUN over UDP"]
+        DW["DriveWire server&#x3C;br/>TCP 65504"]
+        HUB["XMSG hub and node&#x3C;br/>TCP 5010 and 5011"]
+        DIAL["Dial-up ISP&#x3C;br/>TCP 6400"]
+        API["Management API&#x3C;br/>REST + SignalR"]
+    end
+
+    VFS["RetroVFS&#x3C;br/>one namespace"]
+    DIR["A directory"]
+    IMG["A disk image"]
+    REMOTE["A remote share"]
+
+    ADMIN["RetroAdmin&#x3C;br/>desktop administration"]
+
+    ATARI -->|"TNFS"| TNFS
+    BBC -->|"Econet / AUN"| ECO
+    COCO -->|"DriveWire"| DW
+    ND -->|"XMSG over Ethernet"| HUB
+    MODEM -->|"ATDT, then SLIP"| DIAL
+    TNFS --> VFS
+    ECO --> VFS
+    DW --> IMG
+    VFS --> DIR
+    VFS --> IMG
+    VFS --> REMOTE
+    ADMIN -->|"HTTP + SignalR"| API
+
+    classDef ext   fill:#E91E63,stroke:#AD1457,stroke-width:2px,color:#fff
+    classDef core  fill:#009688,stroke:#00695C,stroke-width:2px,color:#fff
+    classDef media fill:#9C27B0,stroke:#7B1FA2,stroke-width:2px,color:#fff
+    classDef app   fill:#2196F3,stroke:#1565C0,stroke-width:2px,color:#fff
+
+    class ATARI,BBC,COCO,ND,MODEM ext
+    class TNFS,ECO,DW,HUB,DIAL,API core
+    class VFS core
+    class DIR,IMG,REMOTE media
+    class ADMIN app
+</code></pre>
+<p><strong>One storage namespace, two file protocols.</strong> A file added through TNFS is visible over Econet, because both are
+views of the same mounted volumes. DriveWire serves disk images from its own
+drive list, and the XMSG parts and dial-up carry network traffic rather than files.</p>
+<hr>
+<h2 id="readme-identity-is-shared">Identity is shared</h2>
+<p>Both protocols authenticate against <strong>RetroIDP</strong> — the same users, groups and passwords. Econet's <code>*I AM</code> resolves
+to a <code>RetroUser</code> (case-insensitively); a TNFS mount authenticates the same way; the management API issues bearer
+tokens for the same accounts.</p>
+<pre><code class="hljs language-mermaid">flowchart LR
+    IAM["Econet *I AM"]
+    MOUNT["TNFS MOUNT"]
+    LOGIN["Management API login"]
+    IDP["RetroIDP&#x3C;br/>GUID-based users and groups"]
+    OWN["File ownership,&#x3C;br/>quotas, permissions"]
+
+    IAM --> IDP
+    MOUNT --> IDP
+    LOGIN --> IDP
+    IDP --> OWN
+
+    classDef ext  fill:#E91E63,stroke:#AD1457,stroke-width:2px,color:#fff
+    classDef app  fill:#2196F3,stroke:#1565C0,stroke-width:2px,color:#fff
+    classDef core fill:#009688,stroke:#00695C,stroke-width:2px,color:#fff
+    classDef ok   fill:#4CAF50,stroke:#2E7D32,stroke-width:2px,color:#fff
+
+    class IAM,MOUNT ext
+    class LOGIN app
+    class IDP core
+    class OWN ok
+</code></pre>
+<p>The GUID is what makes that safe: rename a user, or reach them through a different protocol's spelling of the name,
+and the ownership does not move. See
+<a href="https://github.com/RetroCoreLabs/RetroIO/blob/main/src/RetroIO.Identity/README.md" target="_blank" rel="noopener noreferrer"><code>RetroIO.Identity</code></a>.</p>
+<hr>
+<h2 id="readme-what-cannot-be-tested-here">What cannot be tested here</h2>
+<p><strong>Nothing in this family speaks AUN as a client of a full Econet session.</strong> We serve Econet and can watch it, but
+testing it end to end needs a BBC Micro, a Master, or BeebEm.</p>
+<p>TNFS has no such gap: <a href="https://github.com/RetroCoreLabs/RetroIO/blob/main/src/tools/RetroIO.Tools.TnfsStress/README.md" target="_blank" rel="noopener noreferrer"><code>tnfs-stress</code></a> loads it hard, and
+<code>RetroCommander</code> is a TNFS client.</p>
+<hr>
+<h2 id="readme-tests">Tests</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Project</th><th>Covers</th></tr></thead><tbody><tr><td><code>src/tests/RetroAdmin.Desktop.Tests</code></td><td>The admin app: sign-in and server connection, the server start/stop controllers, settings pages (every server setting must have a page field), firewall and limits, DriveWire drive list, telemetry and XMSG hub rows, build identity</td></tr></tbody></table>
+<p>Run them with <code>dotnet test RetroServer.slnx -c Release -nodeReuse:false</code>, from <code>src/</code>.</p>
+<p>The protocols and the storage are tested in RetroIO. A protocol bug found here should become a test <strong>there</strong> —
+this repository hosts and administers; it does not implement.</p>
+<h2 id="readme-about-tnfs-and-econet">About TNFS and Econet</h2>
+<p><strong>TNFS</strong> - the Trivial Network File System - is how a 1980s 8-bit machine reaches files over
+a modern IP network. It is deliberately simple, runs over UDP, and is what a FujiNet cartridge
+in an Atari, or a similar adapter in a Commodore or a Spectrum, speaks when it mounts a remote
+disk.</p>
+<p><strong>Econet</strong> is Acorn's network from 1981, used to connect BBC Micros in British schools - one
+of the first local networks most people in the UK ever touched. <strong>AUN</strong> (Acorn Universal
+Networking) carries Econet over UDP/IP, so a real BBC Micro with a bridge, or an emulator, can
+reach a modern server. A Level-3 Econet file server provides the <code>*</code> commands a BBC user
+typed: <code>*I AM</code>, <code>*CAT</code>, <code>*LOAD</code>.</p>
+<hr>
+<h2 id="readme-conventions">Conventions</h2>
+<ul>
+<li><code>python src/eng/check-docs.py</code> checks every link and diagram here.</li>
+<li><strong>The documentation site</strong> (<a href="https://retrocorelabs.github.io/RetroServer/" target="_blank" rel="noopener noreferrer">https://retrocorelabs.github.io/RetroServer/</a>, built by
+<code>.github/workflows/docs.yml</code>) is these Markdown files, placed by <code>src/eng/gen_docs_site.py</code>. A new <code>.md</code> file must
+be added to the page list or the excluded list in that script, or <code>python src/eng/gen_docs_site.py --check</code>
+fails. Build it with <code>python src/eng/gen_docs_site.py</code> and then
+<code>mkdocs build --strict -f src/docs-site/build-site/mkdocs.yml -d &#x3C;a folder outside the checkout></code>.</li>
+</ul>
+<h2 id="readme-contributing">Contributing</h2>
+<p>See <a href="https://github.com/RetroCoreLabs/RetroServer/blob/main/.github/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">CONTRIBUTING.md</a> for how to get a build running, what the code is
+expected to look like, and what will get a change sent back. A security problem goes through
+<a href="https://github.com/RetroCoreLabs/RetroServer/blob/main/.github/SECURITY.md" target="_blank" rel="noopener noreferrer">SECURITY.md</a> and never a public issue.</p>
+<h2 id="readme-licence">Licence</h2>
+<p>MIT. See <a href="https://github.com/RetroCoreLabs/RetroServer/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>.</p>7:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$15"}}],["$","div",null,{"className":"site-wrap pt-10 pb-20","children":[["$","$L5",null,{"href":"/projects","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"← All projects"}],["$","header",null,{"className":"mt-5 mb-8 flex flex-col gap-3","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-3","children":[["$","h1",null,{"className":"site-title","children":["RetroServer",false]}],["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2.5 py-0.5 text-xs bg-[#fbe6bd] text-[#573700]","children":"In progress"}]]}],["$","p",null,{"className":"text-xl leading-normal text-soft max-w-3xl","children":"File server for old machines: TNFS, Econet, DriveWire, Norsk Data XMSG and dial-up internet"}],["$","div",null,{"className":"flex flex-wrap gap-3 mt-1","children":[["$","$L5",null,{"href":"/programs/retroserver","className":"site-button","children":"See what it does"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroServer","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"$16","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Source on GitHub"]}],["$","a",null,{"href":"https://retrocorelabs.github.io/RetroServer/","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 448 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M448 360V24c0-13.3-10.7-24-24-24H96C43 0 0 43 0 96v320c0 53 43 96 96 96h328c13.3 0 24-10.7 24-24v-16c0-7.5-3.5-14.3-8.9-18.7-4.2-15.4-4.2-59.3 0-74.7 5.4-4.3 8.9-11.1 8.9-18.6zM128 134c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm0 64c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm253.4 250H96c-17.7 0-32-14.3-32-32 0-17.6 14.4-32 32-32h285.4c-1.9 17.1-1.9 46.9 0 64z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Documentation"]}]]}]]}],"$undefined",["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_280px] gap-10 lg:gap-14","children":[["$","article",null,{"className":"min-w-0 max-w-[72ch]","children":[false,[["$","div",null,{"className":"flex items-center justify-between gap-4 pb-2 mb-6 border-b border-line text-xs text-muted","children":[["$","span",null,{"children":"From the repository README"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroServer/blob/main/README.md","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1.5 hover:text-ink hover:underline underline-offset-4","children":["View on GitHub ",["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 512 512","className":"w-2.5 h-2.5","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M432,320H400a16,16,0,0,0-16,16V448H64V128H208a16,16,0,0,0,16-16V80a16,16,0,0,0-16-16H48A48,48,0,0,0,0,112V464a48,48,0,0,0,48,48H400a48,48,0,0,0,48-48V336A16,16,0,0,0,432,320ZM488,0h-128c-21.37,0-32.05,25.91-17,41l35.73,35.73L135,320.37a24,24,0,0,0,0,34L157.67,377a24,24,0,0,0,34,0L435.28,133.32,471,169c15,15,41,4.5,41-17V24A24,24,0,0,0,488,0Z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]]}]]}],["$","div",null,{"className":"post-body readme","dangerouslySetInnerHTML":{"__html":"$17"}}]]]}],["$","aside",null,{"className":"lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto self-start flex flex-col gap-7 text-sm pr-1","children":[["$","span",null,{"className":"relative block overflow-hidden rounded-md bg-panel w-full aspect-video shrink-0","children":["$","$L18",null,{"src":"/images/projects/retroserver.png","alt":"","fill":true,"sizes":"280px","className":"object-cover object-top"}]}],["$","nav",null,{"aria-label":"Jump to","children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Jump to"}],["$","ol",null,{"className":"flex flex-col gap-1","children":[["$","li","readme-how-this-code-was-written",{"className":"","children":["$","a",null,{"href":"#readme-how-this-code-was-written","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"How this code was written"}]}],["$","li","readme-why-this-repo-exists",{"className":"","children":["$","a",null,{"href":"#readme-why-this-repo-exists","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Why this repo exists"}]}],["$","li","readme-the-two-applications",{"className":"","children":["$","a",null,{"href":"#readme-the-two-applications","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"The two applications"}]}],["$","li","readme-what-it-does",{"className":"","children":["$","a",null,{"href":"#readme-what-it-does","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"What it does"}]}],["$","li","readme-the-server",{"className":"pl-3","children":["$","a",null,{"href":"#readme-the-server","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"The server"}]}],["$","li","readme-retroadmin",{"className":"pl-3","children":["$","a",null,{"href":"#readme-retroadmin","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"RetroAdmin"}]}],["$","li","readme-command-line",{"className":"pl-3","children":["$","a",null,{"href":"#readme-command-line","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Command line"}]}],["$","li","readme-planned",{"className":"pl-3","children":["$","a",null,{"href":"#readme-planned","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Planned"}]}],["$","li","readme-status",{"className":"","children":["$","a",null,{"href":"#readme-status","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Status"}]}],["$","li","readme-prerequisites",{"className":"","children":["$","a",null,{"href":"#readme-prerequisites","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Prerequisites"}]}],["$","li","readme-how-it-fits-together",{"className":"","children":["$","a",null,{"href":"#readme-how-it-fits-together","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"How it fits together"}]}],["$","li","readme-identity-is-shared",{"className":"","children":["$","a",null,{"href":"#readme-identity-is-shared","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Identity is shared"}]}],["$","li","readme-what-cannot-be-tested-here",{"className":"","children":["$","a",null,{"href":"#readme-what-cannot-be-tested-here","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"What cannot be tested here"}]}],["$","li","readme-tests",{"className":"","children":["$","a",null,{"href":"#readme-tests","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Tests"}]}],["$","li","readme-about-tnfs-and-econet",{"className":"","children":["$","a",null,{"href":"#readme-about-tnfs-and-econet","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"About TNFS and Econet"}]}],["$","li","readme-conventions",{"className":"","children":["$","a",null,{"href":"#readme-conventions","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Conventions"}]}],["$","li","readme-contributing",{"className":"","children":["$","a",null,{"href":"#readme-contributing","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Contributing"}]}],["$","li","readme-licence",{"className":"","children":["$","a",null,{"href":"#readme-licence","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Licence"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Facts"}],["$","dl",null,{"children":[["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Status"}],["$","dd",null,{"className":"text-ink text-right","children":["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2 py-0.5 text-[11px] bg-[#fbe6bd] text-[#573700]","children":"In progress"}]}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Kind"}],["$","dd",null,{"className":"text-ink text-right","children":"Tool"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Language"}],["$","dd",null,{"className":"text-ink text-right","children":"C#"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Built with"}],["$","dd",null,{"className":"text-ink text-right","children":".NET, Avalonia"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Stars"}],["$","dd",null,{"className":"text-ink text-right","children":0}]]}],false]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Links"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroServer","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Source on GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroServer/releases","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Releases"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://retrocorelabs.github.io/RetroServer/","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Documentation"}]}],"$undefined"]}]]}],"$undefined",["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Related projects"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li","retrocore",{"children":["$","$L5",null,{"href":"/projects/retrocore/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"RetroCore"}]}],["$","li","retrocommander",{"children":["$","$L5",null,{"href":"/projects/retrocommander/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"RetroCommander"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Tags"}],["$","ul",null,{"className":"flex flex-wrap gap-1.5","children":[["$","li","file-server",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"file-server"}],["$","li","tnfs",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"tnfs"}],["$","li","econet",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"econet"}],["$","li","drivewire",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"drivewire"}],["$","li","xmsg",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"xmsg"}],["$","li","norsk-data",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"norsk-data"}],["$","li","networking",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"networking"}]]}]]}]]}]]}]]}]]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+b:null
+14:{"metadata":[["$","title","0",{"children":"RetroServer | RetroCore Labs"}],["$","meta","1",{"name":"description","content":"File server for old machines: TNFS, Econet, DriveWire, Norsk Data XMSG and dial-up internet"}],["$","meta","2",{"name":"author","content":"RetroCore Labs"}],["$","meta","3",{"name":"keywords","content":"file-server,tnfs,econet,drivewire,xmsg,norsk-data,networking,C#,.NET,Avalonia,tool"}],["$","meta","4",{"name":"creator","content":"RetroCore Labs"}],["$","meta","5",{"name":"publisher","content":"RetroCore Labs"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","meta","7",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://retrocorelabs.github.io/projects/retroserver/"}],["$","meta","9",{"property":"og:title","content":"RetroServer"}],["$","meta","10",{"property":"og:description","content":"A server that speaks the protocols of old machines: TNFS for an Atari, Commodore 64 or Spectrum with a FujiNet, Econet for the BBC Micro, DriveWire for the Color Computer and Dragon, XMSG for Norsk Data machines, and dial-up internet over a modem. All of them share the same storage, users and rights: a folder, a disk image or a remote share. RetroAdmin, a desktop program, watches and controls the server."}],["$","meta","11",{"property":"og:url","content":"https://retrocorelabs.github.io/projects/retroserver/"}],["$","meta","12",{"property":"og:image","content":"https://retrocorelabs.github.io/images/projects/retroserver.png"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:image:alt","content":"RetroServer"}],["$","meta","16",{"property":"og:type","content":"article"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"RetroServer"}],["$","meta","19",{"name":"twitter:description","content":"File server for old machines: TNFS, Econet, DriveWire, Norsk Data XMSG and dial-up internet"}],["$","meta","20",{"name":"twitter:image","content":"https://retrocorelabs.github.io/images/projects/retroserver.png"}],["$","link","21",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16"}]],"error":null,"digest":"$undefined"}
+e:{"metadata":"$14:metadata","error":null,"digest":"$undefined"}

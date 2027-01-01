@@ -1,0 +1,366 @@
+1:"$Sreact.fragment"
+2:I[1459,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","177","static/chunks/app/layout-caf240b8ca398b90.js"],"default"]
+3:I[7555,[],""]
+4:I[1295,[],""]
+5:I[6874,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","63","static/chunks/63-a6d614c217d96198.js","419","static/chunks/app/projects/%5Bslug%5D/page-aee31b189e51a1e7.js"],""]
+8:I[9665,[],"MetadataBoundary"]
+a:I[9665,[],"OutletBoundary"]
+d:I[4911,[],"AsyncMetadataOutlet"]
+f:I[9665,[],"ViewportBoundary"]
+11:I[6614,[],""]
+:HL["/_next/static/css/6f50bd80ea458666.css","style"]
+6:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z0:{"P":null,"b":"daJY3uapYkE6qpZ9N175U","p":"","c":["","projects","retroterm",""],"i":false,"f":[[["",{"children":["projects",{"children":[["slug","retroterm","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6f50bd80ea458666.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"min-h-screen","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement,m=matchMedia(\"(prefers-color-scheme: dark)\");function f(){var t=null;try{t=localStorage.getItem(\"retrocore.theme\")}catch(e){}if(t?t===\"dark\":m.matches)d.dataset.theme=\"dark\";else delete d.dataset.theme}f();m.addEventListener(\"change\",f)})()"}}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"logo\":\"https://retrocorelabs.github.io/images/og-image.png\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations. Open-source emulators, FPGA implementations, and hardware projects.\",\"sameAs\":[\"https://github.com/RetroCoreLabs\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"Customer Support\",\"url\":\"https://retrocorelabs.github.io/contact/\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"RetroCore Labs\"}}"}}],["$","$L2",null,{}],["$","main",null,{"className":"min-h-[calc(100vh-5rem)]","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-wrap py-24 flex flex-col items-start gap-5","children":[["$","p",null,{"className":"text-lg font-semibold","children":"404"}],["$","h1",null,{"className":"site-title","children":"This page is not here"}],["$","p",null,{"className":"text-xl text-soft max-w-2xl","children":"The address may be old, or the page may have moved. Every project is listed on the projects page."}],["$","$L5",null,{"href":"/projects","className":"site-button mt-2","children":"← All projects"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"border-t border-ink bg-ground","children":["$","div",null,{"className":"site-wrap py-10 flex flex-col sm:flex-row items-center justify-between gap-6","children":[["$","div",null,{"className":"flex flex-col items-center sm:items-start gap-1","children":[["$","span",null,{"className":"text-lg font-bold","children":"RetroCore Labs"}],["$","span",null,{"className":"text-sm text-muted","children":["© ",2027," RetroCore Labs. All rights reserved."]}]]}],["$","div",null,{"className":"flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-ink","children":[["$","$L5",null,{"href":"/","className":"hover:underline underline-offset-4","children":"Home"}],["$","$L5",null,{"href":"/norsk-data","className":"hover:underline underline-offset-4","children":"Norsk Data"}],["$","$L5",null,{"href":"/projects","className":"hover:underline underline-offset-4","children":"Projects"}],false,["$","$L5",null,{"href":"/about","className":"hover:underline underline-offset-4","children":"About"}],["$","$L5",null,{"href":"/contact","className":"hover:underline underline-offset-4","children":"Contact"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"GitHub","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"$6","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}],["$","a",null,{"href":"https://www.youtube.com/@InvalidNopCode","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"YouTube channel InvalidNopCode","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 576 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}]]}]]}]}]]}]]}]]}],{"children":["projects",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","retroterm","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L7",["$","$L8",null,{"children":"$L9"}],null,["$","$La",null,{"children":["$Lb","$Lc",["$","$Ld",null,{"promise":"$@e"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","oE7XPTPBtB4hvbbpZS3xM",{"children":[["$","$Lf",null,{"children":"$L10"}],null]}],null]}],false]],"m":"$undefined","G":["$11","$undefined"],"s":false,"S":true}
+12:"$Sreact.suspense"
+13:I[4911,[],"AsyncMetadata"]
+9:["$","$12",null,{"fallback":null,"children":["$","$L13",null,{"promise":"$@14"}]}]
+c:null
+18:I[3063,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","63","static/chunks/63-a6d614c217d96198.js","419","static/chunks/app/projects/%5Bslug%5D/page-aee31b189e51a1e7.js"],"Image"]
+15:T448,{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RetroTerm","description":"A terminal program that behaves like the terminals old machines expect: Tandberg TDV 1200, 2215 and 2200, the DEC VT family, Tektronix 4014 and IBM 3270, built from the original manuals. It connects over Telnet, SSH, TN3270 or a serial port, with a 120-key Tandberg keyboard on screen in twelve national layouts, Kermit file transfer and scripts. An MCP server inside the program lets an AI assistant use the terminal too.","applicationCategory":"DeveloperApplication","operatingSystem":"Cross-platform","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"RetroCore Labs"},"image":"https://retrocorelabs.github.io/images/projects/retroterm.png","url":"https://retrocorelabs.github.io/projects/retroterm/","downloadUrl":"https://github.com/RetroCoreLabs/RetroTerm","codeRepository":"https://github.com/RetroCoreLabs/RetroTerm","programmingLanguage":["C#",".NET","Avalonia"],"keywords":"terminal, tdv, vt100, tektronix, ibm-3270, sintran, norsk-data"}16:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z17:T67e3,
+
+
+<p><strong><a href="https://retrocorelabs.github.io/RetroTerm/" target="_blank" rel="noopener noreferrer">Documentation site</a></strong> - the API reference of every project, generated from the XML comments, beside the guides, the terminal references and the transcribed manuals; built from this repository by <code>.github/workflows/docs.yml</code>.</p>
+<p><strong>RetroTerm is a terminal emulator that puts a 1980s Tandberg TDV or DEC VT screen on a modern
+desktop, so you can talk to a real Norsk Data machine - or an emulated one - the way its users
+did, and let a script or an LLM do the typing when you would rather not.</strong></p>
+<p><a href="#readme-what-you-can-use-it-for">What it does</a> · <a href="#readme-quick-start">Quick start</a> · <a href="#readme-status">Status</a> · <a href="#readme-building-from-source">Building</a> · <a href="#readme-about-the-tdv-and-vt-terminals">About the terminals</a></p>
+<!-- A 5-15 second recording: RetroTerm opening a connection to a SINTRAN host, the TDV2200
+     screen drawing, a command typed. Under 10 MB. Uncomment when the capture exists.
+![RetroTerm connected to a SINTRAN III system over telnet, the TDV2200 screen drawing a directory listing.](docs/images/readme/demo.gif)
+-->
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroTerm/main/docs/images/welcome-screen.png" alt="RetroTerm on Windows showing its welcome screen: the RETROTERM banner in green block letters, the list of emulated terminals, protocols, graphics and features, and the build stamp."></p>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroTerm/main/docs/images/virtual-keyboard.png" alt="The TDV 2200 virtual keyboard, Norwegian NOTIS layout: every key drawn as a button with the PC key it is bound to, the function key rows, the editing block, the numeric pad and the status lamps."></p>
+<h2 id="readme-why-it-exists">Why it exists</h2>
+<p>A Norsk Data ND-100 or ND-500 does not talk to a PC. It talks to a <strong>Tandberg TDV terminal</strong> -
+a TDV2200, a TDV2215, a TDV1200 - and SINTRAN III's screen handling, its function keys, its
+protected fields and its national character sets all assume one is on the other end of the
+line. Point an ordinary terminal emulator at one and you get a screen that is almost right, with
+the cursor in the wrong place and the keys that matter doing nothing.</p>
+<p>RetroTerm is the TDV, done from the manuals. The escape sequences, the 120-key keyboard with
+its twelve national layouts, the smooth-scroll modes, the message LEDs. Beside it sit the DEC
+VT family and the Tektronix 4014, built the same way - from the specification, with the test
+that proves each claim, and without claiming the features a real one did not have.</p>
+<p>It is also built to be <strong>driven</strong>. Every running RetroTerm hosts an MCP server, so an LLM can
+open a session, type, and wait on the <strong>rendered screen</strong> instead of guessing at a byte stream;
+and the same commands are a script language, a console, and a generated help page, because
+each one is written once.</p>
+<h2 id="readme-what-you-can-use-it-for">What you can use it for</h2>
+<ul>
+<li><strong>Log in to a real Norsk Data machine</strong> over Telnet, SSH or a serial line, with the
+terminal SINTRAN expects - TDV2200, TDV2215 or TDV1200 - and a keyboard that sends what the
+TDV keys sent.</li>
+<li><strong>Use it as an ordinary VT</strong> against anything else: VT52, VT100, VT102, VT220, VT240,
+VT320, VT340, VT420, xterm and xterm-256color, selectable per connection.</li>
+<li><strong>Draw</strong>: Tektronix 4014 storage-tube graphics, ReGIS, Sixel, and the Norsk Data TDV2200
+graphics planes.</li>
+<li><strong>Automate a session</strong>: <code>.rts</code> scripts with SEND, WAITFOR on the rendered screen, variables,
+branches and retries - run from the IDE-style editor, the console, or on connect.</li>
+<li><strong>Let an LLM run the terminal</strong>: the MCP server on <code>http://127.0.0.1:5715/mcp</code> exposes
+every command as a tool, including Kermit transfers, the protocol trace, the OPCOM debugger
+and the ND-100 gateway.</li>
+<li><strong>Transfer files with Kermit</strong>, trace the protocol with unique log ids, and debug an
+ND-100 through OPCOM - registers, memory, CPU control, boot.</li>
+</ul>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroTerm/main/docs/images/hero.gif" alt="RetroTerm at work, recorded live: a NOTIS-BG chart on a TDV 2200, LED editing PLANC on the ND-500, Unix tools in an xterm, TSO and ISPF on an IBM 3279, and a Kermit transfer to SINTRAN III."></p>
+<p>More in <a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/TOUR.md" target="_blank" rel="noopener noreferrer">the tour</a>.</p>
+<h3 id="readme-the-terminals">The terminals</h3>
+<p>Selectable today, in Connection → Manage Connections → Terminal: <strong>VT52, VT100, VT102, VT220,
+VT240, VT320, VT340, VT420, xterm, xterm-256color, TDV1200, TDV2215, TDV2200, TEK4014</strong>.</p>
+<p>That list is read from <code>EmulatorFactory.AvailableEmulators</code> rather than typed into the dialog. It
+had been typed in, and said VT100, TDV2200 and TDV2215 only - so ten of these terminals were built,
+tested and described here as shipped while nobody could actually pick one for a connection.
+<code>TerminalTypeIsSelectableTests</code> now fails if the dialog and the factory ever disagree again.</p>
+<p>The table is the planned set against what actually exists, ordered by
+dependency, not preference, so each one reuses what the ones above it forced into place.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>#</th><th>Terminal</th><th>State</th></tr></thead><tbody><tr><td>1</td><td>ANSI / ECMA-48</td><td>Core is solid - against an outside set of conformance tests the disagreements went from 97 to 8, of which 7 are deliberate representation differences. No selectable profile entry yet.</td></tr><tr><td>2</td><td>DEC VT100</td><td><strong>Shipped</strong></td></tr><tr><td>3</td><td>DEC VT220</td><td><strong>Shipped</strong> - identifies as VT200-family and its DA reply names the four extensions it really has: 132 columns, selective erase, downloadable character sets, and user-defined keys. The printer port and the national replacement sets are absent, so it does not claim them.</td></tr><tr><td>4</td><td>xterm / xterm-256color</td><td><strong>Shipped</strong> - selectable as <code>XTERM</code> and <code>XTERM-256COLOR</code>. OSC colour queries, bracketed paste, focus reporting, mouse tracking (9/1000/1002/1003) with the SGR encoding, host-commanded resize. It identifies as VT100-class rather than claiming the VT420 features it does not have.</td></tr><tr><td>5</td><td>Tandberg TDV2200/9 (text)</td><td><strong>Shipped</strong></td></tr><tr><td>6</td><td>TDV2200 graphics (Norsk Data)</td><td><strong>Working end to end</strong> - <code>ESC "</code> ground mode, graphics planes, detection reply, Tektronix vector drawing. Six <code>ESC "</code> modes are implemented (6, 8, 9, 10, 17, 24); the rest are counted rather than guessed at, because the spec names them without their parameter meanings.</td></tr><tr><td>7</td><td>Tektronix 4010/4014</td><td><strong>Shipped</strong> - selectable as <code>TEK4014</code> at the real 74×35 geometry. Storage-tube behaviour, <code>ESC FF</code> erase, <code>ESC ENQ</code> five-byte report, <code>ESC SUB</code> crosshair. Character sizes and the alternate-column text wrap are not implemented.</td></tr><tr><td>8</td><td>Tandberg TDV2215</td><td><strong>Shipped</strong></td></tr><tr><td>9</td><td>Tandberg TDV1200</td><td><strong>Shipped</strong> - the C0 control codes a TDV moves its cursor with now work outside 2115 mode too, per the 2215 manual section 8.4.</td></tr><tr><td>10</td><td>DEC VT240/VT241</td><td><strong>Shipped</strong> - selectable as <code>VT240</code>: a VT220 with ReGIS. Pair it with a single-phosphor theme and the drawing collapses to the phosphor with the text, as a one-gun screen had to. Sixel is not claimed - no source here confirms a VT240 had it.</td></tr><tr><td>11</td><td>DEC VT320</td><td><strong>Shipped</strong> - selectable as <code>VT320</code>. Answers as service class 63, the VT300 family, from DEC's own table in the VT330/VT340 Programmer Reference. It claims 132 columns, selective erase, the downloadable character set and user-defined keys, and each of those four is tested. The printer port and national replacement sets are not built, so they are not claimed; ReGIS and Sixel are what separate the VT330/VT340 from this machine. Page memory included.</td></tr><tr><td>12</td><td>DEC VT340</td><td><strong>Sixel and ReGIS shipped</strong> - selectable as <code>VT340</code>. Sixel images land at the cursor; ReGIS draws vectors, circles and colour on a plane of its own. The ReGIS commands that draw are implemented and the rest are counted, readable through the emulator.</td></tr><tr><td>13</td><td>DEC VT420</td><td><strong>Margins shipped</strong> - selectable as <code>VT420</code>. DECLRMM and DECSLRM confine printing, wrapping AND editing to a column range: insert/delete character stop at the margins, and insert/delete line move only the columns inside the region. <code>CSI s</code> correctly stays SCOSC when the mode is off. The whole rectangle family is in: DECFRA, DECERA, DECSERA, DECCRA, DECCARA, DECRARA and DECSACE - whose default extent is a STREAM, not a rectangle.</td></tr><tr><td>14</td><td>DEC VT52 / VT102</td><td><strong>Both shipped.</strong> <code>VT52</code>: single-letter escapes, <code>ESC Y</code> direct addressing through the parser's raw-byte path, <code>ESC / Z</code> identification - and a VT-family terminal can drop into it with DECANM. <code>VT102</code>: answers <code>CSI ? 6 c</code>, so a host knows it may use the editing sequences instead of redrawing whole lines.</td></tr><tr><td>15</td><td>IBM 3270</td><td><strong>Built</strong> - a connection with the <code>TN3270</code> protocol gets an IBM 3278 terminal (models 2 to 5), with fields, PF/PA keys, EBCDIC code pages, IND$FILE transfers, copy and cut that blank only input fields, editable key maps and recording what you type as a script, from the IBM manuals now kept in <code>docs/spec/IBM3270/</code>. Tested against MVS 3.8J (TK5) on Hercules. Start with <a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/IBM3270-INTRODUCTION.md" target="_blank" rel="noopener noreferrer">the 3270 introduction</a>.</td></tr></tbody></table>
+<h3 id="readme-keyboard-connections-and-the-rest">Keyboard, connections, and the rest</h3>
+<ul>
+<li><strong>Virtual keyboard</strong>: 120+ key TDV keyboard with 12 national layouts (ND-246), and a key
+binding system that maps any PC key combination to any TDV key. Keyboard → Key Reference
+lists what every PC key sends, generated from the same table the keyboard uses.</li>
+<li><strong>Backspace</strong>: a TDV sends DEL, which SINTRAN erases on, and the PC Left arrow sends BS (cursor
+left only) - the same shared PC key map as ndterm and the RetroCore TDV 2200. A VT sends BS.
+A TDV is 80 by 25 and a VT 80 by 24, wherever the type is picked.</li>
+<li><strong>Connections</strong>: Telnet (RFC 854, with NAWS and TERMINAL-TYPE negotiation), SSH (password
+authentication, host key verification on first use), and a serial port.</li>
+<li><strong>Text</strong>: selection by character, word, line or rectangle; scrollback search with regular
+expressions (F3 / Shift+F3); copy and paste with control characters stripped.</li>
+<li><strong>Smooth scrolling</strong>: the TDV STEP and SMOOTH modes (NDSSM).</li>
+</ul>
+<h3 id="readme-automation-mcp-and-scripting">Automation: MCP and scripting</h3>
+<ul>
+<li><strong>MCP server</strong>: every running RetroTerm hosts one on <code>http://127.0.0.1:5715/mcp</code>. An LLM
+such as Claude Code can open sessions as visible tabs, type commands, and wait for prompts on
+the <strong>rendered screen</strong> instead of guessing at the raw byte stream.</li>
+<li><strong>Script language</strong> (<code>.rts</code>): SEND (verbatim; <code>\r \n \t \e \xHH \NNN</code> escapes), SENDRAW,
+SENDKEY, WAITFOR / WAITIDLE (rendered-screen matching, all times in <strong>milliseconds</strong>),
+variables with IF/ELSE, LABEL/GOTO/GOSUB, <code>ontimeout=</code> retry loops, <code>into=</code> capture - and a
+stop-on-failure runner that hands the live session back for interactive debugging.</li>
+<li><strong>One command, four places</strong>: each command is a script verb <strong>and</strong> a console command <strong>and</strong> an MCP
+tool <strong>and</strong> its own generated help. Add a class once; it appears everywhere.</li>
+<li><strong>Beyond the terminal</strong>, MCP and scripts also drive stored connections (CONNECT, CONNSAVE),
+Kermit transfers (SENDFILE, RECEIVEFILE), the protocol monitor with unique incremental log
+ids (TRACESTART, TRACEREAD <code>sinceid=</code>), the OPCOM debugger (registers, memory, CPU control,
+boot), TDV keyboard bindings (KEYBIND) and the ND-100 gateway (GATEWAY).</li>
+<li><strong>Tools</strong>: View → Script Editor (syntax highlighting, live validation, generated help panel,
+per-tab run target), Script Console, MCP Log. Scripts can auto-run on connect and disconnect
+per stored connection.</li>
+<li>The setup, the full tool list and the language reference are in
+<strong><a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/MCP-AND-SCRIPTING.md" target="_blank" rel="noopener noreferrer">MCP and Scripting</a></strong>.</li>
+</ul>
+<h3 id="readme-using-the-mcp-server">Using the MCP server</h3>
+<ul>
+<li><strong>Transport</strong>: streamable HTTP at <code>http://127.0.0.1:5715/mcp</code>, listening on 127.0.0.1 only.
+On by default; File → Preferences... → MCP tab turns it off or changes the port, from the
+next start. If two copies of RetroTerm run, only the first one gets the port.</li>
+<li><strong>Claude Code</strong>: <code>claude mcp add --transport http retroterm http://127.0.0.1:5715/mcp</code>
+(add <code>--scope user</code> for every project), then <code>/mcp</code> to see it connected.</li>
+<li><strong>Claude Desktop, VS Code, Cursor and other clients</strong>: the configuration for each is in
+<a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/MCP-AND-SCRIPTING.md#11-connecting-a-client" target="_blank" rel="noopener noreferrer">MCP and Scripting, section 1.1</a>. Claude
+Desktop needs a small bridge program, because it only starts stdio servers.</li>
+<li><strong>54 tools</strong>: six hand-written ones (<code>terminal_open</code>, <code>terminal_close</code>, <code>terminal_list</code>,
+<code>terminal_build</code>, <code>terminal_run_script</code>, <code>terminal_scripts</code>) and one <code>terminal_&#x3C;name></code> tool for
+each of the 48 script commands. Every tool is listed with its arguments in
+<a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/MCP-AND-SCRIPTING.md#12-the-tools" target="_blank" rel="noopener noreferrer">section 1.2</a>.</li>
+<li><strong>The program</strong>: the published exe is <code>RetroTerm.exe</code>; <code>src\tools\build-release.bat</code> writes it
+to <code>src\publish\</code>.</li>
+</ul>
+<h2 id="readme-status">Status</h2>
+<p>Version <code>1.10.26.11</code>, tagged and released as
+<a href="https://github.com/RetroCoreLabs/RetroTerm/releases/tag/v1.10.26.11" target="_blank" rel="noopener noreferrer">v1.10.26.11</a> with four
+binaries: Windows x64, Linux x64, macOS Intel and macOS Apple silicon.</p>
+<ul>
+<li><strong>The whole solution builds with no warnings</strong>, and the routine test run passes:
+<strong>11,246 tests, 1 skipped, 0 failed, plus 132 in the Kermit suite</strong>, measured 12 December 2026
+without the slow fuzz test, the live TK5 tests and the TDV 2200 firmware cases. Those 654
+firmware cases compare RetroTerm with the real TDV 2200/9 S; 77 still differ, and each one fails
+under its own name.</li>
+<li><strong>Fourteen terminal types are selectable and tested</strong>; the table above says exactly what each
+one claims and what it deliberately does not.</li>
+<li><strong>Telnet, SSH, serial and TN3270 connections work.</strong></li>
+<li><strong>Not yet settled</strong>: the things only a real host or a human eye can - mouse reporting driven by
+a program that actually tracks the pointer, bracketed paste in a real shell, and the flagged
+assumptions in the ND graphics protocol. Each waits on a real host or a person to
+judge it.</li>
+</ul>
+<h2 id="readme-prerequisites">Prerequisites</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>#</th><th>Requirement</th><th>Needed for</th><th>How to check</th></tr></thead><tbody><tr><td>P1</td><td>The .NET SDK. The projects target .NET 10; the build here runs on SDK 10.0.401</td><td>Everything</td><td><code>dotnet --info</code></td></tr><tr><td>P2</td><td>A Windows desktop session for the tests</td><td>The UI tests target <code>net10.0-windows</code>; the application itself also publishes for Linux and macOS, see Current limitations</td><td>Not usable over a plain SSH session</td></tr><tr><td>P3</td><td>Something to connect to</td><td>Anything useful</td><td><code>src/tests/RetroTerm.TestServer</code> is included for exactly this</td></tr></tbody></table>
+<h2 id="readme-quick-start">Quick start</h2>
+<pre><code class="hljs language-powershell"># from the repository root
+dotnet build src\RetroTerm.slnx -nodeReuse:false
+dotnet run --project src\RetroTerm.Desktop\RetroTerm.Desktop.csproj
+</code></pre>
+<p>Then Connection → Manage Connections, pick a terminal type, and connect. If you have no host
+to hand, start the included test server first and connect to it:</p>
+<pre><code class="hljs language-powershell">dotnet run --project src\tests\RetroTerm.TestServer\RetroTerm.TestServer.csproj
+</code></pre>
+<p>Once <code>src\tools\build-release.bat</code> has produced <code>src\publish\</code>,
+<code>src\tools\start-retroterm-with-testserver.bat</code> starts both published executables in one step -
+the test server on port 8080, then the client. What ships with the exe, and how to point an MCP
+client at it, is in <a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/DISTRIBUTION-README.md" target="_blank" rel="noopener noreferrer"><code>docs/DISTRIBUTION-README.md</code></a>.</p>
+<h2 id="readme-building-from-source">Building from source</h2>
+<pre><code class="hljs language-powershell"># build, then run every test
+dotnet build src\RetroTerm.slnx -nodeReuse:false
+dotnet test  src\RetroTerm.slnx -nodeReuse:false
+
+# one test category
+dotnet test --filter "FullyQualifiedName~TDV2200"
+
+# a self-contained Windows x64 build of the client and the test server, into src\publish\
+src\tools\build-release.bat
+</code></pre>
+<div class="markdown-alert markdown-alert-important" dir="auto">
+<p class="markdown-alert-title" dir="auto"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>IMPORTANT</p>
+<p>Pass <code>-nodeReuse:false</code> on every <code>dotnet build</code> and <code>dotnet test</code>. Node reuse is on by
+default and leaves MSBuild worker processes behind that hold a lock on the output DLL; the
+next build then quietly keeps the old binary, and <strong>the tests report green against stale
+code</strong>.</p>
+</div>
+<h3 id="readme-architecture">Architecture</h3>
+<pre><code>+-------------------------------------------+
+|  Desktop UI (Avalonia)                    |  src\RetroTerm.Desktop (net10.0)
++-------------------------------------------+
+|  Protocol Layer (Telnet, SSH, serial,     |  src\RetroTerm.Core.Protocols.* (netstandard2.1 / net10.0)
+|  Kermit, WebSocket, telnet server)        |
++-------------------------------------------+
+|  Core Emulation Layer                     |  src\RetroTerm.Core (netstandard2.1)
+|  (Buffer, Parser, Emulators)              |
++-------------------------------------------+
+</code></pre>
+<ol>
+<li><strong>Zero-allocation parsing</strong>: <code>ReadOnlySpan&#x3C;byte></code> for escape sequences, no LINQ, no <code>foreach</code>.</li>
+<li><strong>Layered</strong>: Core → Protocols → UI, strict dependency direction.</li>
+<li><strong>Two font renderers</strong>: <code>BitmapFontRenderer</code> draws the TDV2200's ROM font, <code>SystemFontRenderer</code> the rest.</li>
+<li><strong>Built from parts</strong>: the TDV emulators are put together from component classes - <code>ProtectedAreas</code>, <code>WorkAreas</code>, <code>MessageLEDs</code> and so on.</li>
+</ol>
+<h2 id="readme-current-limitations">Current limitations</h2>
+<ul>
+<li><strong>IBM 3270</strong>: built and tested against MVS 3.8J (TK5).</li>
+<li><strong>The VT220 and VT320 do not claim a printer port or national replacement character sets</strong>,
+because they are not built. The DA replies say so.</li>
+<li><strong>Tektronix 4014 character sizes and the alternate-column text wrap</strong> are not implemented.</li>
+<li><strong>TDV2200 graphics</strong>: six <code>ESC "</code> modes are implemented; the rest are counted, not guessed at.</li>
+<li><strong>Tested on Windows only.</strong> The workflow builds a self-contained binary for Linux x64 and for
+macOS on Intel and on Apple silicon on each platform's own runner, and runs the one test suite
+with no Windows dependency there, the Kermit suite. The headless UI suite targets
+<code>net10.0-windows</code>, so nobody has yet watched RetroTerm draw a screen on Linux or macOS. The
+macOS binaries are unsigned bare executables, not <code>.app</code> bundles.</li>
+</ul>
+<h2 id="readme-about-the-tdv-and-vt-terminals">About the TDV and VT terminals</h2>
+<p>If none of the names above mean anything, this is what they are.</p>
+<p>A <strong>terminal</strong> is a screen and a keyboard with no computer of its own: it sends each keystroke
+down a line to a machine somewhere else, and draws whatever comes back. From the 1970s to the
+early 1990s that was how almost everyone used a computer, and every manufacturer's terminal had
+its own set of control codes - the escape sequences that move the cursor, clear a field, ring
+the bell, switch character set.</p>
+<p><strong>Tandberg Data</strong>, in Norway, made the <strong>TDV</strong> series for <strong>Norsk Data</strong>, whose ND-100 and
+ND-500 minicomputers ran universities, hospitals, banks and defence across Scandinavia. The
+TDV2200 is the one SINTRAN III - Norsk Data's operating system - was written for: protected
+fields, a 120-key keyboard with national layouts, message LEDs, and a graphics mode. A real ND
+machine still expects one on the other end of the line, which is why this project exists.</p>
+<p><strong>DEC's VT100</strong> (1978) became the standard everyone else imitated; the VT220, VT320, VT420 and
+the graphics VT240 and VT340 followed, and <strong>xterm</strong> is the modern program that still speaks
+their language. The <strong>Tektronix 4014</strong> was a storage-tube graphics terminal: it drew vectors
+onto a phosphor that held the image until erased.</p>
+<p>For the TDV, the manuals are in <code>docs/spec/</code> and the modes, queries and reports are written up, with
+the manual page for each, in
+<a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/TDV-MODES-AND-REPORTS-FROM-THE-MANUALS.md" target="_blank" rel="noopener noreferrer"><code>docs/TDV-MODES-AND-REPORTS-FROM-THE-MANUALS.md</code></a>.</p>
+<h2 id="readme-roadmap">Roadmap</h2>
+<p>Open work is tracked outside this repository. Faults and requests are welcome as GitHub issues.</p>
+<h2 id="readme-documentation">Documentation</h2>
+<ul>
+<li><strong><a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/MCP-AND-SCRIPTING.md" target="_blank" rel="noopener noreferrer">MCP and Scripting</a></strong> - drive RetroTerm from an LLM or with stored scripts</li>
+<li><strong><a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/DISTRIBUTION-README.md" target="_blank" rel="noopener noreferrer">Running the published exe</a></strong> - the README that ships beside the exe: what it writes where, and MCP setup for Claude Code or any client</li>
+<li><strong><a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/ND100-GATEWAY.md" target="_blank" rel="noopener noreferrer">ND-100 gateway</a></strong> and <strong><a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/OPCOM-COMMAND-REFERENCE.md" target="_blank" rel="noopener noreferrer">OPCOM command reference</a></strong></li>
+<li><strong><a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/TDV-MODES-AND-REPORTS-FROM-THE-MANUALS.md" target="_blank" rel="noopener noreferrer">TDV modes and reports</a></strong> and <strong><a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/TDV-KEYBOARD-COMPLETE-REFERENCE.md" target="_blank" rel="noopener noreferrer">TDV keyboard reference</a></strong></li>
+<li><strong><a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/manual-tests/INDEX.md" target="_blank" rel="noopener noreferrer">Manual tests</a></strong> - the by-hand cases, with what each needs and who judges it</li>
+</ul>
+<h2 id="readme-contributing">Contributing</h2>
+<p>See <a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/.github/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">CONTRIBUTING.md</a> for how to get a build running, what the code is
+expected to look like, and what will get a change sent back. A security problem goes through
+<a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/.github/SECURITY.md" target="_blank" rel="noopener noreferrer">SECURITY.md</a>, never a public issue.</p>
+<h2 id="readme-acknowledgements">Acknowledgements</h2>
+<ul>
+<li><strong>Tandberg Data and Norsk Data</strong> - the TDV terminal documentation this is built from</li>
+<li><strong>Digital Equipment Corporation</strong> - the VT terminal specifications</li>
+<li><strong>Thomas Dickey</strong> - the xterm documentation and <code>vttest</code></li>
+</ul>
+<h2 id="readme-licence">Licence</h2>
+<p>MIT. See <a href="https://github.com/RetroCoreLabs/RetroTerm/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>.</p>7:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$15"}}],["$","div",null,{"className":"site-wrap pt-10 pb-20","children":[["$","$L5",null,{"href":"/projects","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"← All projects"}],["$","header",null,{"className":"mt-5 mb-8 flex flex-col gap-3","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-3","children":[["$","h1",null,{"className":"site-title","children":["RetroTerm",false]}],["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2.5 py-0.5 text-xs bg-[#fbe6bd] text-[#573700]","children":"In progress"}]]}],["$","p",null,{"className":"text-xl leading-normal text-soft max-w-3xl","children":"The terminal an old machine expects: Tandberg TDV, DEC VT, Tektronix 4014 and IBM 3270"}],["$","div",null,{"className":"flex flex-wrap gap-3 mt-1","children":[["$","$L5",null,{"href":"/programs/retroterm","className":"site-button","children":"See what it does"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroTerm","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"$16","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Source on GitHub"]}],["$","a",null,{"href":"https://retrocorelabs.github.io/RetroTerm/","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 448 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M448 360V24c0-13.3-10.7-24-24-24H96C43 0 0 43 0 96v320c0 53 43 96 96 96h328c13.3 0 24-10.7 24-24v-16c0-7.5-3.5-14.3-8.9-18.7-4.2-15.4-4.2-59.3 0-74.7 5.4-4.3 8.9-11.1 8.9-18.6zM128 134c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm0 64c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm253.4 250H96c-17.7 0-32-14.3-32-32 0-17.6 14.4-32 32-32h285.4c-1.9 17.1-1.9 46.9 0 64z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Documentation"]}]]}]]}],"$undefined",["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_280px] gap-10 lg:gap-14","children":[["$","article",null,{"className":"min-w-0 max-w-[72ch]","children":[false,[["$","div",null,{"className":"flex items-center justify-between gap-4 pb-2 mb-6 border-b border-line text-xs text-muted","children":[["$","span",null,{"children":"From the repository README"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroTerm/blob/main/README.md","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1.5 hover:text-ink hover:underline underline-offset-4","children":["View on GitHub ",["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 512 512","className":"w-2.5 h-2.5","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M432,320H400a16,16,0,0,0-16,16V448H64V128H208a16,16,0,0,0,16-16V80a16,16,0,0,0-16-16H48A48,48,0,0,0,0,112V464a48,48,0,0,0,48,48H400a48,48,0,0,0,48-48V336A16,16,0,0,0,432,320ZM488,0h-128c-21.37,0-32.05,25.91-17,41l35.73,35.73L135,320.37a24,24,0,0,0,0,34L157.67,377a24,24,0,0,0,34,0L435.28,133.32,471,169c15,15,41,4.5,41-17V24A24,24,0,0,0,488,0Z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]]}]]}],["$","div",null,{"className":"post-body readme","dangerouslySetInnerHTML":{"__html":"$17"}}]]]}],["$","aside",null,{"className":"lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto self-start flex flex-col gap-7 text-sm pr-1","children":[["$","span",null,{"className":"relative block overflow-hidden rounded-md bg-panel w-full aspect-video shrink-0","children":["$","$L18",null,{"src":"/images/projects/retroterm.png","alt":"","fill":true,"sizes":"280px","className":"object-cover object-top"}]}],["$","nav",null,{"aria-label":"Jump to","children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Jump to"}],["$","ol",null,{"className":"flex flex-col gap-1","children":[["$","li","readme-why-it-exists",{"className":"","children":["$","a",null,{"href":"#readme-why-it-exists","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Why it exists"}]}],["$","li","readme-what-you-can-use-it-for",{"className":"","children":["$","a",null,{"href":"#readme-what-you-can-use-it-for","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"What you can use it for"}]}],["$","li","readme-the-terminals",{"className":"pl-3","children":["$","a",null,{"href":"#readme-the-terminals","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"The terminals"}]}],["$","li","readme-keyboard-connections-and-the-rest",{"className":"pl-3","children":["$","a",null,{"href":"#readme-keyboard-connections-and-the-rest","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Keyboard, connections, and the rest"}]}],["$","li","readme-automation-mcp-and-scripting",{"className":"pl-3","children":["$","a",null,{"href":"#readme-automation-mcp-and-scripting","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Automation: MCP and scripting"}]}],["$","li","readme-using-the-mcp-server",{"className":"pl-3","children":["$","a",null,{"href":"#readme-using-the-mcp-server","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Using the MCP server"}]}],["$","li","readme-status",{"className":"","children":["$","a",null,{"href":"#readme-status","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Status"}]}],["$","li","readme-prerequisites",{"className":"","children":["$","a",null,{"href":"#readme-prerequisites","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Prerequisites"}]}],["$","li","readme-quick-start",{"className":"","children":["$","a",null,{"href":"#readme-quick-start","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Quick start"}]}],["$","li","readme-building-from-source",{"className":"","children":["$","a",null,{"href":"#readme-building-from-source","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Building from source"}]}],["$","li","readme-architecture",{"className":"pl-3","children":["$","a",null,{"href":"#readme-architecture","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Architecture"}]}],["$","li","readme-current-limitations",{"className":"","children":["$","a",null,{"href":"#readme-current-limitations","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Current limitations"}]}],["$","li","readme-about-the-tdv-and-vt-terminals",{"className":"","children":["$","a",null,{"href":"#readme-about-the-tdv-and-vt-terminals","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"About the TDV and VT terminals"}]}],["$","li","readme-roadmap",{"className":"","children":["$","a",null,{"href":"#readme-roadmap","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Roadmap"}]}],["$","li","readme-documentation",{"className":"","children":["$","a",null,{"href":"#readme-documentation","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Documentation"}]}],["$","li","readme-contributing",{"className":"","children":["$","a",null,{"href":"#readme-contributing","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Contributing"}]}],["$","li","readme-acknowledgements",{"className":"","children":["$","a",null,{"href":"#readme-acknowledgements","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Acknowledgements"}]}],["$","li","readme-licence",{"className":"","children":["$","a",null,{"href":"#readme-licence","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Licence"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Facts"}],["$","dl",null,{"children":[["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Status"}],["$","dd",null,{"className":"text-ink text-right","children":["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2 py-0.5 text-[11px] bg-[#fbe6bd] text-[#573700]","children":"In progress"}]}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Kind"}],["$","dd",null,{"className":"text-ink text-right","children":"Emulator"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Language"}],["$","dd",null,{"className":"text-ink text-right","children":"C#"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Built with"}],["$","dd",null,{"className":"text-ink text-right","children":".NET, Avalonia"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Stars"}],["$","dd",null,{"className":"text-ink text-right","children":0}]]}],false]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Links"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroTerm","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Source on GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroTerm/releases","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Releases"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://retrocorelabs.github.io/RetroTerm/","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Documentation"}]}],"$undefined"]}]]}],"$undefined",["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Related projects"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li","retrocore",{"children":["$","$L5",null,{"href":"/projects/retrocore/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"RetroCore"}]}],["$","li","retrocommander",{"children":["$","$L5",null,{"href":"/projects/retrocommander/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"RetroCommander"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Tags"}],["$","ul",null,{"className":"flex flex-wrap gap-1.5","children":[["$","li","terminal",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"terminal"}],["$","li","tdv",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"tdv"}],["$","li","vt100",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"vt100"}],["$","li","tektronix",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"tektronix"}],["$","li","ibm-3270",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"ibm-3270"}],["$","li","sintran",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"sintran"}],["$","li","norsk-data",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"norsk-data"}]]}]]}]]}]]}]]}]]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+b:null
+14:{"metadata":[["$","title","0",{"children":"RetroTerm | RetroCore Labs"}],["$","meta","1",{"name":"description","content":"The terminal an old machine expects: Tandberg TDV, DEC VT, Tektronix 4014 and IBM 3270"}],["$","meta","2",{"name":"author","content":"RetroCore Labs"}],["$","meta","3",{"name":"keywords","content":"terminal,tdv,vt100,tektronix,ibm-3270,sintran,norsk-data,C#,.NET,Avalonia,emulator"}],["$","meta","4",{"name":"creator","content":"RetroCore Labs"}],["$","meta","5",{"name":"publisher","content":"RetroCore Labs"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","meta","7",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://retrocorelabs.github.io/projects/retroterm/"}],["$","meta","9",{"property":"og:title","content":"RetroTerm"}],["$","meta","10",{"property":"og:description","content":"A terminal program that behaves like the terminals old machines expect: Tandberg TDV 1200, 2215 and 2200, the DEC VT family, Tektronix 4014 and IBM 3270, built from the original manuals. It connects over Telnet, SSH, TN3270 or a serial port, with a 120-key Tandberg keyboard on screen in twelve national layouts, Kermit file transfer and scripts. An MCP server inside the program lets an AI assistant use the terminal too."}],["$","meta","11",{"property":"og:url","content":"https://retrocorelabs.github.io/projects/retroterm/"}],["$","meta","12",{"property":"og:image","content":"https://retrocorelabs.github.io/images/projects/retroterm.png"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:image:alt","content":"RetroTerm"}],["$","meta","16",{"property":"og:type","content":"article"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"RetroTerm"}],["$","meta","19",{"name":"twitter:description","content":"The terminal an old machine expects: Tandberg TDV, DEC VT, Tektronix 4014 and IBM 3270"}],["$","meta","20",{"name":"twitter:image","content":"https://retrocorelabs.github.io/images/projects/retroterm.png"}],["$","link","21",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16"}]],"error":null,"digest":"$undefined"}
+e:{"metadata":"$14:metadata","error":null,"digest":"$undefined"}
