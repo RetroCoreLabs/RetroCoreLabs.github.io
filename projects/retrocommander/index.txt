@@ -9,399 +9,57 @@ d:I[4911,[],"AsyncMetadataOutlet"]
 f:I[9665,[],"ViewportBoundary"]
 11:I[6614,[],""]
 :HL["/_next/static/css/6f50bd80ea458666.css","style"]
-6:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z0:{"P":null,"b":"dqjPf7smsnfkAQkHyJGRk","p":"","c":["","projects","retrocommander",""],"i":false,"f":[[["",{"children":["projects",{"children":[["slug","retrocommander","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6f50bd80ea458666.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"min-h-screen","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement,m=matchMedia(\"(prefers-color-scheme: dark)\");function f(){var t=null;try{t=localStorage.getItem(\"retrocore.theme\")}catch(e){}if(t?t===\"dark\":m.matches)d.dataset.theme=\"dark\";else delete d.dataset.theme}f();m.addEventListener(\"change\",f)})()"}}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"logo\":\"https://retrocorelabs.github.io/images/og-image.png\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations. Open-source emulators, FPGA implementations, and hardware projects.\",\"sameAs\":[\"https://github.com/RetroCoreLabs\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"Customer Support\",\"url\":\"https://retrocorelabs.github.io/contact/\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"RetroCore Labs\"}}"}}],["$","$L2",null,{}],["$","main",null,{"className":"min-h-[calc(100vh-5rem)]","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-wrap py-24 flex flex-col items-start gap-5","children":[["$","p",null,{"className":"text-lg font-semibold","children":"404"}],["$","h1",null,{"className":"site-title","children":"This page is not here"}],["$","p",null,{"className":"text-xl text-soft max-w-2xl","children":"The address may be old, or the page may have moved. Every project is listed on the projects page."}],["$","$L5",null,{"href":"/projects","className":"site-button mt-2","children":"← All projects"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"border-t border-ink bg-ground","children":["$","div",null,{"className":"site-wrap py-10 flex flex-col sm:flex-row items-center justify-between gap-6","children":[["$","div",null,{"className":"flex flex-col items-center sm:items-start gap-1","children":[["$","span",null,{"className":"text-lg font-bold","children":"RetroCore Labs"}],["$","span",null,{"className":"text-sm text-muted","children":["© ",2027," RetroCore Labs. All rights reserved."]}]]}],["$","div",null,{"className":"flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-ink","children":[["$","$L5",null,{"href":"/","className":"hover:underline underline-offset-4","children":"Home"}],["$","$L5",null,{"href":"/norsk-data","className":"hover:underline underline-offset-4","children":"Norsk Data"}],["$","$L5",null,{"href":"/projects","className":"hover:underline underline-offset-4","children":"Projects"}],false,["$","$L5",null,{"href":"/about","className":"hover:underline underline-offset-4","children":"About"}],["$","$L5",null,{"href":"/about/#how-it-is-made","className":"hover:underline underline-offset-4","children":"How it is made"}],["$","$L5",null,{"href":"/contact","className":"hover:underline underline-offset-4","children":"Contact"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"GitHub","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"$6","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}],["$","a",null,{"href":"https://www.youtube.com/@InvalidNopCode","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"YouTube channel InvalidNopCode","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 576 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}]]}]]}]}]]}]]}]]}],{"children":["projects",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","retrocommander","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L7",["$","$L8",null,{"children":"$L9"}],null,["$","$La",null,{"children":["$Lb","$Lc",["$","$Ld",null,{"promise":"$@e"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","j8omCvjxxeKD-0OTj96jR",{"children":[["$","$Lf",null,{"children":"$L10"}],null]}],null]}],false]],"m":"$undefined","G":["$11","$undefined"],"s":false,"S":true}
+6:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z0:{"P":null,"b":"i8dmRFa2ioxBt7sk6QOYq","p":"","c":["","projects","retrocommander",""],"i":false,"f":[[["",{"children":["projects",{"children":[["slug","retrocommander","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6f50bd80ea458666.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"min-h-screen","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement,m=matchMedia(\"(prefers-color-scheme: dark)\");function f(){var t=null;try{t=localStorage.getItem(\"retrocore.theme\")}catch(e){}if(t?t===\"dark\":m.matches)d.dataset.theme=\"dark\";else delete d.dataset.theme}f();m.addEventListener(\"change\",f)})()"}}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"logo\":\"https://retrocorelabs.github.io/images/og-image.png\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations. Open-source emulators, FPGA implementations, and hardware projects.\",\"sameAs\":[\"https://github.com/RetroCoreLabs\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"Customer Support\",\"url\":\"https://retrocorelabs.github.io/contact/\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"RetroCore Labs\"}}"}}],["$","$L2",null,{}],["$","main",null,{"className":"min-h-[calc(100vh-5rem)]","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-wrap py-24 flex flex-col items-start gap-5","children":[["$","p",null,{"className":"text-lg font-semibold","children":"404"}],["$","h1",null,{"className":"site-title","children":"This page is not here"}],["$","p",null,{"className":"text-xl text-soft max-w-2xl","children":"The address may be old, or the page may have moved. Every project is listed on the projects page."}],["$","$L5",null,{"href":"/projects","className":"site-button mt-2","children":"← All projects"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"border-t border-ink bg-ground","children":["$","div",null,{"className":"site-wrap py-10 flex flex-col sm:flex-row items-center justify-between gap-6","children":[["$","div",null,{"className":"flex flex-col items-center sm:items-start gap-1","children":[["$","span",null,{"className":"text-lg font-bold","children":"RetroCore Labs"}],["$","span",null,{"className":"text-sm text-muted","children":["© ",2027," RetroCore Labs. All rights reserved."]}]]}],["$","div",null,{"className":"flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-ink","children":[["$","$L5",null,{"href":"/","className":"hover:underline underline-offset-4","children":"Home"}],["$","$L5",null,{"href":"/norsk-data","className":"hover:underline underline-offset-4","children":"Norsk Data"}],["$","$L5",null,{"href":"/projects","className":"hover:underline underline-offset-4","children":"Projects"}],false,["$","$L5",null,{"href":"/about","className":"hover:underline underline-offset-4","children":"About"}],["$","$L5",null,{"href":"/about/#how-it-is-made","className":"hover:underline underline-offset-4","children":"How it is made"}],["$","$L5",null,{"href":"/contact","className":"hover:underline underline-offset-4","children":"Contact"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"GitHub","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"$6","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}],["$","a",null,{"href":"https://www.youtube.com/@InvalidNopCode","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"YouTube channel InvalidNopCode","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 576 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}]]}]]}]}]]}]]}]]}],{"children":["projects",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","retrocommander","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L7",["$","$L8",null,{"children":"$L9"}],null,["$","$La",null,{"children":["$Lb","$Lc",["$","$Ld",null,{"promise":"$@e"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","f6cVyE61DFooAYPFO4OA0",{"children":[["$","$Lf",null,{"children":"$L10"}],null]}],null]}],false]],"m":"$undefined","G":["$11","$undefined"],"s":false,"S":true}
 12:"$Sreact.suspense"
 13:I[4911,[],"AsyncMetadata"]
 9:["$","$12",null,{"fallback":null,"children":["$","$L13",null,{"promise":"$@14"}]}]
 c:null
 18:I[3063,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","63","static/chunks/63-a6d614c217d96198.js","419","static/chunks/app/projects/%5Bslug%5D/page-aee31b189e51a1e7.js"],"Image"]
-15:T43e,{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RetroCommander","description":"A file manager with two panes that opens an old disk image as if it were a folder: Commodore, Amiga, Atari ST, IBM PC, CP/M, Dragon and CoCo, and Norsk Data SINTRAN disks among others. It copies files off the image and onto it, renames, deletes, and makes new blank disks. File servers open the same way, over FTP, SFTP, TNFS, Econet and COSMOS. It is one file to download, for Windows, Linux and macOS.","applicationCategory":"DeveloperApplication","operatingSystem":"Cross-platform","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"RetroCore Labs"},"image":"https://retrocorelabs.github.io/images/projects/retrocommander.png","url":"https://retrocorelabs.github.io/projects/retrocommander/","downloadUrl":"https://github.com/RetroCoreLabs/RetroCommander","codeRepository":"https://github.com/RetroCoreLabs/RetroCommander","programmingLanguage":["C#",".NET","Avalonia"],"keywords":"file-manager, disk-images, d64, adf, cpm, ndfs"}16:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z17:T78c1,
-<p><strong>A file manager for vintage disk images that reads <em>and writes</em> them.</strong> One window, two panes, and every format
-RetroIO knows — D64, NDFS, DragonDOS, CP/M, FAT, UNIX V7, FFS and the rest — alongside ordinary directories and remote
-shares. Copy files onto a disk image as easily as off it, rename, delete, make folders, and make new blank disks; see
-<a href="#readme-supported-filesystems">Supported filesystems</a> for which formats can be written.</p>
-<p>
-
-
-</p>
-<p><a href="#readme-why-this-repo-exists">What it does</a> · <a href="#readme-download-and-run">Download</a> · <a href="#readme-building-from-source">Building</a> · <a href="#readme-see-it-at-work">See it at work</a> · <a href="#readme-supported-filesystems">Filesystems</a> · <a href="#readme-what-it-sits-on">The formats</a> · <a href="#readme-about-the-disk-formats">About the disk formats</a> · <a href="https://retrocorelabs.github.io/RetroCommander/" target="_blank" rel="noopener noreferrer">API documentation</a></p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-sintran.gif" alt="RetroCommander opening a Norsk Data ND-100 SINTRAN disc: the disc&#x27;s details, the list of users, into SYSTEM and down its files, then into NOTIS, the word processing system; a file copied out to a folder on the right and a text file copied back onto the disc."></p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/c64-dark.png" alt="A Commodore 64 D64 disk image open in the left pane, ten programs listed with their sizes and 132 KB free, and a folder of disk images in the right pane; dark theme."></td><td><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/ndfs-light.png" alt="A Norsk Data SINTRAN disc (NDFS) open in the left pane at user RONNY, four files with their SINTRAN types PLNC, PROG and SYMB; light theme."></td></tr><tr><td>A Commodore 64 disk beside a folder</td><td>A Norsk Data SINTRAN disc, files by user</td></tr><tr><td><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/new-image-dark.png" alt="The New image window: a list of machines on the left, Norsk Data ND-100 chosen, and a 75 MB SINTRAN disc with its directory name, boot loader and size details; dark theme."></td><td><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/open-light.png" alt="The Open window with a saved SFTP connection filled in: host, port, user, key file and host key check; light theme."></td></tr><tr><td>New disk images for many machines</td><td>Saved connections to FTP, SFTP, TNFS and COSMOS servers</td></tr></tbody></table>
-<h2 id="readme-see-it-at-work">See it at work</h2>
-<p>Every picture here is the real program, opening real disk images. Each tour starts with both panes in the same folder, opens the disk image (the Mount window shows what was found on it), walks through it, then copies a file out to a folder and one back onto the disk.</p>
-<p><strong>Commodore 64 and 128</strong> - D64 and D81 disks, the directory drawn the way the C64 draws it, PETSCII art and all.</p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-c64.gif" alt="Six Commodore disks one after another, the names drawn in PETSCII in the pane and in the listing window: separator lines, block letters and logos made of graphics characters, light blue on dark blue. A file whose name a PC cannot use is copied out: RetroCommander says why and asks for a new name."></p>
-<p>Copying is the same for every format: pick the files, press F5. A folder is copied to your PC with everything in it.</p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/demo.gif" alt="Three programs on a Commodore 64 disk picked one by one in the left pane, copied with F5, and shown in the folder in the right pane."></p>
-<p><strong>TIKI-100 (CP/M)</strong> - an 8 MB hard disk: user 0's files, then the user areas 1, 6 and 9 as folders, and a floppy beside it.</p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-tiki.gif" alt="A TIKI-100 hard disk scrolled through, its user areas USER1, USER6 and USER9 opened one after another, a file copied out and one copied in, and a TIKI-100 floppy opened in the right pane."></p>
-<p><strong>UNIX V7 filesystem</strong> - a 2.11BSD boot disk: /bin, /etc and /dev.</p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-unix.gif" alt="A 2.11BSD disk: the root folder, /bin scrolled through, /etc and /dev, and a file from /bin copied out to a folder."></p>
-<p><strong>Berkeley Fast File System</strong> - a Sun-2 disk with SunOS 3.2.</p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-ffs.gif" alt="A SunOS 3.2 disk: the partition picked in the Mount window, the root folder, /bin scrolled through, /etc and /dev, and a file from /bin copied out to a folder."></p>
-<p><strong>OS-9</strong> - NitrOS-9 for the Tandy Color Computer 3: CMDS, SYS and DEFS.</p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-os9.gif" alt="A NitrOS-9 disk: the root folder, CMDS scrolled through, SYS and DEFS, and a file copied out and one copied in."></p>
-<p><strong>IBM PC (FAT12)</strong> - an IBM PC-DOS 3.30 floppy.</p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-pc.gif" alt="An IBM PC-DOS 3.30 floppy scrolled through, a file copied out and one copied in, then a TIKI-100 floppy opened beside it."></p>
-<p><strong>PC/AT hard disk (FAT16)</strong> - a 68 MB disk with MS-DOS 6.22 and Windows 3.11. The Mount window finds the partition table and opens the first partition.</p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-pc-at.gif" alt="A PC/AT hard disk: the Mount window with partition 0, FAT16, picked; then DOS and WINDOWS scrolled through, a file copied out and one copied in."></p>
-<p><strong>PC/XT hard disk (FAT12)</strong> - a 32 MB XT-IDE disk in a .vhd file.</p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-pc-xt.gif" alt="A PC/XT hard disk in a .vhd file: two folders opened, a file copied out and one copied in."></p>
-<p><strong>File servers</strong> - F9 opens a server the same way as a disk: the kind picked in the Open window, its
-settings filled in, the server's folders walked in the left pane, and a file copied to a folder on
-this computer in the right pane.</p>
-<p>A Norsk Data SINTRAN machine over COSMOS: the machines the link reaches are folders; here D100.</p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-cosmos.gif" alt="The Open window with COSMOS picked and the user SYSTEM; the machines D100 to D200 as folders; D100&#x27;s files scrolled through, and RONNY:TXT copied to an empty folder on the right as RONNY.TXT."></p>
-<p>TNFS, the FujiNet project's public server:</p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-tnfs.gif" alt="The Open window with TNFS picked, the server tnfs.fujinet.online and the UDP transport; its folders for many machines, then CBM, and sidtester.prg copied to an empty folder on the right."></p>
-<p>FTP, FTP with TLS and SFTP, to a Linux machine:</p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-ftp.gif" alt="The Open window with FTP picked and host, user and password filled in; the server&#x27;s root, then /etc scrolled through, and os-release copied to an empty folder on the right."></p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-ftps.gif" alt="The same with FTPS: the Open window with &#x22;Accept any certificate&#x22; ticked for the server&#x27;s own certificate, then /etc, and os-release copied."></p>
-<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/tour-sftp.gif" alt="The same with SFTP: the Open window with the server&#x27;s host key filled in, then /etc, and os-release copied."></p>
-<h2 id="readme-supported-filesystems">Supported filesystems</h2>
-<p>RetroCommander does not only read retro disks: on every format marked <strong>Write</strong> it copies files onto the disk,
-renames, deletes and makes folders (where the filesystem has them), and changes the file properties the disk lets
-you change (<code>retrocommander props</code> marks them with <code>*</code>). <strong>New disk</strong> means it can also make a blank,
-formatted disk image of that kind (F2, or <code>retrocommander new</code>).</p>
-<!-- generated: retrocommander formats --markdown; FormatsTableTests fails when this differs -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Filesystem</th><th>Machines</th><th>File types</th><th align="center">Read</th><th align="center">Write</th><th align="center">New disk</th></tr></thead><tbody><tr><td>Amiga floppy images (ADF, AmigaDOS OFS and FFS)</td><td>Commodore Amiga</td><td><code>.adf</code></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr><tr><td>Amiga hard disk images (HDF, with or without a partition table)</td><td>Commodore Amiga</td><td><code>.hdf</code></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr><tr><td>Amiga packed floppy images (DMS, only reading)</td><td>Commodore Amiga</td><td><code>.dms</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>Amiga Unix boot floppy</td><td>Commodore Amiga (Amiga Unix)</td><td><code>.adf</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>Amiga Unix install tape (index.tape)</td><td>Commodore Amiga (Amiga Unix)</td><td><code>.tape</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>Atari ST floppy images (.st)</td><td>Atari ST</td><td><code>.st</code></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr><tr><td>Atari ST floppy images with copy protection (.stx)</td><td>Atari ST</td><td><code>.stx</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>Atari ST hard disk images</td><td>Atari ST</td><td><code>.img</code></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr><tr><td>Atari ST packed floppy images (.msa)</td><td>Atari ST</td><td><code>.msa</code></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr><tr><td>Berkeley Fast File System (FFS/UFS)</td><td>—</td><td><code>.ffs .ufs .img .dsk</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>CMD hard disk image (DHD)</td><td>Commodore 64, Commodore 128</td><td><code>.dhd</code></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr><tr><td>Commodore 1541 disk images with raw tracks (.g64)</td><td>Commodore 64 (1541)</td><td><code>.g64</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>Commodore CRT cartridge image</td><td>Commodore 64</td><td><code>.crt</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>Commodore disk images (D64/D71/D81)</td><td>Commodore 64 (1541), Commodore 128 (1571, 1581)</td><td><code>.d64 .d71 .d81</code></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr><tr><td>Commodore PC64 program container (.P00)</td><td>Commodore 64</td><td><code>.p00</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>Commodore PRG program file</td><td>Commodore 8-bit computers</td><td><code>.prg</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>Commodore T64 tape archive</td><td>Commodore 64</td><td><code>.t64</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>Commodore TAP tape image</td><td>Commodore 8-bit computers</td><td><code>.tap</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>CP/M disk (Commodore 128 and 64 CP/M on D64, D71 and D81 images; Kaypro II and 4 and Osborne 1 raw or ImageDisk images; Amstrad CPC DSK; Amstrad PCW DSK; CP/M-86 on 160 KB IBM PC and 320 KB IBM PC-XT floppies; TIKI-100 floppies and 8 MB hard disk)</td><td>Commodore 128, Commodore 64, Kaypro II, Kaypro 4, Osborne 1, Amstrad CPC, Amstrad PCW, IBM PC (CP/M-86), IBM PC-XT (CP/M-86), TIKI-100</td><td><code>.d64 .d71 .d81 .img .dsk .imd</code></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr><tr><td>Dragon 32/64 DSK/JVC disk images (35/40/80 tracks, DragonDOS)</td><td>Dragon 32, Dragon 64, TRS-80 Color Computer</td><td><code>.dsk .jvc</code></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr><tr><td>Dragon 32/64 VDK disk images (40/80 tracks, DragonDOS)</td><td>Dragon 32, Dragon 64</td><td><code>.vdk</code></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr><tr><td>Dragon and Color Computer DMK disk images (DragonDOS, DECB, OS-9)</td><td>Dragon 32, Dragon 64, TRS-80 Color Computer</td><td><code>.dmk</code></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr><tr><td>LhA archive (also WHDLoad installs)</td><td>Commodore Amiga</td><td><code>.lha .lzh</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>LZX archive</td><td>Commodore Amiga</td><td><code>.lzx</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>Nord Disk File System</td><td>Norsk Data ND-100, Norsk Data ND-500</td><td><code>.nd .ndfs .nord .ndf</code></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr><tr><td>PC floppy disk images (360KB-2.88MB, FAT12/FAT16)</td><td>IBM PC</td><td><code>.img .ima .vfd .flp .hdd .vhd</code></td><td align="center">✅</td><td align="center">✅</td><td align="center">✅</td></tr><tr><td>Unix cpio archive (also packed with compress)</td><td>Unix, Commodore Amiga (Amiga Unix)</td><td><code>.cpio</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>Unix System V disk (s5)</td><td>Commodore Amiga (Amiga Unix)</td><td><code>.adf .img</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>UNIX V7 filesystem (1979)</td><td>—</td><td><code>.bsd .img .dsk</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr><tr><td>ZIP archive</td><td>—</td><td><code>.zip</code></td><td align="center">✅</td><td align="center">—</td><td align="center">—</td></tr></tbody></table>
-<!-- end of generated table -->
-<p>Ordinary folders on your own computer are read and written as usual. The remote servers the
-<a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/RetroCommander.Desktop/README.md" target="_blank" rel="noopener noreferrer">file manager</a> connects to — FTP, FTPS, SFTP, TNFS, Econet and COSMOS — are
-described there.</p>
-<p>The table is made from RetroIO, the library that does the work: <code>retrocommander formats --markdown</code> prints it
-for the build you have, and a test fails when this README's copy differs.</p>
-<h2 id="readme-how-this-code-was-written">How this code was written</h2>
-<p>Some of the code in this repository was written with the help of AI.
-Ronny Hansen directs the work, tests it against real hardware and emulators, and is responsible for
-what is in the repository. We say so plainly so you know what you are using.</p>
-<h2 id="readme-why-this-repo-exists">Why this repo exists</h2>
+15:T43e,{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RetroCommander","description":"A file manager with two panes that opens an old disk image as if it were a folder: Commodore, Amiga, Atari ST, IBM PC, CP/M, Dragon and CoCo, and Norsk Data SINTRAN disks among others. It copies files off the image and onto it, renames, deletes, and makes new blank disks. File servers open the same way, over FTP, SFTP, TNFS, Econet and COSMOS. It is one file to download, for Windows, Linux and macOS.","applicationCategory":"DeveloperApplication","operatingSystem":"Cross-platform","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"RetroCore Labs"},"image":"https://retrocorelabs.github.io/images/projects/retrocommander.png","url":"https://retrocorelabs.github.io/projects/retrocommander/","downloadUrl":"https://github.com/RetroCoreLabs/RetroCommander","codeRepository":"https://github.com/RetroCoreLabs/RetroCommander","programmingLanguage":["C#",".NET","Avalonia"],"keywords":"file-manager, disk-images, d64, adf, cpm, ndfs"}16:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z17:T3c21,
+<p>The disks of four machines in one window: a Commodore 64, a Norsk Data ND-100, a Sun-2 and a TIKI-100. Then a file is copied to the PC.</p>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/readme/demo.gif" alt="RetroCommander opening a Commodore 64 disk with its drawn directory, a SINTRAN disc, a SunOS disk and a TIKI-100 hard disk one after another, then copying KOPI.COM to a folder."></p>
+<h2 id="readme-why">Why</h2>
 <p>Getting a file out of a thirty-year-old disk image usually means a format-specific command-line tool, if one exists
 at all, and a different one for the next format. Copying a file <em>between</em> two formats means both tools and an
 intermediate directory.</p>
-<p>This is the ordinary answer: mount them all in one namespace and drag. A D64 and a TNFS share and a folder on your
-disk are all just volumes, so copying between them is one operation rather than three steps — and the file
-properties a folder on your PC cannot hold are kept in a <code>.xat</code> side file beside the copy rather than dropped.</p>
-<p>It is also the most demanding consumer of RetroIO. A file manager touches <strong>every</strong> driver, which makes it the place
-a format bug shows up first.</p>
-<h2 id="readme-the-application">The application</h2>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Application</th><th>What it is</th><th>README</th></tr></thead><tbody><tr><td><code>RetroCommander</code></td><td>The file manager</td><td><a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/RetroCommander.Desktop/README.md" target="_blank" rel="noopener noreferrer">README</a></td></tr><tr><td><code>retrocommander</code></td><td>The same work from a command line or a script: list, copy in and out, new disks, conversions, directory art</td><td><a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/RetroCommander.Cli/README.md" target="_blank" rel="noopener noreferrer">README</a></td></tr></tbody></table>
-<hr>
-<h2 id="readme-status">Status</h2>
-<p>The latest release is on the <a href="https://github.com/RetroCoreLabs/RetroCommander/releases" target="_blank" rel="noopener noreferrer">Releases page</a>,
-with self-contained builds for Windows, Linux and macOS. The application builds and runs.</p>
+<p>RetroCommander is the ordinary answer: two panes, and everything you open is a folder. A Commodore disk, a file server and a folder on your PC stand
+side by side, and a copy is one key. And it <strong>writes</strong> to the old disks too.</p>
+<h2 id="readme-what-you-can-do">What you can do</h2>
+<h3 id="readme-copy-from-one-old-machine-to-another">Copy from one old machine to another</h3>
+<p>Two programs go from a TIKI-100 floppy straight onto a Norsk Data SINTRAN disc. The names follow the rules of the disc they land on: <code>KOPI.COM</code> becomes <code>KOPI:COM</code>.</p>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/readme/copy.gif" alt="BJELKER.COM and KOPI.COM picked on a TIKI-100 CP/M floppy in the left pane and copied onto a SINTRAN disc in the right pane."></p>
+<h3 id="readme-see-a-commodore-disk-as-the-machine-drew-it">See a Commodore disk as the machine drew it</h3>
+<p>Many disks have a picture in their directory, made of graphics characters. Give RetroCommander the character ROM of a Commodore 64 and it draws them.</p>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/readme/art.gif" alt="The directory listings of three Commodore 64 disks with logos and frames drawn in PETSCII characters."></p>
+<h3 id="readme-make-a-new-blank-disk">Make a new blank disk</h3>
+<p>Choose the machine and the disk, and get an image that is formatted and ready for an emulator or a floppy drive replacement. Here a 75 MB disc for SINTRAN III.</p>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/readme/new-disk.png" alt="The New image window with a list of machines and the settings of a 75 MB SINTRAN disc for the ND-100."></p>
+<h3 id="readme-open-a-file-server-as-if-it-were-a-disk">Open a file server as if it were a disk</h3>
+<p>F9 opens FTP, FTPS, SFTP, TNFS, Econet and COSMOS, the network of Norsk Data machines. Here the public TNFS server of the FujiNet project, and a file fetched from it.</p>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/readme/server.gif" alt="The Open window with a TNFS server, its folders for many old machines, and sidtester.prg copied to a folder on the PC."></p>
+<h3 id="readme-do-the-same-from-a-script">Do the same from a script</h3>
+<p>The download has a second program, <code>retrocommander</code>, that does it all as commands:</p>
+<pre><code class="hljs language-text">retrocommander new games.d64 --disk cbm-d64 --set diskName=GAMES
+retrocommander new dos.img --disk pc-360k
+retrocommander copy-in HELLO.TXT games.d64
+retrocommander copy games.d64:HELLO.TXT dos.img
+retrocommander ls dos.img -l
+</code></pre>
+<h3 id="readme-and-more">And more</h3>
 <ul>
-<li><strong>The solution builds in Release with no errors</strong>, and three test projects cover it (see <a href="#readme-tests">Tests</a>).</li>
-<li><strong>Every driver RetroIO has is reachable</strong> from the two panes, alongside ordinary
-directories and remote shares. A file manager touches all of them, which makes this the
-place a format bug appears first.</li>
-<li><strong>File properties a folder on your PC cannot hold are kept in a <code>.xat</code> side file</strong> rather than
-dropped, and set again when the file is copied back onto a disk.</li>
+<li><strong>The file's properties come along.</strong> What a folder on your PC cannot hold, such as the owner or the file type, goes into a small <a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/RetroCommander.Desktop/README.md#copying-between-filesystems-that-do-not-agree" target="_blank" rel="noopener noreferrer"><code>.xat</code> file</a>
+beside the copy, and comes back when the file is copied onto a disk again.</li>
+<li><strong><a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/RetroCommander.Cli/README.md#partition" target="_blank" rel="noopener noreferrer">Partitions</a></strong> of Amiga, Atari ST and CMD hard disks: add, change, format and delete.</li>
+<li><strong>View and edit</strong> a file where it is, and change its properties.</li>
+<li><strong><a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/RetroCommander.Desktop/README.md#opening-a-disk-image-from-explorer" target="_blank" rel="noopener noreferrer">Open a disk from Explorer</a></strong> with a double-click.</li>
+<li><strong>Let an AI assistant do it:</strong> the window has an <a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/RetroCommander.Desktop/README.md#the-mcp-server" target="_blank" rel="noopener noreferrer">MCP server</a> inside, and you see everything it does.</li>
+<li><strong>See it all</strong> in <a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/docs/tour.md" target="_blank" rel="noopener noreferrer">the tour</a>: fifteen short recordings.</li>
 </ul>
-<hr>
-<h2 id="readme-download-and-run">Download and run</h2>
-<p>Take the download for your system from the <a href="https://github.com/RetroCoreLabs/RetroCommander/releases" target="_blank" rel="noopener noreferrer">Releases page</a>
-and unpack it. Each download holds two programs: RetroCommander, the window program, and <code>retrocommander</code>, the
-same work as commands for a terminal or a script. Each program is a single self-contained file; nothing
-needs to be installed, not even .NET.</p>
+<h2 id="readme-get-started">Get started</h2>
+<ol>
+<li>
+<p><strong>Download RetroCommander</strong> from the <a href="https://github.com/RetroCoreLabs/RetroCommander/releases/latest" target="_blank" rel="noopener noreferrer">Releases page</a> and unpack it. It holds
+two programs, the window and <code>retrocommander</code>, the commands. Each is a single file; nothing needs to be installed, not even .NET.</p>
 
 
 
@@ -432,12 +90,20 @@ needs to be installed, not even .NET.</p>
 
 
 
-
-
-
-
-
-<table><thead><tr><th>System</th><th>Download</th><th>What is in it</th><th>Start it</th></tr></thead><tbody><tr><td>Windows</td><td><code>RetroCommander-win-x64.zip</code></td><td><code>RetroCommander.Desktop.exe</code> (the window program), <code>retrocommander.exe</code></td><td>Double-click <code>RetroCommander.Desktop.exe</code></td></tr><tr><td>Linux</td><td><code>RetroCommander-linux-x64.tar.gz</code></td><td><code>RetroCommander.Desktop</code> (the window program), <code>retrocommander</code>, the menu entry and icon, <code>install.sh</code>, <code>uninstall.sh</code></td><td><code>./RetroCommander.Desktop</code>, or install it (below)</td></tr><tr><td>macOS 15 or later, Intel</td><td><code>RetroCommander-osx-x64.tar.gz</code></td><td><code>RetroCommander.app</code>, <code>retrocommander</code></td><td>Open <code>RetroCommander.app</code></td></tr><tr><td>macOS 15 or later, Apple silicon</td><td><code>RetroCommander-osx-arm64.tar.gz</code></td><td><code>RetroCommander.app</code>, <code>retrocommander</code></td><td>Open <code>RetroCommander.app</code></td></tr></tbody></table>
+<table><thead><tr><th>System</th><th>Download</th><th>Start it</th></tr></thead><tbody><tr><td>Windows</td><td><code>RetroCommander-win-x64.zip</code></td><td>Double-click <code>RetroCommander.Desktop.exe</code></td></tr><tr><td>Linux</td><td><code>RetroCommander-linux-x64.tar.gz</code></td><td><code>./RetroCommander.Desktop</code>, or install it (below)</td></tr><tr><td>macOS 15 or later, Apple silicon</td><td><code>RetroCommander-osx-arm64.tar.gz</code></td><td>Open <code>RetroCommander.app</code> (see below)</td></tr><tr><td>macOS 15 or later, Intel</td><td><code>RetroCommander-osx-x64.tar.gz</code></td><td>The same</td></tr></tbody></table>
+</li>
+<li>
+<p><strong>Find your disk image</strong> in the left pane and press Enter. RetroCommander finds out what kind of disk it is.</p>
+</li>
+<li>
+<p><strong>Pick a file and press F5.</strong> It is copied to the folder in the right pane.</p>
+</li>
+</ol>
+<div class="markdown-alert markdown-alert-important" dir="auto">
+<p class="markdown-alert-title" dir="auto"><svg class="octicon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>IMPORTANT</p>
+<p><strong>Work on copies.</strong> A file you copy onto a disk image, edit or delete there changes the image itself.</p>
+</div>
+<p><strong>No disk image at hand?</strong> Press F2 and make one, or take a real one from the <a href="https://github.com/RetroCoreLabs/norskdata-software-archive" target="_blank" rel="noopener noreferrer">Norsk Data software archive</a>.</p>
 <p><strong>Linux.</strong> Unpack the download in a folder of its own. <code>./install.sh</code> copies the two programs to
 <code>~/.local/bin</code>, the icon to <code>~/.local/share/icons/hicolor/256x256/apps/</code> and the menu entry to
 <code>~/.local/share/applications/</code>, for your user only; RetroCommander is then in the desktop's menu.
@@ -450,7 +116,13 @@ download mark off once, then open the app as usual:</p>
 <pre><code class="hljs language-sh">tar -xzf RetroCommander-osx-arm64.tar.gz
 xattr -dr com.apple.quarantine RetroCommander.app retrocommander
 </code></pre>
-<h2 id="readme-building-from-source">Building from source</h2>
+<h2 id="readme-how-it-works">How it works</h2>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/RetroCommander/main/src/docs/images/readme/how-it-works.svg" alt="You, a script or an AI assistant use RetroCommander, where everything you open is a folder. RetroIO finds out what a disk is, reads it and writes it. Below it are disk images, your folders and file servers."></p>
+<p>RetroCommander knows no disk format itself. <a href="https://github.com/RetroCoreLabs/RetroIO" target="_blank" rel="noopener noreferrer">RetroIO</a>, a set of C# libraries, does that work: it looks at the bytes, says what the
+disk is, and reads and writes it. A file manager touches <strong>every</strong> driver, which makes this the place a format bug shows up first.
+<a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/docs/building.md#what-it-sits-on" target="_blank" rel="noopener noreferrer">Building RetroCommander</a> has the drawing of the code.</p>
+<h2 id="readme-status">Status</h2>
+<p>The newest download is version <a href="https://github.com/RetroCoreLabs/RetroCommander/releases/tag/v0.3.0" target="_blank" rel="noopener noreferrer">0.3.0</a>.</p>
 
 
 
@@ -480,87 +152,6 @@ xattr -dr com.apple.quarantine RetroCommander.app retrocommander
 
 
 
-<table><thead><tr><th>#</th><th>Requirement</th><th>Needed for</th><th>How to check</th></tr></thead><tbody><tr><td>P1</td><td>The .NET SDK named in <code>src/global.json</code></td><td>Everything</td><td><code>dotnet --info</code></td></tr><tr><td>P2</td><td>The RetroIO and RetroFrame packages in a <code>localfeed</code> folder beside this repository: see <a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/.github/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">CONTRIBUTING</a></td><td>Restore - they are not on nuget.org yet</td><td><code>dir ..\localfeed</code></td></tr><tr><td>P3</td><td>PowerShell 7+</td><td><code>build.ps1</code> only; <code>dotnet build</code> in <code>src</code> works without it</td><td><code>$PSVersionTable.PSVersion</code></td></tr></tbody></table>
-<pre><code class="hljs language-powershell"># from the repository root
-.\src\build.ps1
-src\publish\win-x64\RetroCommander.Desktop.exe
-</code></pre>
-<p><code>build.ps1</code> builds, runs the tests and publishes each program as a single file: <code>RetroCommander.Desktop.exe</code>,
-the window program, and <code>retrocommander.exe</code>, the command-line program. The GitHub build packs RetroIO
-itself, so it needs no local folder.</p>
-<hr>
-<h2 id="readme-what-it-sits-on">What it sits on</h2>
-<pre><code class="hljs language-mermaid">flowchart TB
-    APP["RetroCommander"]
-    VFS["RetroVFS&#x3C;br/>one namespace, many providers"]
-
-    subgraph SRC["What can be mounted"]
-        IMG["Disk images&#x3C;br/>D64, NDFS, DragonDOS, FAT, V7, FFS ..."]
-        NAT["Native directories"]
-        TNFS["A TNFS server"]
-        ECO["An Econet file server"]
-        NET["FTP, FTPS, SFTP"]
-        COS["COSMOS&#x3C;br/>a network of ND machines"]
-    end
-
-    DRIVERS["RetroIO.Storage.Formats&#x3C;br/>the format drivers"]
-    XAT["Extended attributes&#x3C;br/>.xat sidecars, so metadata survives a copy"]
-
-    APP --> VFS
-    VFS --> IMG --> DRIVERS
-    VFS --> NAT
-    VFS --> TNFS
-    VFS --> ECO
-    VFS --> NET
-    VFS --> COS
-    APP --> XAT
-
-    classDef app   fill:#2196F3,stroke:#1565C0,stroke-width:2px,color:#fff
-    classDef core  fill:#009688,stroke:#00695C,stroke-width:2px,color:#fff
-    classDef media fill:#9C27B0,stroke:#7B1FA2,stroke-width:2px,color:#fff
-    classDef sock  fill:#3F51B5,stroke:#283593,stroke-width:2px,color:#fff
-    classDef ok    fill:#4CAF50,stroke:#2E7D32,stroke-width:2px,color:#fff
-
-    class APP app
-    class VFS,DRIVERS core
-    class IMG,NAT media
-    class TNFS,ECO,NET,COS sock
-    class XAT ok
-</code></pre>
-<h2 id="readme-opening-a-disk-image-from-explorer">Opening a disk image from Explorer</h2>
-<p>Start RetroCommander with a disk image as its argument - <code>RetroCommander.Desktop.exe "Game Disk 1.d64"</code>, or a
-double-click on a linked file - and it mounts the image in the left pane and opens the image's folder
-in the right pane. Every extension a RetroIO driver declares works this way.</p>
-<p>On Windows, <strong>Settings > File associations</strong> lists those extensions with a tick box each. A tick
-links the extension to this copy of RetroCommander when you press Save, for the current user only
-(no administrator rights needed); removing the tick removes the link and leaves any other program's
-claim on the extension alone. If Windows has a default app chosen for an extension through its own
-"Open with" dialog, that choice still wins.</p>
-<h2 id="readme-copying-between-filesystems-that-do-not-agree">Copying between filesystems that do not agree</h2>
-<pre><code class="hljs language-mermaid">flowchart TB
-    SRC2["A file on an NDFS image&#x3C;br/>owner, access, dates"]
-    ASK{"Where does&#x3C;br/>the copy go?"}
-    DISK["Another disk image&#x3C;br/>keeps the properties it understands"]
-    XATF["A folder on the PC&#x3C;br/>NAME.EXT.xat beside the file"]
-    BACK["Copied onto a disk again:&#x3C;br/>the .xat is read and its&#x3C;br/>properties set on the new file"]
-
-    SRC2 --> ASK
-    ASK -->|"a disk"| DISK
-    ASK -->|"a folder"| XATF --> BACK
-
-    classDef media fill:#9C27B0,stroke:#7B1FA2,stroke-width:2px,color:#fff
-    classDef q     fill:#FFA726,stroke:#F57C00,stroke-width:2px,color:#000
-    classDef ok    fill:#4CAF50,stroke:#2E7D32,stroke-width:2px,color:#fff
-
-    class SRC2 media
-    class ASK q
-    class DISK,XATF,BACK ok
-</code></pre>
-<p>Each disk's driver says which file properties it keeps, and RetroIO's <code>FileCopy</code> carries them. A <code>.xat</code> is a small
-JSON file; what each filesystem puts in it, and what comes back from it, is in
-<a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/RetroCommander.Cli/README.md#file-properties-and-xat-files" target="_blank" rel="noopener noreferrer">File properties and .xat files</a>.</p>
-<hr>
-<h2 id="readme-tests">Tests</h2>
 
 
 
@@ -582,49 +173,81 @@ JSON file; what each filesystem puts in it, and what comes back from it, is in
 
 
 
-<table><thead><tr><th>Project</th><th>Covers</th></tr></thead><tbody><tr><td><code>src/tests/RetroCommander.Desktop.Tests</code></td><td>The windows, run without a screen</td></tr><tr><td><code>src/tests/RetroCommander.Cli.Tests</code></td><td>The command-line tool</td></tr><tr><td><code>src/tests/RetroCommander.Core.Tests</code></td><td>The shared parts: panels, copying, <code>.xat</code> side files, paths</td></tr></tbody></table>
-<p>Some tests read real disk images from <code>Documents\RetroFS\test-images</code> under your user profile (the Dragon and PC
-images exist only there; RetroIO's <code>src\eng\setup-test-data.ps1</code> sets the folder up). <strong><code>RETROFS_DATA_PATH</code> must not
-be set</strong>: it moves that folder, and the images then seem to have vanished.</p>
-<p>The CP/M tests (TIKI-100, Kaypro and Osborne disks) read a folder of disk images that the environment variable
-<code>RETROIO_TEST_IMAGES</code> names. The images do not come with the code; without them the tests are skipped. The pictures in this
-README are made by <code>src/eng/make-showcase-pictures.ps1</code>: it runs the explicit tests <code>ShowcaseScreenshots</code> and
-<code>ShowcaseTours</code> without a screen and turns their frames into GIFs with ffmpeg. The tours open the disk images in the
-<code>showcase</code> folder inside it.</p>
-<p>The tests that need a real server (FTP and SFTP on a Linux machine, Econet's Level 3 server in an emulator,
-COSMOS against a SINTRAN machine run by RetroCore) are marked explicit: they run only when asked for by name, and
-when asked for and the server is not there, they fail rather than skip.</p>
-<p>The <strong>drivers</strong> are tested in RetroIO, against real disk images — <code>src/RetroIO.Storage.Formats/tests</code>. A format bug
-found here belongs there as a test, because a driver fixed only in the file manager is a driver still broken for
-the servers.</p>
-<h2 id="readme-about-the-disk-formats">About the disk formats</h2>
+<table><thead><tr><th>Machines</th><th>Opens</th><th>Writes and makes new disks</th></tr></thead><tbody><tr><td>Commodore 64 and 128</td><td>D64, D71, D81, CMD hard disks, GEOS files, G64, T64, TAP, CRT, P00, PRG</td><td>D64, D71, D81, CMD hard disks</td></tr><tr><td>Commodore Amiga</td><td>ADF, HDF, DMS, Amiga Unix disks and tape, LhA, LZX</td><td>ADF, HDF</td></tr><tr><td>Atari ST</td><td>ST, MSA, STX, hard disks</td><td>ST, MSA, hard disks</td></tr><tr><td>IBM PC</td><td>FAT12 and FAT16 floppies and hard disks, VHD</td><td>The same</td></tr><tr><td>CP/M: TIKI-100, Kaypro, Osborne, Amstrad, Commodore, IBM PC</td><td>Their own disk layouts</td><td>The same</td></tr><tr><td>Dragon and Tandy Color Computer</td><td>DSK, JVC, VDK and DMK, with DragonDOS, DECB and OS-9</td><td>The same</td></tr><tr><td>Norsk Data ND-100 and ND-500</td><td>NDFS, the disks of SINTRAN III</td><td>The same</td></tr><tr><td>Unix</td><td>UNIX V7, Berkeley FFS, System V, cpio</td><td>Opens only</td></tr></tbody></table>
+<ul>
+<li><strong><a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/docs/formats.md" target="_blank" rel="noopener noreferrer">Disk and file formats</a></strong> has all thirty, with their file types and exactly what can be done with each.</li>
+<li><strong>853 automatic tests pass,</strong> on real disk images and without a screen.</li>
+<li><strong>Servers:</strong> FTP, FTPS, SFTP, TNFS, Econet and COSMOS have all been used from RetroCommander. <a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/RetroCommander.Desktop/README.md#connecting-to-a-server" target="_blank" rel="noopener noreferrer">What was tried against what</a>.</li>
+<li><strong>Not tried yet:</strong> keeping a server's password in the keychain of a Mac, and COSMOS over a serial cable.</li>
+</ul>
+<p>Faults and requests are welcome as <a href="https://github.com/RetroCoreLabs/RetroCommander/issues" target="_blank" rel="noopener noreferrer">GitHub issues</a>.</p>
+<h2 id="readme-guides">Guides</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>You want to</th><th>Read</th></tr></thead><tbody><tr><td>See it at work, one disk at a time</td><td><a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/docs/tour.md" target="_blank" rel="noopener noreferrer">The tour</a></td></tr><tr><td>Know whether it opens your disk</td><td><a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/docs/formats.md" target="_blank" rel="noopener noreferrer">Disk and file formats</a></td></tr><tr><td>Know every window, and connect to a server</td><td><a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/RetroCommander.Desktop/README.md" target="_blank" rel="noopener noreferrer">The window program</a></td></tr><tr><td>Use commands, or write a script</td><td><a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/RetroCommander.Cli/README.md" target="_blank" rel="noopener noreferrer">The command-line program</a></td></tr><tr><td>Build it from the source code, or run the tests</td><td><a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/docs/building.md" target="_blank" rel="noopener noreferrer">Building RetroCommander</a></td></tr></tbody></table>
+<p>The <a href="https://retrocorelabs.github.io/RetroCommander/" target="_blank" rel="noopener noreferrer">documentation site</a> has the same guides and the description of the code.</p>
+<h2 id="readme-about-disk-images">About disk images</h2>
 <p>A disk image is a byte-for-byte copy of a floppy or a hard disk, and the bytes mean nothing
 until you know the filesystem that wrote them. Between roughly 1975 and 1995 almost every
-machine had its own, and they do not resemble each other.</p>
-<p><strong>D64</strong> is a Commodore 64 floppy: 35 tracks, a directory at track 18, and a sector-chain
-layout that predates the idea of a file allocation table. <strong>NDFS</strong> is what a Norsk Data
-ND-100 minicomputer boots SINTRAN III from. <strong>DragonDOS</strong> belongs to the Dragon 32/64.
-<strong>CP/M</strong> ran on hundreds of 8-bit machines, the TIKI-100 among them, and <strong>OS-9</strong> on the
-Color Computer and the Dragon. <strong>UNIX V7</strong> and <strong>FFS</strong> are the early UNIX filesystems, which
-is where most of the ideas in a modern one come from. <strong>FAT12 and 16</strong> are the DOS ones, the
-family still in everyday use. The full list is in <a href="#readme-supported-filesystems">Supported filesystems</a>.</p>
-<p>Getting a file out of one of these usually means a format-specific command-line tool, if one
-exists at all, and a different tool for the next format. Copying <em>between</em> two formats means
-both tools and an intermediate directory. This is the ordinary answer: mount them all in one
-namespace, and drag.</p>
-<hr>
-<h2 id="readme-conventions">Conventions</h2>
-<ul>
-<li><code>python src/eng/check-docs.py</code> checks every link and diagram here.</li>
-<li><code>pwsh src/eng/check-paths.ps1</code> finds paths that are only right on one computer.</li>
-</ul>
-<h2 id="readme-contributing">Contributing</h2>
+machine had its own, and they do not resemble each other. <a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/src/docs/formats.md#about-the-disk-formats" target="_blank" rel="noopener noreferrer">More about them</a>.</p>
+<h2 id="readme-related-projects">Related projects</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Project</th><th>What it is</th></tr></thead><tbody><tr><td><a href="https://github.com/RetroCoreLabs/RetroIO" target="_blank" rel="noopener noreferrer">RetroIO</a></td><td>The libraries that read and write the disks, for your own programs</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/RetroServer" target="_blank" rel="noopener noreferrer">RetroServer</a></td><td>Serves files to old machines over TNFS, Econet and DriveWire</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/RetroCore" target="_blank" rel="noopener noreferrer">RetroCore</a></td><td>Emulators of many old machines, to run what is on the disks</td></tr></tbody></table>
+<h2 id="readme-contributing-and-licence">Contributing and licence</h2>
 <p>See <a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/.github/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">CONTRIBUTING.md</a> for how to get a build running, what the code is
 expected to look like, and what will get a change sent back. A security problem goes through
 <a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/.github/SECURITY.md" target="_blank" rel="noopener noreferrer">SECURITY.md</a> and never a public issue.</p>
-<h2 id="readme-licence">Licence</h2>
-<p>MIT. See <a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>.</p>7:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$15"}}],["$","div",null,{"className":"site-wrap pt-10 pb-20","children":[["$","$L5",null,{"href":"/projects","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"← All projects"}],["$","header",null,{"className":"mt-5 mb-8 flex flex-col gap-3","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-3","children":[["$","h1",null,{"className":"site-title","children":["RetroCommander",false]}],["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2.5 py-0.5 text-xs bg-[#fbe6bd] text-[#573700]","children":"In progress"}]]}],["$","p",null,{"className":"text-xl leading-normal text-soft max-w-3xl","children":"Two-pane file manager that opens old disk images as folders, and writes to them too"}],["$","div",null,{"className":"flex flex-wrap gap-3 mt-1","children":[["$","$L5",null,{"href":"/programs/retrocommander","className":"site-button","children":"See what it does"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroCommander","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"$16","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Source on GitHub"]}],["$","a",null,{"href":"https://retrocorelabs.github.io/RetroCommander/","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 448 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M448 360V24c0-13.3-10.7-24-24-24H96C43 0 0 43 0 96v320c0 53 43 96 96 96h328c13.3 0 24-10.7 24-24v-16c0-7.5-3.5-14.3-8.9-18.7-4.2-15.4-4.2-59.3 0-74.7 5.4-4.3 8.9-11.1 8.9-18.6zM128 134c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm0 64c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm253.4 250H96c-17.7 0-32-14.3-32-32 0-17.6 14.4-32 32-32h285.4c-1.9 17.1-1.9 46.9 0 64z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Documentation"]}]]}]]}],"$undefined",["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_280px] gap-10 lg:gap-14","children":[["$","article",null,{"className":"min-w-0 max-w-[72ch]","children":[false,[["$","div",null,{"className":"flex items-center justify-between gap-4 pb-2 mb-6 border-b border-line text-xs text-muted","children":[["$","span",null,{"children":"From the repository README"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroCommander/blob/main/README.md","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1.5 hover:text-ink hover:underline underline-offset-4","children":["View on GitHub ",["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 512 512","className":"w-2.5 h-2.5","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M432,320H400a16,16,0,0,0-16,16V448H64V128H208a16,16,0,0,0,16-16V80a16,16,0,0,0-16-16H48A48,48,0,0,0,0,112V464a48,48,0,0,0,48,48H400a48,48,0,0,0,48-48V336A16,16,0,0,0,432,320ZM488,0h-128c-21.37,0-32.05,25.91-17,41l35.73,35.73L135,320.37a24,24,0,0,0,0,34L157.67,377a24,24,0,0,0,34,0L435.28,133.32,471,169c15,15,41,4.5,41-17V24A24,24,0,0,0,488,0Z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]]}]]}],["$","div",null,{"className":"post-body readme","dangerouslySetInnerHTML":{"__html":"$17"}}]]]}],["$","aside",null,{"className":"lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto self-start flex flex-col gap-7 text-sm pr-1","children":[["$","span",null,{"className":"relative block overflow-hidden rounded-md bg-panel w-full aspect-video shrink-0","children":["$","$L18",null,{"src":"/images/projects/retrocommander.png","alt":"","fill":true,"sizes":"280px","className":"object-cover object-top"}]}],["$","nav",null,{"aria-label":"Jump to","children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Jump to"}],["$","ol",null,{"className":"flex flex-col gap-1","children":[["$","li","readme-see-it-at-work",{"className":"","children":["$","a",null,{"href":"#readme-see-it-at-work","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"See it at work"}]}],["$","li","readme-supported-filesystems",{"className":"","children":["$","a",null,{"href":"#readme-supported-filesystems","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Supported filesystems"}]}],["$","li","readme-how-this-code-was-written",{"className":"","children":["$","a",null,{"href":"#readme-how-this-code-was-written","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"How this code was written"}]}],["$","li","readme-why-this-repo-exists",{"className":"","children":["$","a",null,{"href":"#readme-why-this-repo-exists","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Why this repo exists"}]}],["$","li","readme-the-application",{"className":"","children":["$","a",null,{"href":"#readme-the-application","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"The application"}]}],["$","li","readme-status",{"className":"","children":["$","a",null,{"href":"#readme-status","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Status"}]}],["$","li","readme-download-and-run",{"className":"","children":["$","a",null,{"href":"#readme-download-and-run","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Download and run"}]}],["$","li","readme-building-from-source",{"className":"","children":["$","a",null,{"href":"#readme-building-from-source","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Building from source"}]}],["$","li","readme-what-it-sits-on",{"className":"","children":["$","a",null,{"href":"#readme-what-it-sits-on","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"What it sits on"}]}],["$","li","readme-opening-a-disk-image-from-explorer",{"className":"","children":["$","a",null,{"href":"#readme-opening-a-disk-image-from-explorer","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Opening a disk image from Explorer"}]}],["$","li","readme-copying-between-filesystems-that-do-not-agree",{"className":"","children":["$","a",null,{"href":"#readme-copying-between-filesystems-that-do-not-agree","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Copying between filesystems that do not agree"}]}],["$","li","readme-tests",{"className":"","children":["$","a",null,{"href":"#readme-tests","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Tests"}]}],["$","li","readme-about-the-disk-formats",{"className":"","children":["$","a",null,{"href":"#readme-about-the-disk-formats","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"About the disk formats"}]}],["$","li","readme-conventions",{"className":"","children":["$","a",null,{"href":"#readme-conventions","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Conventions"}]}],["$","li","readme-contributing",{"className":"","children":["$","a",null,{"href":"#readme-contributing","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Contributing"}]}],["$","li","readme-licence",{"className":"","children":["$","a",null,{"href":"#readme-licence","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Licence"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Facts"}],["$","dl",null,{"children":[["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Status"}],["$","dd",null,{"className":"text-ink text-right","children":["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2 py-0.5 text-[11px] bg-[#fbe6bd] text-[#573700]","children":"In progress"}]}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Kind"}],["$","dd",null,{"className":"text-ink text-right","children":"Tool"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Language"}],["$","dd",null,{"className":"text-ink text-right","children":"C#"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Built with"}],["$","dd",null,{"className":"text-ink text-right","children":".NET, Avalonia"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Stars"}],["$","dd",null,{"className":"text-ink text-right","children":0}]]}],false]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Links"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroCommander","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Source on GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroCommander/releases","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Releases"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://retrocorelabs.github.io/RetroCommander/","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Documentation"}]}],"$undefined"]}]]}],"$undefined",["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Related projects"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li","retrocore",{"children":["$","$L5",null,{"href":"/projects/retrocore/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"RetroCore"}]}],["$","li","retroserver",{"children":["$","$L5",null,{"href":"/projects/retroserver/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"RetroServer"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Tags"}],["$","ul",null,{"className":"flex flex-wrap gap-1.5","children":[["$","li","file-manager",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"file-manager"}],["$","li","disk-images",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"disk-images"}],["$","li","d64",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"d64"}],["$","li","adf",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"adf"}],["$","li","cpm",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"cpm"}],["$","li","ndfs",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"ndfs"}]]}]]}]]}]]}]]}]]
+<p>Most of the code up to spring 2026 was written by hand. Since then AI tools have helped with code, tests and
+documentation, and for the last two years with reading scanned manuals, ROMs and chips. <a href="https://retrocorelabs.github.io/about/#how-it-is-made" target="_blank" rel="noopener noreferrer">How it is made</a>.</p>
+<p>MIT. See <a href="https://github.com/RetroCoreLabs/RetroCommander/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>.</p>7:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$15"}}],["$","div",null,{"className":"site-wrap pt-10 pb-20","children":[["$","$L5",null,{"href":"/projects","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"← All projects"}],["$","header",null,{"className":"mt-5 mb-8 flex flex-col gap-3","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-3","children":[["$","h1",null,{"className":"site-title","children":["RetroCommander",false]}],["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2.5 py-0.5 text-xs bg-[#fbe6bd] text-[#573700]","children":"In progress"}]]}],["$","p",null,{"className":"text-xl leading-normal text-soft max-w-3xl","children":"Open the disks of old computers like folders, and copy files in, out and from one machine to another"}],["$","div",null,{"className":"flex flex-wrap gap-3 mt-1","children":[["$","$L5",null,{"href":"/programs/retrocommander","className":"site-button","children":"See what it does"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroCommander","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"$16","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Source on GitHub"]}],["$","a",null,{"href":"https://retrocorelabs.github.io/RetroCommander/","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 448 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M448 360V24c0-13.3-10.7-24-24-24H96C43 0 0 43 0 96v320c0 53 43 96 96 96h328c13.3 0 24-10.7 24-24v-16c0-7.5-3.5-14.3-8.9-18.7-4.2-15.4-4.2-59.3 0-74.7 5.4-4.3 8.9-11.1 8.9-18.6zM128 134c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm0 64c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm253.4 250H96c-17.7 0-32-14.3-32-32 0-17.6 14.4-32 32-32h285.4c-1.9 17.1-1.9 46.9 0 64z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Documentation"]}]]}]]}],"$undefined",["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_280px] gap-10 lg:gap-14","children":[["$","article",null,{"className":"min-w-0 max-w-[72ch]","children":[false,[["$","div",null,{"className":"flex items-center justify-between gap-4 pb-2 mb-6 border-b border-line text-xs text-muted","children":[["$","span",null,{"children":"From the repository README"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroCommander/blob/main/README.md","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1.5 hover:text-ink hover:underline underline-offset-4","children":["View on GitHub ",["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 512 512","className":"w-2.5 h-2.5","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M432,320H400a16,16,0,0,0-16,16V448H64V128H208a16,16,0,0,0,16-16V80a16,16,0,0,0-16-16H48A48,48,0,0,0,0,112V464a48,48,0,0,0,48,48H400a48,48,0,0,0,48-48V336A16,16,0,0,0,432,320ZM488,0h-128c-21.37,0-32.05,25.91-17,41l35.73,35.73L135,320.37a24,24,0,0,0,0,34L157.67,377a24,24,0,0,0,34,0L435.28,133.32,471,169c15,15,41,4.5,41-17V24A24,24,0,0,0,488,0Z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]]}]]}],["$","div",null,{"className":"post-body readme","dangerouslySetInnerHTML":{"__html":"$17"}}]]]}],["$","aside",null,{"className":"lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto self-start flex flex-col gap-7 text-sm pr-1","children":[["$","span",null,{"className":"relative block overflow-hidden rounded-md bg-panel w-full aspect-video shrink-0","children":["$","$L18",null,{"src":"/images/projects/retrocommander.png","alt":"","fill":true,"sizes":"280px","className":"object-cover object-top"}]}],["$","nav",null,{"aria-label":"Jump to","children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Jump to"}],["$","ol",null,{"className":"flex flex-col gap-1","children":[["$","li","readme-why",{"className":"","children":["$","a",null,{"href":"#readme-why","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Why"}]}],["$","li","readme-what-you-can-do",{"className":"","children":["$","a",null,{"href":"#readme-what-you-can-do","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"What you can do"}]}],["$","li","readme-copy-from-one-old-machine-to-another",{"className":"pl-3","children":["$","a",null,{"href":"#readme-copy-from-one-old-machine-to-another","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Copy from one old machine to another"}]}],["$","li","readme-see-a-commodore-disk-as-the-machine-drew-it",{"className":"pl-3","children":["$","a",null,{"href":"#readme-see-a-commodore-disk-as-the-machine-drew-it","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"See a Commodore disk as the machine drew it"}]}],["$","li","readme-make-a-new-blank-disk",{"className":"pl-3","children":["$","a",null,{"href":"#readme-make-a-new-blank-disk","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Make a new blank disk"}]}],["$","li","readme-open-a-file-server-as-if-it-were-a-disk",{"className":"pl-3","children":["$","a",null,{"href":"#readme-open-a-file-server-as-if-it-were-a-disk","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Open a file server as if it were a disk"}]}],["$","li","readme-do-the-same-from-a-script",{"className":"pl-3","children":["$","a",null,{"href":"#readme-do-the-same-from-a-script","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Do the same from a script"}]}],["$","li","readme-and-more",{"className":"pl-3","children":["$","a",null,{"href":"#readme-and-more","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"And more"}]}],["$","li","readme-get-started",{"className":"","children":["$","a",null,{"href":"#readme-get-started","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Get started"}]}],["$","li","readme-how-it-works",{"className":"","children":["$","a",null,{"href":"#readme-how-it-works","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"How it works"}]}],["$","li","readme-status",{"className":"","children":["$","a",null,{"href":"#readme-status","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Status"}]}],["$","li","readme-guides",{"className":"","children":["$","a",null,{"href":"#readme-guides","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Guides"}]}],["$","li","readme-about-disk-images",{"className":"","children":["$","a",null,{"href":"#readme-about-disk-images","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"About disk images"}]}],["$","li","readme-related-projects",{"className":"","children":["$","a",null,{"href":"#readme-related-projects","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Related projects"}]}],["$","li","readme-contributing-and-licence",{"className":"","children":["$","a",null,{"href":"#readme-contributing-and-licence","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Contributing and licence"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Facts"}],["$","dl",null,{"children":[["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Status"}],["$","dd",null,{"className":"text-ink text-right","children":["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2 py-0.5 text-[11px] bg-[#fbe6bd] text-[#573700]","children":"In progress"}]}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Kind"}],["$","dd",null,{"className":"text-ink text-right","children":"Tool"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Language"}],["$","dd",null,{"className":"text-ink text-right","children":"C#"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Built with"}],["$","dd",null,{"className":"text-ink text-right","children":".NET, Avalonia"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Stars"}],["$","dd",null,{"className":"text-ink text-right","children":0}]]}],false]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Links"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroCommander","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Source on GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/RetroCommander/releases","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Releases"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://retrocorelabs.github.io/RetroCommander/","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Documentation"}]}],"$undefined"]}]]}],"$undefined",["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Related projects"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li","retrocore",{"children":["$","$L5",null,{"href":"/projects/retrocore/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"RetroCore"}]}],["$","li","retroserver",{"children":["$","$L5",null,{"href":"/projects/retroserver/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"RetroServer"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Tags"}],["$","ul",null,{"className":"flex flex-wrap gap-1.5","children":[["$","li","file-manager",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"file-manager"}],["$","li","disk-images",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"disk-images"}],["$","li","d64",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"d64"}],["$","li","adf",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"adf"}],["$","li","cpm",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"cpm"}],["$","li","ndfs",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"ndfs"}]]}]]}]]}]]}]]}]]
 10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 b:null
-14:{"metadata":[["$","title","0",{"children":"RetroCommander | RetroCore Labs"}],["$","meta","1",{"name":"description","content":"Two-pane file manager that opens old disk images as folders, and writes to them too"}],["$","meta","2",{"name":"author","content":"RetroCore Labs"}],["$","meta","3",{"name":"keywords","content":"file-manager,disk-images,d64,adf,cpm,ndfs,C#,.NET,Avalonia,tool"}],["$","meta","4",{"name":"creator","content":"RetroCore Labs"}],["$","meta","5",{"name":"publisher","content":"RetroCore Labs"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","meta","7",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://retrocorelabs.github.io/projects/retrocommander/"}],["$","meta","9",{"property":"og:title","content":"RetroCommander"}],["$","meta","10",{"property":"og:description","content":"A file manager with two panes that opens an old disk image as if it were a folder: Commodore, Amiga, Atari ST, IBM PC, CP/M, Dragon and CoCo, and Norsk Data SINTRAN disks among others. It copies files off the image and onto it, renames, deletes, and makes new blank disks. File servers open the same way, over FTP, SFTP, TNFS, Econet and COSMOS. It is one file to download, for Windows, Linux and macOS."}],["$","meta","11",{"property":"og:url","content":"https://retrocorelabs.github.io/projects/retrocommander/"}],["$","meta","12",{"property":"og:image","content":"https://retrocorelabs.github.io/images/projects/retrocommander.png"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:image:alt","content":"RetroCommander"}],["$","meta","16",{"property":"og:type","content":"article"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"RetroCommander"}],["$","meta","19",{"name":"twitter:description","content":"Two-pane file manager that opens old disk images as folders, and writes to them too"}],["$","meta","20",{"name":"twitter:image","content":"https://retrocorelabs.github.io/images/projects/retrocommander.png"}],["$","link","21",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16"}]],"error":null,"digest":"$undefined"}
+14:{"metadata":[["$","title","0",{"children":"RetroCommander | RetroCore Labs"}],["$","meta","1",{"name":"description","content":"Open the disks of old computers like folders, and copy files in, out and from one machine to another"}],["$","meta","2",{"name":"author","content":"RetroCore Labs"}],["$","meta","3",{"name":"keywords","content":"file-manager,disk-images,d64,adf,cpm,ndfs,C#,.NET,Avalonia,tool"}],["$","meta","4",{"name":"creator","content":"RetroCore Labs"}],["$","meta","5",{"name":"publisher","content":"RetroCore Labs"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","meta","7",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://retrocorelabs.github.io/projects/retrocommander/"}],["$","meta","9",{"property":"og:title","content":"RetroCommander"}],["$","meta","10",{"property":"og:description","content":"A file manager with two panes that opens an old disk image as if it were a folder: Commodore, Amiga, Atari ST, IBM PC, CP/M, Dragon and CoCo, and Norsk Data SINTRAN disks among others. It copies files off the image and onto it, renames, deletes, and makes new blank disks. File servers open the same way, over FTP, SFTP, TNFS, Econet and COSMOS. It is one file to download, for Windows, Linux and macOS."}],["$","meta","11",{"property":"og:url","content":"https://retrocorelabs.github.io/projects/retrocommander/"}],["$","meta","12",{"property":"og:image","content":"https://retrocorelabs.github.io/images/projects/retrocommander.png"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:image:alt","content":"RetroCommander"}],["$","meta","16",{"property":"og:type","content":"article"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"RetroCommander"}],["$","meta","19",{"name":"twitter:description","content":"Open the disks of old computers like folders, and copy files in, out and from one machine to another"}],["$","meta","20",{"name":"twitter:image","content":"https://retrocorelabs.github.io/images/projects/retrocommander.png"}],["$","link","21",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16"}]],"error":null,"digest":"$undefined"}
 e:{"metadata":"$14:metadata","error":null,"digest":"$undefined"}
