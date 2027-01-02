@@ -9,1159 +9,186 @@ d:I[4911,[],"AsyncMetadataOutlet"]
 f:I[9665,[],"ViewportBoundary"]
 11:I[6614,[],""]
 :HL["/_next/static/css/6f50bd80ea458666.css","style"]
-6:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z0:{"P":null,"b":"3HBbtTvrkTgKTCoE-SBR0","p":"","c":["","projects","nd500x",""],"i":false,"f":[[["",{"children":["projects",{"children":[["slug","nd500x","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6f50bd80ea458666.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"min-h-screen","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement,m=matchMedia(\"(prefers-color-scheme: dark)\");function f(){var t=null;try{t=localStorage.getItem(\"retrocore.theme\")}catch(e){}if(t?t===\"dark\":m.matches)d.dataset.theme=\"dark\";else delete d.dataset.theme}f();m.addEventListener(\"change\",f)})()"}}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"logo\":\"https://retrocorelabs.github.io/images/og-image.png\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations. Open-source emulators, FPGA implementations, and hardware projects.\",\"sameAs\":[\"https://github.com/RetroCoreLabs\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"Customer Support\",\"url\":\"https://retrocorelabs.github.io/contact/\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"RetroCore Labs\"}}"}}],["$","$L2",null,{}],["$","main",null,{"className":"min-h-[calc(100vh-5rem)]","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-wrap py-24 flex flex-col items-start gap-5","children":[["$","p",null,{"className":"text-lg font-semibold","children":"404"}],["$","h1",null,{"className":"site-title","children":"This page is not here"}],["$","p",null,{"className":"text-xl text-soft max-w-2xl","children":"The address may be old, or the page may have moved. Every project is listed on the projects page."}],["$","$L5",null,{"href":"/projects","className":"site-button mt-2","children":"← All projects"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"border-t border-ink bg-ground","children":["$","div",null,{"className":"site-wrap py-10 flex flex-col sm:flex-row items-center justify-between gap-6","children":[["$","div",null,{"className":"flex flex-col items-center sm:items-start gap-1","children":[["$","span",null,{"className":"text-lg font-bold","children":"RetroCore Labs"}],["$","span",null,{"className":"text-sm text-muted","children":["© ",2027," RetroCore Labs. All rights reserved."]}]]}],["$","div",null,{"className":"flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-ink","children":[["$","$L5",null,{"href":"/","className":"hover:underline underline-offset-4","children":"Home"}],["$","$L5",null,{"href":"/norsk-data","className":"hover:underline underline-offset-4","children":"Norsk Data"}],["$","$L5",null,{"href":"/projects","className":"hover:underline underline-offset-4","children":"Projects"}],false,["$","$L5",null,{"href":"/about","className":"hover:underline underline-offset-4","children":"About"}],["$","$L5",null,{"href":"/about/#how-it-is-made","className":"hover:underline underline-offset-4","children":"How it is made"}],["$","$L5",null,{"href":"/contact","className":"hover:underline underline-offset-4","children":"Contact"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"GitHub","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"$6","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}],["$","a",null,{"href":"https://www.youtube.com/@InvalidNopCode","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"YouTube channel InvalidNopCode","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 576 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}]]}]]}]}]]}]]}]]}],{"children":["projects",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","nd500x","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L7",["$","$L8",null,{"children":"$L9"}],null,["$","$La",null,{"children":["$Lb","$Lc",["$","$Ld",null,{"promise":"$@e"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","pLzasRb1kO-Na_yq9l180",{"children":[["$","$Lf",null,{"children":"$L10"}],null]}],null]}],false]],"m":"$undefined","G":["$11","$undefined"],"s":false,"S":true}
+6:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z0:{"P":null,"b":"AqY7emdez92T-QXViBBZ_","p":"","c":["","projects","nd500x",""],"i":false,"f":[[["",{"children":["projects",{"children":[["slug","nd500x","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6f50bd80ea458666.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"min-h-screen","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){var d=document.documentElement,m=matchMedia(\"(prefers-color-scheme: dark)\");function f(){var t=null;try{t=localStorage.getItem(\"retrocore.theme\")}catch(e){}if(t?t===\"dark\":m.matches)d.dataset.theme=\"dark\";else delete d.dataset.theme}f();m.addEventListener(\"change\",f)})()"}}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"logo\":\"https://retrocorelabs.github.io/images/og-image.png\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations. Open-source emulators, FPGA implementations, and hardware projects.\",\"sameAs\":[\"https://github.com/RetroCoreLabs\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"Customer Support\",\"url\":\"https://retrocorelabs.github.io/contact/\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"RetroCore Labs\",\"url\":\"https://retrocorelabs.github.io/\",\"description\":\"Preserving and reimagining retro computing technology through modern implementations\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"RetroCore Labs\"}}"}}],["$","$L2",null,{}],["$","main",null,{"className":"min-h-[calc(100vh-5rem)]","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"site-wrap py-24 flex flex-col items-start gap-5","children":[["$","p",null,{"className":"text-lg font-semibold","children":"404"}],["$","h1",null,{"className":"site-title","children":"This page is not here"}],["$","p",null,{"className":"text-xl text-soft max-w-2xl","children":"The address may be old, or the page may have moved. Every project is listed on the projects page."}],["$","$L5",null,{"href":"/projects","className":"site-button mt-2","children":"← All projects"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"border-t border-ink bg-ground","children":["$","div",null,{"className":"site-wrap py-10 flex flex-col sm:flex-row items-center justify-between gap-6","children":[["$","div",null,{"className":"flex flex-col items-center sm:items-start gap-1","children":[["$","span",null,{"className":"text-lg font-bold","children":"RetroCore Labs"}],["$","span",null,{"className":"text-sm text-muted","children":["© ",2027," RetroCore Labs. All rights reserved."]}]]}],["$","div",null,{"className":"flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-ink","children":[["$","$L5",null,{"href":"/","className":"hover:underline underline-offset-4","children":"Home"}],["$","$L5",null,{"href":"/norsk-data","className":"hover:underline underline-offset-4","children":"Norsk Data"}],["$","$L5",null,{"href":"/projects","className":"hover:underline underline-offset-4","children":"Projects"}],false,["$","$L5",null,{"href":"/about","className":"hover:underline underline-offset-4","children":"About"}],["$","$L5",null,{"href":"/about/#how-it-is-made","className":"hover:underline underline-offset-4","children":"How it is made"}],["$","$L5",null,{"href":"/contact","className":"hover:underline underline-offset-4","children":"Contact"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"GitHub","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"$6","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}],["$","a",null,{"href":"https://www.youtube.com/@InvalidNopCode","target":"_blank","rel":"noopener noreferrer","className":"hover:underline underline-offset-4","aria-label":"YouTube channel InvalidNopCode","children":["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 576 512","className":"w-5 h-5","children":["$undefined",[["$","path","0",{"d":"M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}]]}]]}]}]]}]]}]]}],{"children":["projects",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","nd500x","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L7",["$","$L8",null,{"children":"$L9"}],null,["$","$La",null,{"children":["$Lb","$Lc",["$","$Ld",null,{"promise":"$@e"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","KD4d0aDG1w-Z1DvJWZHFf",{"children":[["$","$Lf",null,{"children":"$L10"}],null]}],null]}],false]],"m":"$undefined","G":["$11","$undefined"],"s":false,"S":true}
 12:"$Sreact.suspense"
 13:I[4911,[],"AsyncMetadata"]
 9:["$","$12",null,{"fallback":null,"children":["$","$L13",null,{"promise":"$@14"}]}]
 c:null
-16:I[5188,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","63","static/chunks/63-a6d614c217d96198.js","419","static/chunks/app/projects/%5Bslug%5D/page-aee31b189e51a1e7.js"],"default"]
-18:I[3063,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","63","static/chunks/63-a6d614c217d96198.js","419","static/chunks/app/projects/%5Bslug%5D/page-aee31b189e51a1e7.js"],"Image"]
-15:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z17:Tda2f,
-<blockquote>
-<p>A Norsk Data ND-500 CPU emulator written in C11</p>
-</blockquote>
-<p><strong>New: <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/instructions/OPCODE-MATRIX.md" target="_blank" rel="noopener noreferrer">ND-500 opcode matrix</a></strong> - every opcode on one page, with filters. Also: <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/ND5000-87-EXTENSION-INSTRUCTIONS.md" target="_blank" rel="noopener noreferrer">the ND-5000 '87 extension instructions</a>, <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/INSTRUCTION-SET-OVERVIEW.md" target="_blank" rel="noopener noreferrer">instruction set overview</a>, <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/instructions/ALL-INSTRUCTIONS.md" target="_blank" rel="noopener noreferrer">all instructions</a>.</p>
-<p>
-
-</p>
-<h2 id="readme-overview">Overview</h2>
-<p>ND500X is an emulator for the Norsk Data ND-500 architecture, featuring:</p>
+17:I[5188,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","63","static/chunks/63-a6d614c217d96198.js","419","static/chunks/app/projects/%5Bslug%5D/page-aee31b189e51a1e7.js"],"default"]
+19:I[3063,["711","static/chunks/8e1d74a4-2853ecf6fd8d278b.js","874","static/chunks/874-5437915bb8b15c9c.js","63","static/chunks/63-a6d614c217d96198.js","419","static/chunks/app/projects/%5Bslug%5D/page-aee31b189e51a1e7.js"],"Image"]
+15:T405,{"@context":"https://schema.org","@type":"SoftwareApplication","name":"nd500x","description":"An emulator for the 32-bit Norsk Data ND-500 and ND-5000, written in C. It starts NDIX, Norsk Data's own Unix from 1988, with its C compiler, and runs the SINTRAN compilers and tools without SINTRAN itself. A debugger stops anywhere and goes one instruction at a time, in a terminal window, from Visual Studio Code or in a web page that shows the C source. nd100x uses it as its ND-500.","applicationCategory":"DeveloperApplication","operatingSystem":"Cross-platform","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"RetroCore Labs"},"image":"https://retrocorelabs.github.io/images/projects/nd500x.png","url":"https://retrocorelabs.github.io/projects/nd500x/","downloadUrl":"https://github.com/RetroCoreLabs/nd500x","codeRepository":"https://github.com/RetroCoreLabs/nd500x","programmingLanguage":["C","DAP"],"keywords":"emulator, norsk-data, nd-500, nd-5000, ndix, unix, debugger"}16:T518,M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z18:T35b2,
+<p>NDIX, Norsk Data's own Unix, at work in nd500x: a C program is typed in <code>vi</code>, compiled and started, and it draws the Mandelbrot set.</p>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/nd500x/main/docs/images/readme/unix.gif" alt="nd500x runs NDIX: the list of Unix commands, a C program typed in vi, the ND-500 instructions the compiler makes of it, and the Mandelbrot picture it prints."></p>
+<h2 id="readme-why">Why</h2>
+<p>The ND-500 was Norsk Data's large computer: a 32-bit processor beside a 16-bit ND-100. To use one today you
+would need the machine, its disks and the ND-100 that starts it. nd500x needs none of them. It runs the programs of the time
+unchanged, and lets you stop inside them and look.</p>
+<h2 id="readme-what-you-can-do">What you can do</h2>
+<h3 id="readme-start-a-unix-from-1988">Start a Unix from 1988</h3>
+<p>NDIX is 4.3BSD for the ND-5000. One disk image of 2.3 MB holds all of it: <code>vi</code>, the C compiler, <code>make</code>, <code>lex</code>, <code>yacc</code>, <code>troff</code> and the
+debugger <code>adb</code>. It is at its <code>login:</code> line within seconds, and with <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/NDIX-NETWORKING.md" target="_blank" rel="noopener noreferrer">the network connected</a> you can log in to it from another computer.</p>
+<h3 id="readme-run-the-sintran-compilers-and-tools">Run the SINTRAN compilers and tools</h3>
+<p>No SINTRAN III is started. You get its <code>@</code> prompt, type the name of a program, and nd500x answers what the program asks the system for. Here Norsk
+Data's C compiler and linker, both from January 1989, build a program that draws a wave:</p>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/nd500x/main/docs/images/readme/sintran.gif" alt="nd500x with the SINTRAN prompt: the NC compiler checks WAVE and makes its code, the ND Linker joins it with the libraries, and the finished program draws a wave of stars."></p>
+<h3 id="readme-look-inside-a-running-program">Look inside a running program</h3>
+<p>Stop anywhere, go one instruction at a time, and read registers, memory and stack frames. This is the same program in the debugger:</p>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/nd500x/main/docs/images/readme/debugger.gif" alt="The nd500x debugger lists the ND-500 instructions of the program, stops at a breakpoint, takes three steps and shows a stack frame."></p>
+<p>You can do the same <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/debugging.md#from-vs-code-or-another-editor" target="_blank" rel="noopener noreferrer">from VS Code</a>.</p>
+<h3 id="readme-debug-c-in-a-web-page">Debug C in a web page</h3>
+<p>The same emulator also builds as a web page. It shows the C source beside the registers, and runs, stops and steps there. Here it stands in a small
+kernel that comes with it:</p>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/nd500x/main/docs/images/readme/web-debugger.png" alt="The web debugger: the C source of the example kernel with the current line marked in yellow, and the registers of the processor on the right."></p>
+<p><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/web-debugger.md" target="_blank" rel="noopener noreferrer">Build the page and open it</a>.</p>
+<h3 id="readme-and-more">And more</h3>
 <ul>
-<li><strong>Accurate CPU emulation</strong> with full register set (PC, FLAGS, I/A/E registers, etc.)</li>
-<li><strong>O(1) instruction dispatch</strong> with opcode-indexed function pointer table for million-per-second execution</li>
-<li><strong>Modular instruction architecture</strong> with 241 functions organized in 13 class-based directories</li>
-<li><strong>Byte-addressed memory</strong> with bus interface</li>
-<li><strong>14 addressing modes</strong> including short forms, extended modes, and special modifiers</li>
-<li><strong>Interactive CLI debugger</strong> with memory inspection, disassembly, and step-through execution</li>
-<li><strong>Professional tab completion</strong> with context-aware command and subcommand completion</li>
-<li><strong>Command history</strong> with arrow key navigation and persistent storage</li>
-<li><strong>Breakpoints and Watchpoints</strong> for advanced debugging (PC-based, memory read/write/change)</li>
-<li><strong>Advanced debugging features</strong> including conditional breakpoints, instruction tracing, performance profiling, and call stack tracking</li>
-<li><strong>WebAssembly support</strong> for browser-based emulation</li>
-<li><strong>Instruction code generation</strong> from JSON specification (1078 instruction variants, 241 unique functions)</li>
-<li><strong>Debug Adapter Protocol (DAP) server</strong> for IDE-driven debugging (VS Code and other DAP clients): breakpoints, data breakpoints (memory and register watchpoints), full ND-500 register file as variables, memory read/write, disassembly and console I/O - see <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/DAP_INTEGRATION.md" target="_blank" rel="noopener noreferrer">docs/DAP_INTEGRATION.md</a></li>
+<li><strong>Several users:</strong> let others log in <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/user-guide.md#telnet" target="_blank" rel="noopener noreferrer">over telnet</a>.</li>
+<li><strong>Your own programs:</strong> load <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/reference.md#the-aout-format" target="_blank" rel="noopener noreferrer">a.out</a>, <code>:DOM</code> or <code>:PSEG</code>/<code>:DSEG</code> files.</li>
+<li><strong>Every step on paper:</strong> write <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/reference.md#the-trace-file" target="_blank" rel="noopener noreferrer">each instruction with its registers</a> to a file.</li>
+<li><strong>The instruction set:</strong> <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/instructions/OPCODE-MATRIX.md" target="_blank" rel="noopener noreferrer">every opcode on one page</a>, with filters, and <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/instructions/ALL-INSTRUCTIONS.md" target="_blank" rel="noopener noreferrer">a page for each instruction</a>.</li>
 </ul>
-<h2 id="readme-table-of-contents">Table of Contents</h2>
-<ul>
-<li><a href="#readme-download">Download</a></li>
-<li><a href="#readme-quick-start">Quick Start</a></li>
-<li><a href="#readme-building">Building</a>
-<ul>
-<li><a href="#readme-native-build">Native Build</a></li>
-<li><a href="#readme-webassembly-build">WebAssembly Build</a></li>
-</ul>
+<h2 id="readme-get-started">Get started</h2>
+<ol>
+<li>
+<p><strong>Download nd500x</strong> for your system from the <a href="https://github.com/RetroCoreLabs/nd500x/releases/latest" target="_blank" rel="noopener noreferrer">Releases page</a> and unpack it.</p>
 </li>
-<li><a href="#readme-testing">Testing</a></li>
-<li><a href="#readme-usage">Usage</a>
-<ul>
-<li><a href="#readme-sintran-shell-monitor-mode">SINTRAN Shell (Monitor Mode)</a></li>
-</ul>
+<li>
+<p><strong>Get the Unix disk:</strong> <a href="https://github.com/RetroCoreLabs/nd100x/raw/main/images/NDIX.IMG.bz2" target="_blank" rel="noopener noreferrer">NDIX.IMG.bz2</a>, 2.3 MB. Unpack it (to 71 MB) and put
+<code>NDIX.IMG</code> beside the program.</p>
 </li>
-<li><a href="#readme-architecture">Architecture</a></li>
-<li><a href="#readme-dependencies">Dependencies</a></li>
-<li><a href="#readme-platform-support">Platform Support</a></li>
-<li><a href="#readme-project-structure">Project Structure</a></li>
-<li><a href="#readme-contributing">Contributing</a></li>
-<li><a href="#readme-license">License</a></li>
-</ul>
-<h2 id="readme-download">Download</h2>
-<p>Pre-built binaries are published on the
-<strong><a href="https://github.com/RetroCoreLabs/nd500x/releases" target="_blank" rel="noopener noreferrer">Releases page</a></strong> -
-<a href="https://github.com/RetroCoreLabs/nd500x/releases/latest" target="_blank" rel="noopener noreferrer">latest release</a>.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Platform</th><th>File</th><th>Notes</th></tr></thead><tbody><tr><td>Windows x64</td><td><code>nd500x-windows-x64.zip</code></td><td>Standalone <code>.exe</code>, no DLLs to install</td></tr><tr><td>Windows x86</td><td><code>nd500x-windows-x86.zip</code></td><td>32-bit build</td></tr><tr><td>Linux amd64</td><td><code>nd500x_&#x3C;version>_amd64.deb</code></td><td><code>sudo dpkg -i nd500x_*.deb</code></td></tr><tr><td>Linux arm64</td><td><code>nd500x_&#x3C;version>_arm64.deb</code></td><td>Raspberry Pi OS 64-bit (Pi 3/4/5)</td></tr><tr><td>Linux armhf</td><td><code>nd500x_&#x3C;version>_armhf.deb</code></td><td>Raspberry Pi OS 32-bit (Pi 2/3/4/Zero 2)</td></tr><tr><td>macOS arm64</td><td><code>nd500x-macos-arm64.tar.gz</code></td><td>Apple Silicon</td></tr><tr><td>macOS x86_64</td><td><code>nd500x-macos-x86_64.tar.gz</code></td><td>Intel</td></tr></tbody></table>
-<p>Each release is built by
-<a href="https://github.com/RetroCoreLabs/nd500x/blob/main/.github/workflows/release.yml" target="_blank" rel="noopener noreferrer">.github/workflows/release.yml</a> from the tagged
-commit. To cut one, push a tag starting with <code>v</code>:</p>
-<pre><code class="hljs language-bash">git tag -a v0.2.0 -m <span class="hljs-string">"Release 0.2.0"</span>
-git push origin v0.2.0
+<li>
+<p><strong>Start it:</strong></p>
+<pre><code>nd500x --ndix NDIX.IMG
 </code></pre>
-<p>The binaries carry no runtime dependencies: cJSON is compiled in, and the
-Windows builds are statically linked.</p>
-<blockquote>
-<p><strong>Note:</strong> no release has been published yet. The workflow cannot run until the
-<code>external/ndmonlib</code> submodule repository is public - <code>actions/checkout</code> fails
-to clone it otherwise. Until then, build from source as below; the macOS
-targets in particular have never been built.</p>
-</blockquote>
-<h2 id="readme-quick-start">Quick Start</h2>
-<pre><code class="hljs language-bash"><span class="hljs-comment"># Clone the repository</span>
-git <span class="hljs-built_in">clone</span> https://github.com/RetroCoreLabs/nd500x.git
+</li>
+<li>
+<p><strong>Log in</strong> as <code>root</code>. There is no password. Try <code>ls /usr/bin</code>, or <code>cat /etc/motd</code>.</p>
+</li>
+<li>
+<p><strong>Stop it:</strong> press F12 and then 2. Files you made are still there next time.</p>
+</li>
+</ol>
+<p><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/get-started.md" target="_blank" rel="noopener noreferrer">The first hour with nd500x</a> goes on from here: write a C program, then set up the SINTRAN compilers.</p>
+<details>
+<summary>Build it from the source code on Linux</summary>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">sudo</span> apt install -y build-essential cmake git pkg-config libreadline-dev
+git <span class="hljs-built_in">clone</span> --recursive https://github.com/RetroCoreLabs/nd500x.git
 <span class="hljs-built_in">cd</span> nd500x
-
-<span class="hljs-comment"># Build and run (using Makefile wrapper)</span>
-make
-make run
-
-<span class="hljs-comment"># Or build with CMake directly</span>
-<span class="hljs-built_in">mkdir</span> -p build &#x26;&#x26; <span class="hljs-built_in">cd</span> build
-cmake ..
-make
-./bin/nd500x --debug
+make release
+build_release/bin/nd500x --<span class="hljs-built_in">help</span>
 </code></pre>
-<h2 id="readme-building">Building</h2>
-<h3 id="readme-prerequisites">Prerequisites</h3>
-<p><strong>Native Build:</strong></p>
+</details>
+<h2 id="readme-how-it-works">How it works</h2>
+<p><img src="https://raw.githubusercontent.com/RetroCoreLabs/nd500x/main/docs/images/readme/how-it-works.svg" alt="Unix, SINTRAN programs and programs of your own run on the emulated ND-500 processor, and that runs on your computer."></p>
+<p>nd500x is written in C11. It carries out ND-500 machine code one instruction at a time, with the traps and the memory management of the real processor.
+A SINTRAN program asks its operating system for help through monitor calls; the library <a href="https://github.com/RetroCoreLabs/ndmonlib" target="_blank" rel="noopener noreferrer">ndmonlib</a> answers them.
+<a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/how-it-works.md" target="_blank" rel="noopener noreferrer">How nd500x works</a> has the details.</p>
+<h2 id="readme-status">Status</h2>
+<p>Version 1.0.8. The source code is ahead of it.</p>
 <ul>
-<li>CMake 3.16+</li>
-<li>C11-compatible compiler (GCC or Clang; on Windows use MinGW - MSVC is untested)</li>
-<li>pthread (supplied by winpthreads under MinGW, by libSystem on macOS)</li>
-<li>libcjson - <strong>optional</strong>. It is a hard requirement of the code, but CMake
-downloads and compiles a private copy when the system has none, so nothing
-needs installing.</li>
-<li>libreadline - optional, adds tab completion and history to the <code>--debug</code> REPL</li>
+<li><strong>Instructions:</strong> 1,078 instruction variants, tested with 119,733 cases in every build on GitHub.</li>
+<li><strong>NDIX:</strong> starts, compiles and runs C programs, and has a network on Linux.</li>
+<li><strong>SINTRAN programs:</strong> the C compiler, the PLANC compiler and the linker work in a build of today's source code. In version 1.0.8 the C
+compiler works and <strong>the linker does not</strong>.</li>
+<li><strong>SINTRAN III itself does not run here:</strong> it runs on an ND-100. For the two together, use <a href="https://github.com/RetroCoreLabs/nd100x" target="_blank" rel="noopener noreferrer">nd100x</a>.</li>
 </ul>
-<p><strong>WebAssembly Build:</strong></p>
+<h2 id="readme-guides">Guides</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>You want to</th><th>Read</th></tr></thead><tbody><tr><td>Write your first program, in Unix or with the SINTRAN compilers</td><td><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/get-started.md" target="_blank" rel="noopener noreferrer">The first hour</a></td></tr><tr><td>Use the SINTRAN prompt, telnet and the settings file</td><td><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/user-guide.md" target="_blank" rel="noopener noreferrer">Using nd500x</a></td></tr><tr><td>See every start option, and the trace format</td><td><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/reference.md" target="_blank" rel="noopener noreferrer">Options and formats</a></td></tr><tr><td>Put NDIX on a network</td><td><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/NDIX-NETWORKING.md" target="_blank" rel="noopener noreferrer">NDIX networking</a></td></tr><tr><td>Debug a program, also from VS Code</td><td><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/debugging.md" target="_blank" rel="noopener noreferrer">Debugging</a></td></tr><tr><td>Learn the instruction set</td><td><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/INSTRUCTION-SET-OVERVIEW.md" target="_blank" rel="noopener noreferrer">Overview</a>, <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/ND5000-87-EXTENSION-INSTRUCTIONS.md" target="_blank" rel="noopener noreferrer">the ND-5000 additions of 1987</a></td></tr><tr><td>Understand the inside</td><td><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/how-it-works.md" target="_blank" rel="noopener noreferrer">How it works</a></td></tr><tr><td>Build it on your system</td><td><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/building.md" target="_blank" rel="noopener noreferrer">Building</a></td></tr><tr><td>Work on the source code</td><td><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/development.md" target="_blank" rel="noopener noreferrer">Working on nd500x</a></td></tr></tbody></table>
+<p>The same pages stand on <a href="https://retrocorelabs.github.io/nd500x/" target="_blank" rel="noopener noreferrer">the documentation site</a>, with a search box.</p>
+<h2 id="readme-about-the-nd-500">About the ND-500</h2>
+<p>The ND-500 is a 32-bit computer from <strong>Norsk Data</strong> in Norway, and the ND-5000 is the series that followed it. Each program has an address area of 4 gigabytes for its instructions and another 4 gigabytes
+for its data, at a time when the ND-100 beside it gave a program 128 kilobytes of each at most. The ND-100 ran the operating system SINTRAN III and looked after disks and
+terminals, and the ND-500 did the heavy computing. NDIX was Norsk Data's Unix for it.</p>
+<h2 id="readme-related-projects">Related projects</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Project</th><th>What it is</th></tr></thead><tbody><tr><td><a href="https://github.com/RetroCoreLabs/nd100x" target="_blank" rel="noopener noreferrer">nd100x</a></td><td>The ND-100, with SINTRAN III, and an ND-5000 beside it if you want</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/sintranx" target="_blank" rel="noopener noreferrer">sintranx</a></td><td>Runs ND-100 and ND-500 programs with no emulated hardware around them</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/ndmonlib" target="_blank" rel="noopener noreferrer">ndmonlib</a></td><td>The monitor calls of SINTRAN III, as a library</td></tr><tr><td><a href="https://github.com/RetroCoreLabs/NDInsight" target="_blank" rel="noopener noreferrer">NDInsight</a></td><td>Manuals, and the ND-500 programs used above</td></tr></tbody></table>
+<h2 id="readme-contributing-and-licence">Contributing and licence</h2>
+<p>Contributions are welcome: see <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/development.md#contributing" target="_blank" rel="noopener noreferrer">Working on nd500x</a>. Faults and wishes go to
+<a href="https://github.com/RetroCoreLabs/nd500x/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>, questions to <a href="https://github.com/RetroCoreLabs/nd500x/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a>.</p>
+<p>Most of the code up to spring 2026 was written by hand. Since then AI tools have helped with code, tests and
+documentation, and for the last two years with reading scanned manuals, ROMs and chips. <a href="https://retrocorelabs.github.io/about/#how-it-is-made" target="_blank" rel="noopener noreferrer">How it is made</a>.</p>
+<p>MIT, see <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>. Every source file carries an <code>SPDX-License-Identifier: MIT</code> line. Exceptions, each stated in the file itself:
+<code>src/frontend/nd500x/telnetserver.[ch]</code> and <code>net_compat.[ch]</code> came from the nd100x project and keep their original
+GPL-2.0-or-later notice; <code>include/nd500_desc.h</code> is a verbatim copy from the pcc-nd500 tree; everything under <code>external/</code> and
+<code>tools/ndix/userland/</code> has its own licence. <code>tools/mkptypes/</code> (copied from nd100x) is public domain, written by Eric R. Smith.</p>
+<p>Thanks to the Norsk Data ND-500 architecture documentation, the Emscripten project for WebAssembly tooling, and the cJSON library by DaveGamble.</p>
+<h3 id="readme-rights-to-norsk-datas-material">Rights to Norsk Data's material</h3>
 <ul>
-<li>Emscripten SDK</li>
-<li>CMake 3.16+</li>
-</ul>
-<h3 id="readme-native-build">Native Build</h3>
-<p>Using the Makefile wrapper (Linux and macOS):</p>
-<pre><code class="hljs language-bash">make            <span class="hljs-comment"># Build the project</span>
-make release    <span class="hljs-comment"># Optimised build into build_release/ - what releases ship</span>
-make run        <span class="hljs-comment"># Build and run with --debug flag</span>
-make clean      <span class="hljs-comment"># Clean build artifacts</span>
-</code></pre>
-<p>On <strong>Windows</strong>, use the batch wrapper instead - it puts w64devkit on PATH for
-the build only and forces the Ninja generator (left alone, CMake picks the
-Visual Studio generator, which needs MSVC and cannot drive MinGW):</p>
-<pre><code class="hljs language-bat">build.bat            :: release build -> build_release\bin\nd500x.exe
-build.bat debug      :: debug build   -> build\bin\nd500x.exe
-build.bat clean      :: remove both build directories
-</code></pre>
-<p>It looks for w64devkit in <code>C:\Utils\w64devkit</code>; set <code>W64DEVKIT</code> to override.</p>
-<p>Using CMake directly:</p>
-<pre><code class="hljs language-bash"><span class="hljs-built_in">mkdir</span> -p build
-<span class="hljs-built_in">cd</span> build
-cmake ..
-make
-</code></pre>
-<p>The native build will:</p>
-<ol>
-<li>Auto-generate instruction tables from <code>instructions.json</code></li>
-<li>Compile all libraries and the main executable</li>
-<li>Output binary to <code>build/bin/nd500x</code></li>
-</ol>
-<p><strong>Note:</strong> In-source builds are not allowed. Always use a separate build directory.</p>
-<h3 id="readme-webassembly-build">WebAssembly Build</h3>
-<p>Using the Makefile wrapper:</p>
-<pre><code class="hljs language-bash">make wasm           <span class="hljs-comment"># Build WASM target</span>
-make wasm-clean     <span class="hljs-comment"># Clean WASM build</span>
-</code></pre>
-<p>Using CMake directly:</p>
-<pre><code class="hljs language-bash"><span class="hljs-built_in">mkdir</span> -p build_wasm
-<span class="hljs-built_in">cd</span> build_wasm
-emcmake cmake -DBUILD_WASM=ON ..
-make
-</code></pre>
-<p>The WASM build automatically:</p>
-<ul>
-<li>Fetches cJSON via CMake FetchContent</li>
-<li>Exports JavaScript-callable functions for debugging</li>
-<li>Configures Emscripten with proper memory and export settings</li>
-<li>Copies web interface files to build output</li>
-</ul>
-<h3 id="readme-webassembly-debugger">WebAssembly Debugger</h3>
-<p>The WASM build includes a complete web-based debugger interface:</p>
-<p><strong>Build and Run:</strong></p>
-<pre><code class="hljs language-bash">make wasm-serve    <span class="hljs-comment"># Build WASM and start web server</span>
-</code></pre>
-<p>This will:</p>
-<ol>
-<li>Build the WebAssembly version with debugger support</li>
-<li>Start a local web server on <a href="http://localhost:8000" target="_blank" rel="noopener noreferrer">http://localhost:8000</a></li>
-<li>Open your browser to use the debugger</li>
-</ol>
-<p><strong>Web Debugger Features:</strong></p>
-<ul>
-<li><strong>File Upload</strong>: Load .o/.out files via file picker or drag-and-drop</li>
-<li><strong>Modern Three-Panel Layout</strong>: Disassembly (left), registers/TRAP/memory (right)</li>
-<li><strong>JSON-Based Disassembly</strong>: Structured output with address, bytes, mnemonic, operands</li>
-<li><strong>Interactive Registers</strong>: Click any register to edit value (hex or decimal input)</li>
-<li><strong>PC-Synchronized Disassembly</strong>: Changing PC automatically updates disassembly view</li>
-<li><strong>TRAP Information Panel</strong>: Real-time trap display with clear traps button</li>
-<li><strong>Clickable Memory Addresses</strong>: Click addresses to navigate memory view</li>
-<li><strong>Enhanced Breakpoints</strong>: Click gutter to toggle, visual dots without content shifting</li>
-<li><strong>Color-Coded Disassembly</strong>: ANSI-inspired colors (blue mnemonics, magenta branches)</li>
-<li><strong>Step/Run Controls</strong>: Single-step execution or continuous running</li>
-<li><strong>Memory Viewer</strong>: Hex dump with ASCII representation</li>
-<li><strong>Real-time Updates</strong>: Live register, trap, and disassembly updates during execution</li>
-</ul>
-<p><strong>Browser Compatibility:</strong></p>
-<ul>
-<li>Modern browsers with WebAssembly support (Chrome 57+, Firefox 52+, Safari 11+)</li>
-<li>No external dependencies - pure vanilla JavaScript</li>
-<li>Responsive design works on desktop and mobile</li>
-</ul>
-<p><strong>Usage:</strong></p>
-<ol>
-<li>Run <code>make wasm-serve</code></li>
-<li>Open <a href="http://localhost:8000" target="_blank" rel="noopener noreferrer">http://localhost:8000</a> in your browser</li>
-<li>Load a .o or .out file using the "Load File" button or drag-and-drop</li>
-<li>Use Step/Run controls to execute code</li>
-<li><strong>Click registers</strong> to edit values (PC changes update disassembly)</li>
-<li><strong>Click breakpoint gutter</strong> (left of address) to toggle breakpoints</li>
-<li><strong>Click memory addresses</strong> to navigate to new memory locations</li>
-<li>View traps in real-time and clear them with the clear button</li>
-<li>Enjoy color-coded disassembly with proper spacing and alignment</li>
-</ol>
-<h2 id="readme-testing">Testing</h2>
-<p>The emulator includes an instruction validation suite: <code>test_conformance --continue</code> ran <strong>119,653 cases, 119,653 passed</strong> on 2027-01-01 (RelWithDebInfo build), and ctest lists 118 entries. The per-class counts in the table below are from an older count of 37,298 and were not measured again.</p>
-<h3 id="readme-running-tests">Running Tests</h3>
-<pre><code class="hljs language-bash"><span class="hljs-comment"># Run all instruction validation tests</span>
-./build/bin/test_conformance
-
-<span class="hljs-comment"># Run with --continue to see all failures (don't stop on first)</span>
-./build/bin/test_conformance --<span class="hljs-built_in">continue</span>
-
-<span class="hljs-comment"># Filter tests by instruction name</span>
-./build/bin/test_conformance --filter comp
-./build/bin/test_conformance --filter scomp
-
-<span class="hljs-comment"># Run a subset of tests</span>
-./build/bin/test_conformance --start 100 --count 50
-
-<span class="hljs-comment"># Run all tests via ctest</span>
-<span class="hljs-built_in">cd</span> build &#x26;&#x26; ctest -V
-</code></pre>
-<h3 id="readme-test-coverage">Test Coverage</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Instruction Class</th><th>Tests</th><th>Coverage</th></tr></thead><tbody><tr><td>ARITHMETIC</td><td>8,500+</td><td>add, sub, mul, div, inc, dec, neg, abs</td></tr><tr><td>MOVE</td><td>6,200+</td><td>mov, swap, push, pop, assign</td></tr><tr><td>BRANCH</td><td>4,800+</td><td>go, if=go, if&#x3C;go, if>=go, loop</td></tr><tr><td>COMPARE</td><td>2,100+</td><td>comp, comp2, test, pcomp, scomp</td></tr><tr><td>LOGICAL</td><td>1,900+</td><td>and, or, xor, not</td></tr><tr><td>SHIFT</td><td>1,400+</td><td>shl, shr, rol, ror</td></tr><tr><td>CALL</td><td>1,200+</td><td>call, callg, ent*, ret*</td></tr><tr><td>FLOAT_MATH</td><td>800+</td><td>fadd, fsub, fmul, fdiv, fconv</td></tr><tr><td>STRING</td><td>600+</td><td>smove, scomp, sfill</td></tr><tr><td>BITFIELD</td><td>500+</td><td>getb, putb, getbi, putbi</td></tr><tr><td>CONTROL</td><td>400+</td><td>tset, clr, init, bp</td></tr><tr><td>SYSTEM</td><td>300+</td><td>various system instructions</td></tr></tbody></table>
-<h3 id="readme-negative-test-infrastructure">Negative Test Infrastructure</h3>
-<p>The test suite includes <strong>3,509 negative tests</strong> that verify the test framework correctly detects validation failures:</p>
-<ul>
-<li><strong>1,789 wrong flag tests</strong> - Intentionally incorrect status flags</li>
-<li><strong>1,717 wrong register tests</strong> - Intentionally incorrect register values</li>
-<li><strong>3 wrong memory tests</strong> - Intentionally incorrect memory values</li>
-</ul>
-<p>Negative tests ensure the validation logic catches real bugs and doesn't produce false positives.</p>
-<h3 id="readme-test-json-format">Test JSON Format</h3>
-<p>Tests are defined in <code>test/nd500-conformance.json</code> with this structure:</p>
-<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
-  <span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"ADD_W_Positive_PlusPositive"</span><span class="hljs-punctuation">,</span>
-  <span class="hljs-attr">"assembly"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"w add i1,$100"</span><span class="hljs-punctuation">,</span>
-  <span class="hljs-attr">"bytes"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-number">16</span><span class="hljs-punctuation">,</span> <span class="hljs-number">197</span><span class="hljs-punctuation">,</span> <span class="hljs-number">100</span><span class="hljs-punctuation">,</span> <span class="hljs-number">0</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
-  <span class="hljs-attr">"initial"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-    <span class="hljs-attr">"regs"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">"pc"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">4096</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"i1"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">50</span> <span class="hljs-punctuation">}</span>
-  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
-  <span class="hljs-attr">"final"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-    <span class="hljs-attr">"regs"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">"pc"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">4100</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"i1"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">150</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"st"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">64</span> <span class="hljs-punctuation">}</span>
-  <span class="hljs-punctuation">}</span>
-<span class="hljs-punctuation">}</span>
-</code></pre>
-<p>For negative tests, additional fields mark expected failures:</p>
-<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
-  <span class="hljs-attr">"isNegativeTest"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span><span class="hljs-punctuation">,</span>
-  <span class="hljs-attr">"negativeTestType"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"wrong_flag"</span><span class="hljs-punctuation">,</span>
-  <span class="hljs-attr">"expectedValidationFailure"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"st:Z"</span>
-<span class="hljs-punctuation">}</span>
-</code></pre>
-<h2 id="readme-usage">Usage</h2>
-<h3 id="readme-running-the-emulator">Running the Emulator</h3>
-<pre><code class="hljs language-bash">./build/bin/nd500x --debug
-</code></pre>
-<h3 id="readme-command-line-options">Command-Line Options</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Option</th><th>Description</th></tr></thead><tbody><tr><td><code>--monitor</code></td><td>Start the SINTRAN-flavoured shell (log in, run DOM programs by name)</td></tr><tr><td><code>--telnet &#x3C;port></code></td><td>Serve the SINTRAN shell over TCP/telnet on <code>&#x3C;port></code> (implies <code>--monitor</code>)</td></tr><tr><td><code>--script &#x3C;path></code></td><td>Feed shell commands from a file, then continue interactively (with <code>--monitor</code>)</td></tr><tr><td><code>--config &#x3C;path></code></td><td>Load settings from an ini file (else <code>./nd500x.ini</code> if present)</td></tr><tr><td><code>--sintran-root &#x3C;path></code></td><td>SINTRAN file-system root directory (default: current directory)</td></tr><tr><td><code>--user &#x3C;name></code></td><td>Current SINTRAN user (auto-logged-in by the shell)</td></tr><tr><td><code>--debug</code></td><td>Start interactive debugger REPL</td></tr><tr><td><code>--dap [port]</code></td><td>Start DAP server for IDE debugging (default port 4500)</td></tr><tr><td><code>-i &#x3C;path></code></td><td>Load ND-500 a.out file at startup</td></tr><tr><td><code>--aout &#x3C;path></code></td><td>Load ND-500 a.out file at startup</td></tr><tr><td><code>--dom &#x3C;path></code></td><td>Load DOM file</td></tr><tr><td><code>--args &#x3C;string></code></td><td>Set command buffer (program arguments)</td></tr><tr><td><code>--pc &#x3C;addr></code></td><td>Override starting PC address</td></tr><tr><td><code>--run</code></td><td>Run program non-interactively (exit on MON 0B or error)</td></tr><tr><td><code>--cpu &#x3C;nd500|nd5000></code></td><td>Which machine the processor is; a few instructions differ (default <code>nd500</code>, INI key <code>cpu</code>; NDIX always runs on an ND-5000)</td></tr><tr><td><code>--max-steps &#x3C;n></code></td><td>Maximum instructions to execute (default: unlimited)</td></tr><tr><td><code>--fault-limit &#x3C;n></code></td><td>Shell: end a program after n fatal traps in a row without progress (default 1000, 0: never; INI key <code>fault-limit</code>)</td></tr><tr><td><code>--trace-file &#x3C;path></code></td><td>Write instruction trace to file</td></tr><tr><td><code>-ansi</code></td><td>Force-enable ANSI color output (even when piped)</td></tr><tr><td><code>-noansi</code></td><td>Force-disable ANSI color output</td></tr><tr><td><code>--disasm &#x3C;len></code></td><td>Disassemble <len> bytes and exit</len></td></tr><tr><td><code>--addr &#x3C;addr></code></td><td>Start address for disassembly</td></tr><tr><td><code>--hexdump &#x3C;len></code></td><td>Hex dump <len> bytes and exit</len></td></tr></tbody></table>
-<p><strong>Batch Execution with Trace:</strong></p>
-<p>Run a DOM program and capture instruction trace to a file:</p>
-<pre><code class="hljs language-bash">./build/bin/nd500x --dom program.dom --run --trace-file trace.txt
-./build/bin/nd500x --dom program.dom --run --max-steps 10000 --trace-file trace.txt
-</code></pre>
-<p>Using the test harness with radix option:</p>
-<pre><code class="hljs language-bash">./build/bin/test_dom_integration program.dom 10000 --trace-file trace.txt --radix hex
-</code></pre>
-<p>The trace file contains executed instructions with register state. MON calls (CALL to segment 31) are annotated with octal number and name:</p>
-<pre><code>0x08000004 C3 08 02 D4 47 00                   call         $0x802D447,$0x0                                 | I1[00000000] ... |
-  -> L=0800000A
-0x0802D447 9C                                  entd                                                         | I1[00000000] ...
-0x0802D44F C3 F8 00 00 09 00                   call         $0xF8000009,$0x0                                | I1[00000000] ... | MON 11B [TIME/GetBasicTime]
-0x0802D1CC C3 F8 00 00 1A 01 C4 08 01 D7 F8    call         $0xF800001A,$0x1,$0x801D7F8                     | I1[0801D89E] ... | MON 32B [MSG/OutMessage]
-</code></pre>
-<p>Trace format:</p>
-<ul>
-<li><strong>PC address</strong> - Instruction location</li>
-<li><strong>Instruction bytes</strong> - Up to 12 bytes on one line (includes CALL argument addresses)</li>
-<li><strong>Disassembly</strong> - Mnemonic and operands (left-aligned, 60 chars wide)</li>
-<li><strong>Registers</strong> - I1-I4, flags [PDZSCKO], B, L, R, TOS before execution</li>
-<li><strong>MON annotation</strong> - For CALL $0xF8xxxxxx: <code>| MON nnnB [short/long]</code></li>
-<li><strong>Register changes</strong> - Line starting with <code>-></code> shows registers modified by instruction</li>
-</ul>
-<p><strong>Color Output:</strong></p>
-<ul>
-<li>By default, color output is automatically detected based on TTY and terminal type</li>
-<li>When output is redirected to a file or pipe, colors are automatically disabled</li>
-<li>Use <code>-ansi</code> to force colors on, or <code>-noansi</code> to force them off</li>
-</ul>
-<p><strong>Color Scheme:</strong></p>
-<ul>
-<li><strong>Gray</strong> - Memory addresses</li>
-<li><strong>Yellow</strong> - Hex byte codes</li>
-<li><strong>Green</strong> - Instructions (mov, add, sub, etc.)</li>
-<li><strong>Red</strong> - Branch/jump instructions (go, if>=go, etc.)</li>
-<li><strong>White</strong> - Operands and registers</li>
-<li><strong>Cyan</strong> - Labels and symbols</li>
-<li><strong>Blue</strong> - Comments</li>
-</ul>
-<h3 id="readme-sintran-shell-monitor-mode">SINTRAN Shell (Monitor Mode)</h3>
-<p><code>--monitor</code> starts a SINTRAN-flavoured command shell: an <code>@</code> prompt you log in to,
-run DOM (<code>:DOM</code>) programs from by name, and log out of. The command surface is
-sourced from the ND-60.128.5 SINTRAN III Reference Manual; see
-<a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/SINTRAN-SHELL-SPEC.md" target="_blank" rel="noopener noreferrer"><code>docs/SINTRAN-SHELL-SPEC.md</code></a>.</p>
-<pre><code class="hljs language-bash"><span class="hljs-comment"># Local terminal, pointing at a directory that holds your programs</span>
-./build/bin/nd500x --monitor --sintran-root ./sintran
-</code></pre>
-<p><strong>Where programs live.</strong> The shell resolves a program name under the SINTRAN root
-(<code>--sintran-root</code>, default: the directory you launch from):</p>
-<pre><code>&#x3C;root>/&#x3C;USER>/&#x3C;NAME>.DOM     (searched first, after you log in)
-&#x3C;root>/SYSTEM/&#x3C;NAME>.DOM      (searched next)
-</code></pre>
-<p>So put your <code>.DOM</code> files in <code>&#x3C;root>/SYSTEM/</code> or <code>&#x3C;root>/&#x3C;USER>/</code> and run them by
-name. The example below uses a SINTRAN user area with the vendor programs
-staged in <code>SYSTEM/</code> - the ND linker, compiler and their support files. That
-tree is far too large to commit, so it lives outside the repository;
-<code>docs/PATH_CONVENTIONS.md</code> records it as <code>$ND500USERS</code> and <code>make doctor</code>
-reports whether this checkout can reach it.</p>
-<pre><code>$ ./build/bin/nd500x --monitor --sintran-root ~/ND500USERS
-SINTRAN III (nd500x) - user SYSTEM. Type HELP for commands.
-@ login GUEST
-User GUEST logged in.
-@ list-files
-@ recover-domain BPROG        # or just: BPROG
--- program exited (15374 instructions) --
-@ logout
-</code></pre>
-<p><strong>Commands</strong> (abbreviate to any unique prefix, e.g. <code>LI-FI</code> for <code>LIST-FILES</code>;
-type <code>HELP</code> for the list):</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Command</th><th>Purpose</th></tr></thead><tbody><tr><td><code>LOGIN &#x3C;user></code></td><td>Log in (simplified; switches the current user)</td></tr><tr><td><code>LOGOUT</code></td><td>Log out (date line, <code>--EXIT--</code>); a telnet line then answers ESCAPE with the log-in, when <code>USERS.JSON</code> names users</td></tr><tr><td><code>WHO-IS-ON</code>, <code>ENTER</code></td><td>The users logged in; <code>ENTER</code> at <code>@</code> does nothing</td></tr><tr><td><code>CHANGE-PASSWORD</code>, <code>CLEAR-PASSWORD</code></td><td>The passwords of <code>USERS.JSON</code> (ndmonlib <code>docs/users-json.md</code>)</td></tr><tr><td><code>RECOVER-DOMAIN &#x3C;name></code> / <code>&#x3C;name></code></td><td>Load and run a DOM by name</td></tr><tr><td><code>LIST-FILES [&#x3C;name>],[&#x3C;output file>]</code></td><td>SINTRAN III's file list; asks for what is not given</td></tr><tr><td><code>CREATE-FILE &#x3C;name>,&#x3C;pages></code>, <code>DELETE-FILE</code>, <code>RENAME-FILE</code>, <code>COPY-FILE</code>, <code>LIST-USERS</code>, <code>CREATE-USER</code>, <code>CC</code></td><td>As SINTRAN III, texts and questions (<code>docs/SINTRAN-SHELL-SPEC.md</code>)</td></tr><tr><td><code>SET-TERMINAL-TYPE [&#x3C;term>],&#x3C;type></code></td><td>Set the terminal type (a number)</td></tr><tr><td><code>SHELL-TERMINAL-TYPES</code></td><td>nd500x's own command: the types defined in the system's <code>.VTM</code> file</td></tr><tr><td><code>GET-TERMINAL-TYPE</code></td><td>Show the current terminal type</td></tr><tr><td><code>SHELL-DUMPS</code> / <code>SHELL-DUMP &#x3C;name></code></td><td>nd500x's own commands: list the dumps of the user's ended programs, print the report of one (ndmonlib <code>docs/dump-files.md</code>)</td></tr><tr><td><code>SHELL-PARITY ADD|STRIP|CHECK &#x3C;name:type>...</code></td><td>nd500x's own command, not SINTRAN's: add or strip SINTRAN's even parity in bit 7 of text files, or check a file (ndmonlib <code>docs/parity.md</code>)</td></tr><tr><td><code>SHELL-PARITY COPY-IN &#x3C;pc-file> &#x3C;(user)name:type></code> / <code>COPY-OUT &#x3C;(user)name:type> &#x3C;pc-file></code></td><td>Copy a PC file into a SINTRAN user folder with parity added, or back out with it stripped. The PC program <code>ndparity</code> (built in ndmonlib) does the same</td></tr><tr><td><code>HELP [&#x3C;command>],[&#x3C;output file>]</code></td><td>SINTRAN III's command list, then nd500x's own commands</td></tr><tr><td><code>EXIT</code></td><td>Leave the emulator</td></tr></tbody></table>
-<p>The terminal type is stored in the emulator's per-terminal state (the same value
-<code>SET-TERMINAL-TYPE</code>/<code>GET-TERMINAL-TYPE</code> monitor calls use), so a running program
-that queries it sees what you set. <code>SHELL-TERMINAL-TYPES</code> reads the names from the system's <code>.VTM</code>
-file, never hardcoded.</p>
-<p><strong>Telnet (connect a TDV/VT terminal over TCP):</strong></p>
-<pre><code class="hljs language-bash">./build/bin/nd500x --telnet 4600 --sintran-root ./sintran
-<span class="hljs-comment"># then from anywhere:</span>
-telnet &#x3C;host> 4600
-</code></pre>
-<p><strong>Config file.</strong> Instead of flags, put settings in <code>nd500x.ini</code> (auto-loaded from
-the current directory, or pass <code>--config &#x3C;path></code>). Command-line flags override it:</p>
-<pre><code class="hljs language-ini"><span class="hljs-comment"># nd500x.ini</span>
-<span class="hljs-attr">sintran-root</span>  = ./sintran
-<span class="hljs-attr">user</span>          = GUEST
-<span class="hljs-attr">terminal-type</span> = <span class="hljs-number">6</span>
-<span class="hljs-attr">telnet-port</span>   = <span class="hljs-number">4600</span>
-</code></pre>
-<p><code>cpu-instructions-per-second</code> sets how many ND-500 instructions count as one second
-of CPU time (114B, TIME-USED). There is no default: the owner, 2026-12-03: the
-ND-500's microcode clock was about 40 MHz; its instructions a second are not known.
-Without the setting, 114B and TIME-USED after an ND-500 program stop by name.</p>
-<p><strong>Scripted / batch:</strong> <code>--script &#x3C;file></code> feeds shell commands from a file (one per
-line, a leading <code>@</code> is allowed) before returning to interactive input — useful for
-reproducible sessions.</p>
-<p><strong>Convenience launcher (<code>~/run_500.sh</code>).</strong> A wrapper script outside the repo
-that always runs the current build against a fixed config:</p>
-<pre><code class="hljs language-bash"><span class="hljs-meta">#!/usr/bin/env bash</span>
-ND500X=build/bin/nd500x
-CONFIG=build/test_sintran/nd500x.ini
-[ -n <span class="hljs-string">"<span class="hljs-variable">$1</span>"</span> ] &#x26;&#x26; <span class="hljs-built_in">exec</span> <span class="hljs-string">"<span class="hljs-variable">$ND500X</span>"</span> --telnet <span class="hljs-string">"<span class="hljs-variable">$1</span>"</span> --config <span class="hljs-string">"<span class="hljs-variable">$CONFIG</span>"</span> \
-           || <span class="hljs-built_in">exec</span> <span class="hljs-string">"<span class="hljs-variable">$ND500X</span>"</span> --monitor --config <span class="hljs-string">"<span class="hljs-variable">$CONFIG</span>"</span>
-</code></pre>
-<p>Usage: <code>~/run_500.sh</code> (local terminal) or <code>~/run_500.sh &#x3C;port></code> (telnet, then
-<code>telnet localhost &#x3C;port></code>). Its config,
-<code>build/test_sintran/nd500x.ini</code>, is NOT committed
-(everything under <code>build/</code> is a build artifact) — if it's missing, rebuild it
-from the ini format above. A working example, pointing <code>sintran-root</code> at a
-populated SINTRAN user area outside the repository:</p>
-<pre><code class="hljs language-ini"><span class="hljs-comment"># build/test_sintran/nd500x.ini</span>
-<span class="hljs-attr">sintran-root</span>  = ~/ND500USERS
-<span class="hljs-attr">user</span>          = GUEST
-<span class="hljs-attr">terminal-type</span> = <span class="hljs-number">53</span>
-</code></pre>
-<p><code>sintran-root</code> expands a leading <code>~</code>, so the line above works on any machine
-without naming one. It does not expand <code>$VAR</code>, so an environment variable
-cannot be used inside the ini itself; <code>$ND500USERS</code> in
-<a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/PATH_CONVENTIONS.md" target="_blank" rel="noopener noreferrer"><code>docs/PATH_CONVENTIONS.md</code></a> records where that tree
-lives, and <code>make doctor</code> reports whether this checkout can reach it.</p>
-<p>Point it somewhere with files in it. The repo root will not do: <code>GUEST/</code>,
-<code>SYSTEM/</code> and <code>SCRATCH/</code> exist there but hold nothing tracked, so on a fresh
-clone all three are empty and nothing resolves — not <code>RECOVER-DOMAIN</code>/<code>@&#x3C;name></code>
-against <code>&#x3C;root>/SYSTEM/</code>, and not source files under <code>&#x3C;root>/GUEST/</code>. A user
-area needs <code>.DOM</code> files staged in <code>SYSTEM/</code> before name lookups work; see
-<a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/RUN_500_SH_CONFIG_RECONSTRUCTION.md" target="_blank" rel="noopener noreferrer"><code>docs/RUN_500_SH_CONFIG_RECONSTRUCTION.md</code></a>
-for the full story.</p>
-<h3 id="readme-debugger-commands">Debugger Commands</h3>
-<p>The interactive debugger supports 60+ commands for memory inspection, disassembly, execution control, breakpoints, watchpoints, MMU control, MON call debugging, and more.</p>
-<p><strong>For complete command reference, see: <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/DEBUGGER_COMMAND_REFERENCE.md" target="_blank" rel="noopener noreferrer"><code>docs/DEBUGGER_COMMAND_REFERENCE.md</code></a></strong></p>
-<h4 id="readme-quick-reference">Quick Reference</h4>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Category</th><th>Commands</th></tr></thead><tbody><tr><td><strong>Memory</strong></td><td><code>m</code>, <code>mp</code>, <code>m!</code>, <code>msym</code></td></tr><tr><td><strong>Disassembly</strong></td><td><code>d</code>, <code>dis</code>, <code>dsym</code></td></tr><tr><td><strong>Execution</strong></td><td><code>step</code>/<code>s</code>, <code>run</code>, <code>stop</code>, <code>continue</code>/<code>c</code>, <code>status</code></td></tr><tr><td><strong>Registers</strong></td><td><code>regs</code>, <code>set</code></td></tr><tr><td><strong>Loading</strong></td><td><code>load</code>, <code>loaddom</code>, <code>loadmap</code>, <code>loadsrc</code></td></tr><tr><td><strong>Symbols</strong></td><td><code>symb</code>, <code>goto</code>, <code>segments</code></td></tr><tr><td><strong>Breakpoints</strong></td><td><code>bp</code> (set/list/del/enable/disable/cond/source)</td></tr><tr><td><strong>Watchpoints</strong></td><td><code>wp</code> (set/list/del/enable/disable/reg)</td></tr><tr><td><strong>Display Options</strong></td><td><code>show trace/memtrace/ea/hex/demangle/source/profile/trap/mmu</code></td></tr><tr><td><strong>Profiling</strong></td><td><code>profile show/reset</code></td></tr><tr><td><strong>Call Stack</strong></td><td><code>backtrace</code>/<code>bt</code>, <code>stackframe</code>/<code>sf</code></td></tr><tr><td><strong>MMU Control</strong></td><td><code>mmu</code>, <code>showmmu</code>, <code>phyladr</code>, <code>showcap</code>, <code>showpages</code>, <code>memmap</code>, <code>listpst</code>, <code>listpcb</code>, <code>dumppt</code></td></tr><tr><td><strong>Domains</strong></td><td><code>domain</code>, <code>unload</code>, <code>domverify</code></td></tr><tr><td><strong>MON Calls</strong></td><td><code>mon log/status/list/info/break</code></td></tr><tr><td><strong>Utility</strong></td><td><code>help</code>, <code>history</code>, <code>clear-traps</code>, <code>q</code>/<code>quit</code></td></tr></tbody></table>
-<h4 id="readme-tab-completion-and-history">Tab Completion and History</h4>
-<ul>
-<li><strong>Tab completion</strong>: Context-aware command and subcommand completion</li>
-<li><strong>Command history</strong>: Arrow keys, persistent storage in <code>~/.nd500x_history</code></li>
-<li><strong>History shortcuts</strong>: <code>!!</code> (last), <code>!nnn</code> (by number), <code>!string</code> (search)</li>
-</ul>
-<h4 id="readme-example-session">Example Session</h4>
-<pre><code>$ ./build/bin/nd500x --debug
-[00000000] loaddom /path/to/program.dom
-PC set to start address: 0x08000004
-
-[08000004] bp 0x08001000
-Breakpoint 0 set at 0x08001000
-
-[08000004] run
-running...
-Stopped: Breakpoint at 0x08001000
-
-[08001000] regs
-PC=08001000 FLAGS=00000000
-I1/W1=00000000 ...
-
-[08001000] show trace on
-show trace: on
-
-[08001000] step 5
-0x08001000 C3 08 02 D4 47 00  call  $134403143,$0
-...
-Stepped 5 instructions
-
-[08001006] q
-</code></pre>
-<h3 id="readme-dap-debugging-ide-integration">DAP Debugging (IDE Integration)</h3>
-<p>The emulator includes a Debug Adapter Protocol server, so it can be debugged
-from VS Code or any other DAP client instead of (or alongside) the CLI REPL.</p>
-<p><strong>Default port: 4500</strong> (the sibling nd100x emulator uses 4711, so both can
-run at the same time).</p>
-<p>Start the server:</p>
-<pre><code class="hljs language-bash"><span class="hljs-comment"># Headless: load a DOM and serve DAP until the client disconnects.</span>
-<span class="hljs-comment"># The CPU stays stopped until the client sends continue.</span>
-./build/bin/nd500x --dom program.dom --dap          <span class="hljs-comment"># port 4500</span>
-./build/bin/nd500x --dom program.dom --dap 4600     <span class="hljs-comment"># explicit port</span>
-
-<span class="hljs-comment"># Or from the interactive REPL (DAP runs alongside the CLI):</span>
-./build/bin/nd500x --debug
-nd500> dap
-</code></pre>
-<p>What the client gets:</p>
-<ul>
-<li><strong>Execution control</strong>: continue, step, pause, stopped events with reasons
-(<code>breakpoint</code>, <code>data breakpoint</code>, <code>step</code>, <code>pause</code>, <code>exception</code> for CPU traps)</li>
-<li><strong>Instruction breakpoints</strong> and source breakpoints (when symbol/source maps
-are loaded), sharing the same engine as the CLI <code>bp</code> command</li>
-<li><strong>Data breakpoints</strong>: memory read/write/readWrite watchpoints on virtual
-(MMU-translated) or physical addresses, plus break-on-change register
-watches for PC, I1-I4, L, B, R</li>
-<li><strong>The full ND-500 register block as variables</strong>, mirroring the CLI <code>regs</code>
-report: Core (PC, FLAGS, ST1/ST2, PDZSCKO flag string), Integer I1-I4,
-Float A1-A4/E1-E4 with computed D1-D4 doubles, Addressing L/B/R, Special
-TOS/LL/HL/THA, MMU/Domain CED/CAD/PS/PSTP/DITBASE, and Trap Control
-OTE/CTE/MTE/TEMM - all writable via setVariable (except computed values)</li>
-<li><strong>Memory read/write</strong> (base64 per the DAP spec) with <code>phys:</code>, <code>dspace:</code>
-and <code>ispace:</code> address-space prefixes; debugger access never triggers
-watchpoints</li>
-<li><strong>Disassembly</strong>, expression evaluation (registers, symbols, literals),
-symbol listing, and console I/O (send keyboard input to the running
-program, receive its output as DAP output events)</li>
-</ul>
-<p>Documentation:</p>
-<ul>
-<li><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/DAP_INTEGRATION.md" target="_blank" rel="noopener noreferrer">docs/DAP_INTEGRATION.md</a> - architecture, address
-spaces, dataId contract, scopes, build notes</li>
-<li><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/DAP_COMMAND_TEST_MATRIX.md" target="_blank" rel="noopener noreferrer">docs/DAP_COMMAND_TEST_MATRIX.md</a> - every
-supported command with usage variants and live test results</li>
-<li><a href="https://github.com/RetroCoreLabs/nd500x/blob/main/docs/DAP_BUG_REPORTS.md" target="_blank" rel="noopener noreferrer">docs/DAP_BUG_REPORTS.md</a> - behaviour reports
-from client sessions</li>
-</ul>
-<p>Unit tests for the adapter run as part of <code>ctest</code> (test name <code>dap_adapter</code>).
-Building without DAP: <code>make without-dap</code>.</p>
-<h3 id="readme-nd-500-aout-file-format-support">ND-500 A.out File Format Support</h3>
-<p>The emulator supports loading ND-500 a.out format files with full symbol table parsing:</p>
-<p><strong>File Type Detection:</strong></p>
-<ul>
-<li>Automatically distinguishes between object files (.o) and executables</li>
-<li>Object files: Detected by presence of relocations or placeholder entry point (0x4)</li>
-<li>Executables: No relocations and valid entry point</li>
-<li>Object files are loaded but entry point is set to 0 (cannot execute unlinked code)</li>
-</ul>
-<p><strong>Symbol Table:</strong></p>
-<ul>
-<li>Parses 24-byte symbol entries with proper padding</li>
-<li>Displays symbol types: TEXT|EXT, DATA|EXT, BSS|EXT, UNDF|EXT</li>
-<li>Shows symbol values, descriptors, and string table</li>
-<li>Use <code>symb</code> command to list all loaded symbols</li>
-</ul>
-<p><strong>Disassembler Features:</strong></p>
-<ul>
-<li>Hex byte display for each instruction (e.g., <code>C2 5B 00 00 00  go $91</code>)</li>
-<li>Proper operand size detection (handles all size prefixes: bi, by, h, w, f, d)</li>
-<li>Correct decoding of complex instructions (branches, calls, extended addressing)</li>
-<li>Matches nd500-dis reference output</li>
-</ul>
-<h2 id="readme-architecture">Architecture</h2>
-<h3 id="readme-core-components">Core Components</h3>
-<pre><code>┌─────────────────────────────────────────────────┐
-│                  Frontend                        │
-│  (native: nd500x.c, WASM: main.c)               │
-└────────────────┬────────────────────────────────┘
-                 │
-                 ▼
-┌─────────────────────────────────────────────────┐
-│               Debugger                           │
-│  (REPL, DAP adapter)                            │
-└────────────────┬────────────────────────────────┘
-                 │
-                 ▼
-┌─────────────────────────────────────────────────┐
-│            Machine (Debug API)                   │
-│  (memory, bus, unified debug interface)         │
-└──────┬──────────────────────────┬───────────────┘
-       │                          │
-       ▼                          ▼
-┌─────────────┐           ┌─────────────────────┐
-│    CPU      │           │      I/O &#x26; Loader   │
-│  (state,    │           │    (machine_loader, │
-│   decode,   │◄──────────┤     debug_api)      │
-│   execute)  │           └─────────────────────┘
-└─────────────┘
-       │
-       ▼
-┌──────────────────────────────────────────────┐
-│            Instruction Tables                 │
-│  (nd500_instructions.h / nd500_instructions.c)│
-│  Pre-generated from instructions.json and     │
-│  COMMITTED as source - edit the .c directly,  │
-│  there is no build-time generation step.      │
-└──────────────────────────────────────────────┘
-</code></pre>
-<h3 id="readme-key-features">Key Features</h3>
-<p><strong>Instruction Dispatch Architecture:</strong></p>
-<ol>
-<li><strong>O(1) Dispatch Table</strong>: 65,536-entry sparse array indexed by opcode (1,078 populated entries)</li>
-<li><strong>Modular Implementation</strong>: 241 unique instruction functions organized by class:
-<ul>
-<li>ARITHMETIC (55), MOVE (48), SYSTEM (26), CALL (17), STRING (15), BRANCH (15)</li>
-<li>FLOAT_MATH (25), COMPARE (4), BITFIELD (6), LOGICAL (6), SHIFT (5), CONTROL (7), IO (1)</li>
-</ul>
-</li>
-<li><strong>Auto-Generated Stubs</strong>: Build-time code generator creates stub files (never overwritten)</li>
-<li><strong>Fast Execution</strong>: Function pointer dispatch enables million-per-second instruction execution</li>
-<li><strong>Safe Fallback</strong>: NULL dispatch entries trigger illegal instruction trap instead of crashes</li>
-</ol>
-<p><strong>Instruction Dispatch Table:</strong></p>
-<ol>
-<li><code>instructions.json</code> (424KB+) defines the ND-500 instruction set</li>
-<li>Pre-generated dispatch table (<code>src/cpu/nd500_instructions.{c,h}</code>) committed to repository</li>
-<li>241 instruction stubs organized in <code>src/cpu/instructions/&#x3C;CLASS>/&#x3C;FunctionName>.c</code></li>
-<li>Each stub includes documentation, operand helpers, and implementation notes</li>
-<li>CPU uses O(1) opcode-indexed lookup for instant instruction execution</li>
-</ol>
-<p><strong>ND-500 Addressing Modes (14 modes):</strong></p>
-<ul>
-<li>Short forms: CONSTANT_SHORT, LOCAL_SHORT, RECORD_SHORT</li>
-<li>Extended forms: ABSOLUTE, REGISTER, LOCAL, RECORD, DESCRIPTOR, PREINDEXED</li>
-<li>Special: ALT prefix (0xC8), post-increment modes, indirect addressing</li>
-</ul>
-<p><strong>CPU Register Set:</strong></p>
-<ul>
-<li>PC (Program Counter), FLAGS</li>
-<li>I[4] (Index registers), A[4] (Address registers), E[4] (Extension registers)</li>
-<li>L (Level), B (Base), R (Return)</li>
-<li>Stack: TOS, LL, HL, THA</li>
-<li>Table registers: OTE1/2, CTE1/2, MTE1/2, TEMM1/2</li>
-</ul>
-<h2 id="readme-dependencies">Dependencies</h2>
-<h3 id="readme-native-build-1">Native Build</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Dependency</th><th>Required</th><th>Purpose</th><th>Installation</th></tr></thead><tbody><tr><td><strong>libcjson</strong></td><td>Optional</td><td>JSON output support</td><td><code>apt install libcjson-dev</code> (Debian/Ubuntu)<br><code>pkg-config --modversion cjson</code></td></tr><tr><td><strong>pthread</strong></td><td>Yes (Unix)</td><td>Background execution thread</td><td>Built into libc on Linux/Unix</td></tr><tr><td><strong>external/libdap</strong></td><td>Optional</td><td>Debug Adapter Protocol server</td><td>Git submodule: <code>git submodule update --init</code> (also needs libcjson)</td></tr><tr><td><strong>external/libsymbols</strong></td><td>Optional</td><td>Symbol table support</td><td>Clone into <code>external/libsymbols/</code></td></tr></tbody></table>
-<p>If libcjson is not found, the native build proceeds without JSON support.
-If libreadline is not found, the debugger will work without tab completion and command history.</p>
-<h3 id="readme-webassembly-build-1">WebAssembly Build</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Dependency</th><th>Required</th><th>Purpose</th><th>Installation</th></tr></thead><tbody><tr><td><strong>Emscripten SDK</strong></td><td>Yes</td><td>WASM compilation</td><td><a href="https://emscripten.org/docs/getting_started/downloads.html" target="_blank" rel="noopener noreferrer">Get Emscripten</a></td></tr><tr><td><strong>cJSON</strong></td><td>Yes</td><td>JSON support</td><td>Auto-fetched via CMake FetchContent</td></tr></tbody></table>
-<h2 id="readme-platform-support">Platform Support</h2>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Platform</th><th>Status</th><th>Notes</th></tr></thead><tbody><tr><td><strong>Linux</strong></td><td>✅ Full support</td><td>Tested on Ubuntu 20.04+</td></tr><tr><td><strong>Windows</strong></td><td>✅ Full support</td><td>MinGW (w64devkit or MSYS2) - see <code>build.bat</code>. MSVC is not tested.</td></tr><tr><td><strong>WebAssembly</strong></td><td>✅ Full support</td><td>Emscripten-based, web debugger interface</td></tr><tr><td><strong>macOS</strong></td><td>⚠️ Untested</td><td>POSIX, so it should build, but it never has been</td></tr></tbody></table>
-<p>Windows notes: <code>~</code> in a path expands to your <strong>Documents</strong> folder (resolved
-through the shell API, so folder redirection into OneDrive is handled), and the
-console is switched to virtual-terminal input mode so function keys - including
-<strong>F12</strong> for the NDIX menu - reach the emulator.</p>
-<h2 id="readme-project-structure">Project Structure</h2>
-<pre><code>nd500x/
-├── src/
-│   ├── ndlib/              # Logging and utilities
-│   │   ├── ndlib.c         # Core logging
-│   │   ├── ndlib_aout.c    # a.out binary loader
-│   │   └── ndlib_symbols.c # Symbol table support
-│   ├── disasm/             # Disassembly module
-│   │   ├── nd500_disasm.c  # JSON-based disassembly formatter
-│   │   └── nd500_disasm.h  # Disassembly API
-│   ├── machine/            # Machine state and debug API
-│   │   ├── machine.c       # Memory, bus, run loop
-│   │   ├── machine_loader.c
-│   │   ├── debug_api.c     # Unified debug interface
-│   │   ├── breakpoints.c   # Breakpoint management
-│   │   └── io.c
-│   ├── cpu/                # CPU core
-│   │   ├── cpu.c           # Register state, reset, step, traps
-│   │   ├── cpu_instr.c     # Instruction decoder, O(1) dispatch, addressing modes
-│   │   ├── cpu_protos.h    # CPU API and operand access helpers
-│   │   ├── nd500_instructions.c  # Pre-generated dispatch table (1,078 entries)
-│   │   ├── nd500_instructions.h  # Dispatch table declarations
-│   │   └── instructions/   # Instruction implementations (241 files in 13 categories)
-│   │       ├── ARITHMETIC/ # 37 arithmetic operations (add, sub, mul, div, etc.)
-│   │       ├── MOVE/       # 56 data transfer instructions
-│   │       ├── SYSTEM/     # 35 system control instructions
-│   │       ├── CALL/       # Call/return instructions
-│   │       ├── STRING/     # String manipulation operations
-│   │       ├── BRANCH/     # Conditional/unconditional branches
-│   │       ├── FLOAT_MATH/ # Floating-point math operations
-│   │       ├── COMPARE/    # Comparison instructions
-│   │       ├── BITFIELD/   # Bit manipulation operations
-│   │       ├── LOGICAL/    # Logical operations (and, or, xor, etc.)
-│   │       ├── SHIFT/      # Shift and rotate instructions
-│   │       ├── CONTROL/    # Control flow operations
-│   │       └── IO/         # I/O instructions
-│   ├── debugger/           # Interactive debugger
-│   │   ├── debugger.c      # REPL implementation
-│   │   └── dap_adapter.c   # Debug Adapter Protocol
-│   └── frontend/
-│       ├── nd500x/         # Native entry point
-│       │   └── nd500x.c    # Main entry point for native builds
-│       └── nd500wasm/      # WebAssembly entry point
-│           ├── main.c      # WASM C interface (21 exported functions)
-│           ├── tests/      # Unit tests for WASM
-│           └── web/        # Web debugger interface
-│               ├── index.html    # Main UI
-│               ├── style.css     # Styling
-│               ├── debugger.js   # Frontend logic
-│               └── demo/
-│                   └── kernel    # Demo ND-500 kernel binary
-├── external/               # External dependencies (git submodules)
-│   ├── libdap/             # Debug Adapter Protocol library (optional)
-│   └── libsymbols/         # Symbol table support library (optional)
-├── test/                   # Test suite (37,298 instruction validation tests)
-│   ├── nd500-conformance.json    # Master test file with all test cases
-│   └── test_conformance.c  # Test runner with negative test support
-├── build/                  # Build output (created by CMake, not in git)
-│   ├── bin/                # Executables (nd500x, nd500wasm.js/wasm)
-│   └── lib/                # Compiled libraries
-├── CMakeLists.txt          # Main CMake configuration
-├── Makefile                # Convenience wrapper for build commands
-├── README.md               # This file
-└── CLAUDE.md               # AI assistant guidance for development
-</code></pre>
-<h2 id="readme-cmake-options">CMake Options</h2>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Option</th><th>Default</th><th>Description</th></tr></thead><tbody><tr><td><code>BUILD_WASM</code></td><td>OFF</td><td>Build WebAssembly target with Emscripten</td></tr><tr><td><code>DEBUGGER_ENABLED</code></td><td>ON</td><td>Enable debugger support (forced OFF for WASM)</td></tr><tr><td><code>SKIP_LIBDAP</code></td><td>OFF</td><td>Build without the DAP server even if <code>external/libdap</code> is present</td></tr></tbody></table>
-<p><strong>Example:</strong></p>
-<pre><code class="hljs language-bash">cmake -DBUILD_WASM=ON ..
-cmake -DDEBUGGER_ENABLED=OFF ..
-cmake -DSKIP_LIBDAP=ON ..        <span class="hljs-comment"># same as: make without-dap</span>
-</code></pre>
-<h2 id="readme-contributing">Contributing</h2>
-<p>Contributions are welcome! Please follow these guidelines:</p>
-<ol>
-<li><strong>Code Style</strong>: Follow existing C11 conventions, use snake_case for functions</li>
-<li><strong>Build</strong>: Ensure both native and WASM builds succeed</li>
-<li><strong>Testing</strong>: Test debugger commands and instruction decoding</li>
-<li><strong>Documentation</strong>: Update README.md and CLAUDE.md for architectural changes</li>
-</ol>
-<h3 id="readme-development-workflow">Development Workflow</h3>
-<pre><code class="hljs language-bash"><span class="hljs-comment"># Make changes</span>
-vim src/cpu/cpu.c
-
-<span class="hljs-comment"># Build and test</span>
-make clean
-make
-make run
-
-<span class="hljs-comment"># Test WASM build</span>
-make wasm-clean
-make wasm
-</code></pre>
-<h2 id="readme-license">License</h2>
-<p>MIT - see <a href="https://github.com/RetroCoreLabs/nd500x/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>. Every source file carries an
-<code>SPDX-License-Identifier: MIT</code> line.</p>
-<p>Exceptions, each stated in the file itself: <code>src/frontend/nd500x/telnetserver.[ch]</code>
-and <code>net_compat.[ch]</code> came from the nd100x project and keep their original
-GPL-2.0-or-later notice; <code>include/nd500_desc.h</code> is a verbatim copy from the
-pcc-nd500 tree; everything under <code>external/</code> and <code>tools/ndix/userland/</code> has its
-own licence. <code>tools/mkptypes/</code> (copied from nd100x) is public domain, written by
-Eric R. Smith.</p>
-<h2 id="readme-acknowledgments">Acknowledgments</h2>
-<ul>
-<li>Norsk Data ND-500 architecture documentation</li>
-<li>Emscripten project for WebAssembly tooling</li>
-<li>cJSON library by DaveGamble</li>
-</ul>
-<h2 id="readme-support">Support</h2>
-<ul>
-<li><strong>Issues</strong>: <a href="https://github.com/RetroCoreLabs/nd500x/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a></li>
-<li><strong>Discussions</strong>: <a href="https://github.com/RetroCoreLabs/nd500x/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a></li>
-</ul>
-<hr>
-<p><strong>Version</strong>: 1.0.8 (CMake project version, tag v1.0.8) | <strong>Tests</strong>: 119,653 instruction cases passed, 2027-01-01</p>7:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"nd500x\",\"description\":\"An emulator for the 32-bit Norsk Data ND-500 and ND-5000, written in C. It starts NDIX, Norsk Data's own Unix, and can run a single ND-500 program directly from the command line. It has a disassembler, breakpoints, and a debugger that works with Visual Studio Code. nd100x uses it as its ND-500, which is how the ND-500 also runs in a web page.\",\"applicationCategory\":\"DeveloperApplication\",\"operatingSystem\":\"Cross-platform\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"},\"author\":{\"@type\":\"Organization\",\"name\":\"RetroCore Labs\"},\"image\":\"https://retrocorelabs.github.io/images/projects/nd500x.png\",\"url\":\"https://retrocorelabs.github.io/projects/nd500x/\",\"downloadUrl\":\"https://github.com/RetroCoreLabs/nd500x\",\"codeRepository\":\"https://github.com/RetroCoreLabs/nd500x\",\"programmingLanguage\":[\"C\",\"DAP\"],\"keywords\":\"emulator, norsk-data, nd-500, nd-5000, ndix, unix, debugger\"}"}}],["$","div",null,{"className":"site-wrap pt-10 pb-20","children":[["$","$L5",null,{"href":"/projects","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"← All projects"}],["$","header",null,{"className":"mt-5 mb-8 flex flex-col gap-3","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-3","children":[["$","h1",null,{"className":"site-title","children":["nd500x",false]}],["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2.5 py-0.5 text-xs bg-[#fbe6bd] text-[#573700]","children":"In progress"}]]}],["$","p",null,{"className":"text-xl leading-normal text-soft max-w-3xl","children":"The 32-bit ND-500 and ND-5000 in C, with a debugger. Starts NDIX, Norsk Data's own Unix"}],["$","div",null,{"className":"flex flex-wrap gap-3 mt-1","children":["$undefined",["$","a",null,{"href":"https://github.com/RetroCoreLabs/nd500x","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"$15","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Source on GitHub"]}],["$","a",null,{"href":"https://retrocorelabs.github.io/nd500x/","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 448 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M448 360V24c0-13.3-10.7-24-24-24H96C43 0 0 43 0 96v320c0 53 43 96 96 96h328c13.3 0 24-10.7 24-24v-16c0-7.5-3.5-14.3-8.9-18.7-4.2-15.4-4.2-59.3 0-74.7 5.4-4.3 8.9-11.1 8.9-18.6zM128 134c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm0 64c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm253.4 250H96c-17.7 0-32-14.3-32-32 0-17.6 14.4-32 32-32h285.4c-1.9 17.1-1.9 46.9 0 64z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Documentation"]}]]}]]}],["$","$L16",null,{"url":"https://retrocorelabs.github.io/nd100x/","title":"nd500x","embed":false}],["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_280px] gap-10 lg:gap-14","children":[["$","article",null,{"className":"min-w-0 max-w-[72ch]","children":[false,[["$","div",null,{"className":"flex items-center justify-between gap-4 pb-2 mb-6 border-b border-line text-xs text-muted","children":[["$","span",null,{"children":"From the repository README"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs/nd500x/blob/main/README.md","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1.5 hover:text-ink hover:underline underline-offset-4","children":["View on GitHub ",["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 512 512","className":"w-2.5 h-2.5","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M432,320H400a16,16,0,0,0-16,16V448H64V128H208a16,16,0,0,0,16-16V80a16,16,0,0,0-16-16H48A48,48,0,0,0,0,112V464a48,48,0,0,0,48,48H400a48,48,0,0,0,48-48V336A16,16,0,0,0,432,320ZM488,0h-128c-21.37,0-32.05,25.91-17,41l35.73,35.73L135,320.37a24,24,0,0,0,0,34L157.67,377a24,24,0,0,0,34,0L435.28,133.32,471,169c15,15,41,4.5,41-17V24A24,24,0,0,0,488,0Z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]]}]]}],["$","div",null,{"className":"post-body readme","dangerouslySetInnerHTML":{"__html":"$17"}}]]]}],["$","aside",null,{"className":"lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto self-start flex flex-col gap-7 text-sm pr-1","children":[["$","span",null,{"className":"relative block overflow-hidden rounded-md bg-panel w-full aspect-video shrink-0","children":["$","$L18",null,{"src":"/images/projects/nd500x.png","alt":"","fill":true,"sizes":"280px","className":"object-cover object-top"}]}],["$","nav",null,{"aria-label":"Jump to","children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Jump to"}],["$","ol",null,{"className":"flex flex-col gap-1","children":[["$","li","readme-overview",{"className":"","children":["$","a",null,{"href":"#readme-overview","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Overview"}]}],["$","li","readme-table-of-contents",{"className":"","children":["$","a",null,{"href":"#readme-table-of-contents","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Table of Contents"}]}],["$","li","readme-download",{"className":"","children":["$","a",null,{"href":"#readme-download","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Download"}]}],["$","li","readme-quick-start",{"className":"","children":["$","a",null,{"href":"#readme-quick-start","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Quick Start"}]}],["$","li","readme-building",{"className":"","children":["$","a",null,{"href":"#readme-building","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Building"}]}],["$","li","readme-testing",{"className":"","children":["$","a",null,{"href":"#readme-testing","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Testing"}]}],["$","li","readme-usage",{"className":"","children":["$","a",null,{"href":"#readme-usage","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Usage"}]}],["$","li","readme-architecture",{"className":"","children":["$","a",null,{"href":"#readme-architecture","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Architecture"}]}],["$","li","readme-dependencies",{"className":"","children":["$","a",null,{"href":"#readme-dependencies","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Dependencies"}]}],["$","li","readme-platform-support",{"className":"","children":["$","a",null,{"href":"#readme-platform-support","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Platform Support"}]}],["$","li","readme-project-structure",{"className":"","children":["$","a",null,{"href":"#readme-project-structure","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Project Structure"}]}],["$","li","readme-cmake-options",{"className":"","children":["$","a",null,{"href":"#readme-cmake-options","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"CMake Options"}]}],["$","li","readme-contributing",{"className":"","children":["$","a",null,{"href":"#readme-contributing","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Contributing"}]}],["$","li","readme-license",{"className":"","children":["$","a",null,{"href":"#readme-license","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"License"}]}],["$","li","readme-acknowledgments",{"className":"","children":["$","a",null,{"href":"#readme-acknowledgments","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Acknowledgments"}]}],["$","li","readme-support",{"className":"","children":["$","a",null,{"href":"#readme-support","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Support"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Facts"}],["$","dl",null,{"children":[["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Status"}],["$","dd",null,{"className":"text-ink text-right","children":["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2 py-0.5 text-[11px] bg-[#fbe6bd] text-[#573700]","children":"In progress"}]}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Kind"}],["$","dd",null,{"className":"text-ink text-right","children":"Emulator"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Language"}],["$","dd",null,{"className":"text-ink text-right","children":"C"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Built with"}],["$","dd",null,{"className":"text-ink text-right","children":"DAP"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Stars"}],["$","dd",null,{"className":"text-ink text-right","children":0}]]}],false]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Links"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/nd500x","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Source on GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/nd500x/releases","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Releases"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://retrocorelabs.github.io/nd500x/","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Documentation"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://retrocorelabs.github.io/nd100x/","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Runs in browser"}]}]]}]]}],"$undefined",["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Related projects"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li","nd100x",{"children":["$","$L5",null,{"href":"/projects/nd100x/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"nd100x"}]}],["$","li","sintranx",{"children":["$","$L5",null,{"href":"/projects/sintranx/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"sintranx"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Tags"}],["$","ul",null,{"className":"flex flex-wrap gap-1.5","children":[["$","li","emulator",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"emulator"}],["$","li","norsk-data",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"norsk-data"}],["$","li","nd-500",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"nd-500"}],["$","li","nd-5000",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"nd-5000"}],["$","li","ndix",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"ndix"}],["$","li","unix",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"unix"}],["$","li","debugger",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"debugger"}]]}]]}]]}]]}]]}]]
+<li><strong>The MIT licence covers the emulator only.</strong> The Norsk Data manuals in <code>docs/</code>, NDIX and the SINTRAN programs are other people's work and are
+not relicensed by this repository.</li>
+<li><strong>Norsk Data no longer operates, and I do not know who holds the rights to its manuals and software today.</strong> They are kept so that the machines can be
+understood and used. If you hold rights and want something removed, open an issue in this repository and it will be taken down.</li>
+</ul>7:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$15"}}],["$","div",null,{"className":"site-wrap pt-10 pb-20","children":[["$","$L5",null,{"href":"/projects","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"← All projects"}],["$","header",null,{"className":"mt-5 mb-8 flex flex-col gap-3","children":[["$","div",null,{"className":"flex flex-wrap items-center gap-3","children":[["$","h1",null,{"className":"site-title","children":["nd500x",false]}],["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2.5 py-0.5 text-xs bg-[#fbe6bd] text-[#573700]","children":"In progress"}]]}],["$","p",null,{"className":"text-xl leading-normal text-soft max-w-3xl","children":"The 32-bit ND-500 and ND-5000 in C: starts Norsk Data's own Unix, runs the SINTRAN compilers, and has a debugger"}],["$","div",null,{"className":"flex flex-wrap gap-3 mt-1","children":["$undefined",["$","a",null,{"href":"https://github.com/RetroCoreLabs/nd500x","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 496 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"$16","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Source on GitHub"]}],["$","a",null,{"href":"https://retrocorelabs.github.io/nd500x/","target":"_blank","rel":"noopener noreferrer","className":"site-button-line","children":[["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 448 512","className":"w-4 h-4","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M448 360V24c0-13.3-10.7-24-24-24H96C43 0 0 43 0 96v320c0 53 43 96 96 96h328c13.3 0 24-10.7 24-24v-16c0-7.5-3.5-14.3-8.9-18.7-4.2-15.4-4.2-59.3 0-74.7 5.4-4.3 8.9-11.1 8.9-18.6zM128 134c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm0 64c0-3.3 2.7-6 6-6h212c3.3 0 6 2.7 6 6v20c0 3.3-2.7 6-6 6H134c-3.3 0-6-2.7-6-6v-20zm253.4 250H96c-17.7 0-32-14.3-32-32 0-17.6 14.4-32 32-32h285.4c-1.9 17.1-1.9 46.9 0 64z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Documentation"]}]]}]]}],["$","$L17",null,{"url":"https://retrocorelabs.github.io/nd100x/","title":"nd500x","embed":false}],["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_280px] gap-10 lg:gap-14","children":[["$","article",null,{"className":"min-w-0 max-w-[72ch]","children":[false,[["$","div",null,{"className":"flex items-center justify-between gap-4 pb-2 mb-6 border-b border-line text-xs text-muted","children":[["$","span",null,{"children":"From the repository README"}],["$","a",null,{"href":"https://github.com/RetroCoreLabs/nd500x/blob/main/README.md","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-1.5 hover:text-ink hover:underline underline-offset-4","children":["View on GitHub ",["$","svg",null,{"stroke":"currentColor","fill":"currentColor","strokeWidth":"0","viewBox":"0 0 512 512","className":"w-2.5 h-2.5","aria-hidden":"true","children":["$undefined",[["$","path","0",{"d":"M432,320H400a16,16,0,0,0-16,16V448H64V128H208a16,16,0,0,0,16-16V80a16,16,0,0,0-16-16H48A48,48,0,0,0,0,112V464a48,48,0,0,0,48,48H400a48,48,0,0,0,48-48V336A16,16,0,0,0,432,320ZM488,0h-128c-21.37,0-32.05,25.91-17,41l35.73,35.73L135,320.37a24,24,0,0,0,0,34L157.67,377a24,24,0,0,0,34,0L435.28,133.32,471,169c15,15,41,4.5,41-17V24A24,24,0,0,0,488,0Z","children":[]}]]],"style":{"color":"$undefined"},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]]}]]}],["$","div",null,{"className":"post-body readme","dangerouslySetInnerHTML":{"__html":"$18"}}]]]}],["$","aside",null,{"className":"lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto self-start flex flex-col gap-7 text-sm pr-1","children":[["$","span",null,{"className":"relative block overflow-hidden rounded-md bg-panel w-full aspect-video shrink-0","children":["$","$L19",null,{"src":"/images/projects/nd500x.png","alt":"","fill":true,"sizes":"280px","className":"object-cover object-top"}]}],["$","nav",null,{"aria-label":"Jump to","children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Jump to"}],["$","ol",null,{"className":"flex flex-col gap-1","children":[["$","li","readme-why",{"className":"","children":["$","a",null,{"href":"#readme-why","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Why"}]}],["$","li","readme-what-you-can-do",{"className":"","children":["$","a",null,{"href":"#readme-what-you-can-do","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"What you can do"}]}],["$","li","readme-start-a-unix-from-1988",{"className":"pl-3","children":["$","a",null,{"href":"#readme-start-a-unix-from-1988","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Start a Unix from 1988"}]}],["$","li","readme-run-the-sintran-compilers-and-tools",{"className":"pl-3","children":["$","a",null,{"href":"#readme-run-the-sintran-compilers-and-tools","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Run the SINTRAN compilers and tools"}]}],["$","li","readme-look-inside-a-running-program",{"className":"pl-3","children":["$","a",null,{"href":"#readme-look-inside-a-running-program","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Look inside a running program"}]}],["$","li","readme-debug-c-in-a-web-page",{"className":"pl-3","children":["$","a",null,{"href":"#readme-debug-c-in-a-web-page","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Debug C in a web page"}]}],["$","li","readme-and-more",{"className":"pl-3","children":["$","a",null,{"href":"#readme-and-more","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"And more"}]}],["$","li","readme-get-started",{"className":"","children":["$","a",null,{"href":"#readme-get-started","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Get started"}]}],["$","li","readme-how-it-works",{"className":"","children":["$","a",null,{"href":"#readme-how-it-works","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"How it works"}]}],["$","li","readme-status",{"className":"","children":["$","a",null,{"href":"#readme-status","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Status"}]}],["$","li","readme-guides",{"className":"","children":["$","a",null,{"href":"#readme-guides","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Guides"}]}],["$","li","readme-about-the-nd-500",{"className":"","children":["$","a",null,{"href":"#readme-about-the-nd-500","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"About the ND-500"}]}],["$","li","readme-related-projects",{"className":"","children":["$","a",null,{"href":"#readme-related-projects","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Related projects"}]}],["$","li","readme-contributing-and-licence",{"className":"","children":["$","a",null,{"href":"#readme-contributing-and-licence","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Contributing and licence"}]}],["$","li","readme-rights-to-norsk-datas-material",{"className":"pl-3","children":["$","a",null,{"href":"#readme-rights-to-norsk-datas-material","className":"text-sm text-muted hover:text-ink hover:underline underline-offset-4","children":"Rights to Norsk Data's material"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Facts"}],["$","dl",null,{"children":[["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Status"}],["$","dd",null,{"className":"text-ink text-right","children":["$","span",null,{"className":"inline-flex items-center rounded-full font-medium whitespace-nowrap px-2 py-0.5 text-[11px] bg-[#fbe6bd] text-[#573700]","children":"In progress"}]}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Kind"}],["$","dd",null,{"className":"text-ink text-right","children":"Emulator"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Language"}],["$","dd",null,{"className":"text-ink text-right","children":"C"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Built with"}],["$","dd",null,{"className":"text-ink text-right","children":"DAP"}]]}],["$","div",null,{"className":"flex justify-between gap-4 py-1.5 border-b border-line text-sm","children":[["$","dt",null,{"className":"text-muted","children":"Stars"}],["$","dd",null,{"className":"text-ink text-right","children":0}]]}],false]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Links"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/nd500x","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Source on GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/RetroCoreLabs/nd500x/releases","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Releases"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://retrocorelabs.github.io/nd500x/","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Documentation"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://retrocorelabs.github.io/nd100x/","target":"_blank","rel":"noopener noreferrer","className":"inline-flex items-center gap-2 text-sm text-ink site-link","children":"Runs in browser"}]}]]}]]}],"$undefined",["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Related projects"}],["$","ul",null,{"className":"flex flex-col gap-1.5","children":[["$","li","nd100x",{"children":["$","$L5",null,{"href":"/projects/nd100x/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"nd100x"}]}],["$","li","sintranx",{"children":["$","$L5",null,{"href":"/projects/sintranx/","className":"text-sm text-ink hover:text-ink hover:underline underline-offset-4","children":"sintranx"}]}]]}]]}],["$","section",null,{"children":[["$","h2",null,{"className":"text-base font-semibold mb-2","children":"Tags"}],["$","ul",null,{"className":"flex flex-wrap gap-1.5","children":[["$","li","emulator",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"emulator"}],["$","li","norsk-data",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"norsk-data"}],["$","li","nd-500",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"nd-500"}],["$","li","nd-5000",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"nd-5000"}],["$","li","ndix",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"ndix"}],["$","li","unix",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"unix"}],["$","li","debugger",{"className":"px-2 py-0.5 text-xs rounded bg-panel text-soft","children":"debugger"}]]}]]}]]}]]}]]}]]
 10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 b:null
-14:{"metadata":[["$","title","0",{"children":"nd500x | RetroCore Labs"}],["$","meta","1",{"name":"description","content":"The 32-bit ND-500 and ND-5000 in C, with a debugger. Starts NDIX, Norsk Data's own Unix"}],["$","meta","2",{"name":"author","content":"RetroCore Labs"}],["$","meta","3",{"name":"keywords","content":"emulator,norsk-data,nd-500,nd-5000,ndix,unix,debugger,C,DAP,emulator"}],["$","meta","4",{"name":"creator","content":"RetroCore Labs"}],["$","meta","5",{"name":"publisher","content":"RetroCore Labs"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","meta","7",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://retrocorelabs.github.io/projects/nd500x/"}],["$","meta","9",{"property":"og:title","content":"nd500x"}],["$","meta","10",{"property":"og:description","content":"An emulator for the 32-bit Norsk Data ND-500 and ND-5000, written in C. It starts NDIX, Norsk Data's own Unix, and can run a single ND-500 program directly from the command line. It has a disassembler, breakpoints, and a debugger that works with Visual Studio Code. nd100x uses it as its ND-500, which is how the ND-500 also runs in a web page."}],["$","meta","11",{"property":"og:url","content":"https://retrocorelabs.github.io/projects/nd500x/"}],["$","meta","12",{"property":"og:image","content":"https://retrocorelabs.github.io/images/projects/nd500x.png"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:image:alt","content":"nd500x"}],["$","meta","16",{"property":"og:type","content":"article"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"nd500x"}],["$","meta","19",{"name":"twitter:description","content":"The 32-bit ND-500 and ND-5000 in C, with a debugger. Starts NDIX, Norsk Data's own Unix"}],["$","meta","20",{"name":"twitter:image","content":"https://retrocorelabs.github.io/images/projects/nd500x.png"}],["$","link","21",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16"}]],"error":null,"digest":"$undefined"}
+14:{"metadata":[["$","title","0",{"children":"nd500x | RetroCore Labs"}],["$","meta","1",{"name":"description","content":"The 32-bit ND-500 and ND-5000 in C: starts Norsk Data's own Unix, runs the SINTRAN compilers, and has a debugger"}],["$","meta","2",{"name":"author","content":"RetroCore Labs"}],["$","meta","3",{"name":"keywords","content":"emulator,norsk-data,nd-500,nd-5000,ndix,unix,debugger,C,DAP,emulator"}],["$","meta","4",{"name":"creator","content":"RetroCore Labs"}],["$","meta","5",{"name":"publisher","content":"RetroCore Labs"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","meta","7",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","8",{"rel":"canonical","href":"https://retrocorelabs.github.io/projects/nd500x/"}],["$","meta","9",{"property":"og:title","content":"nd500x"}],["$","meta","10",{"property":"og:description","content":"An emulator for the 32-bit Norsk Data ND-500 and ND-5000, written in C. It starts NDIX, Norsk Data's own Unix from 1988, with its C compiler, and runs the SINTRAN compilers and tools without SINTRAN itself. A debugger stops anywhere and goes one instruction at a time, in a terminal window, from Visual Studio Code or in a web page that shows the C source. nd100x uses it as its ND-500."}],["$","meta","11",{"property":"og:url","content":"https://retrocorelabs.github.io/projects/nd500x/"}],["$","meta","12",{"property":"og:image","content":"https://retrocorelabs.github.io/images/projects/nd500x.png"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:image:alt","content":"nd500x"}],["$","meta","16",{"property":"og:type","content":"article"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"nd500x"}],["$","meta","19",{"name":"twitter:description","content":"The 32-bit ND-500 and ND-5000 in C: starts Norsk Data's own Unix, runs the SINTRAN compilers, and has a debugger"}],["$","meta","20",{"name":"twitter:image","content":"https://retrocorelabs.github.io/images/projects/nd500x.png"}],["$","link","21",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16"}]],"error":null,"digest":"$undefined"}
 e:{"metadata":"$14:metadata","error":null,"digest":"$undefined"}
